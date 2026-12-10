@@ -35,7 +35,6 @@ interface Props {
 }
 const p = Astro.props;
 const tag = p.tag ?? 'carlospecucci';
-const escassez = p.escassez !== false;
 const fim = new Date(Date.parse(p.dataMax + 'T00:00:00Z') + p.minNoites * 864e5).toISOString().slice(0, 10);
 const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
 ---
@@ -46,11 +45,7 @@ const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', curren
     <a href="/pt/" class="ck-marca">Villa Arapiuns · Rio Arapiuns, Pará</a>
     <h1 class="ck-h1">{p.nome}</h1>
     <p class="ck-promessa">{p.promessa}</p>
-    {escassez ? (
-      <p class="ck-escassez"><span>{p.datas}</span> · <strong>Vagas limitadas.</strong></p>
-    ) : (
-      <p class="ck-datas">{p.datas}</p>
-    )}
+    <p class="ck-datas">{p.datas}</p>
 
     {p.datasFixas ? (
       <input type="hidden" name="chegada" value={p.dataMin} /><input type="hidden" name="noites" value={p.maxNoites} />
@@ -310,7 +305,6 @@ const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', curren
   .ck-marca { font-family: var(--font-label); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--color-areia-funda); }
   .ck-h1 { font-size: 1.9rem; line-height: 1.05; margin-top: .35rem; }
   .ck-promessa { margin-top: .35rem; font-size: .95rem; color: var(--color-mar-fundo); }
-  .ck-escassez { margin-top: .5rem; font-size: .85rem; color: var(--color-erro); }
   .ck-datas { margin-top: .5rem; font-size: .85rem; color: var(--color-mar-fundo); }
   .ck-criancas { margin-top: .4rem; font-size: .78rem; line-height: 1.35; color: var(--color-mar-fundo); }
   .ck-linha, .ck-oc { display: grid; gap: .5rem; margin-top: .6rem; }

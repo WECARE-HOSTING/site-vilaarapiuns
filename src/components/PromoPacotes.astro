@@ -75,7 +75,7 @@ const pacotes = [
 {pacotes.length > 0 && variante === 'faixa' && (
   <aside class="promo-faixa container-editorial my-10" aria-label="Pacotes de virada">
     <p class="font-display text-xl leading-snug">Imagina acordar no dia 1 com o rio na porta do bangalô.</p>
-    <p class="mt-1">Réveillon e Ano Novo Detox no Rio Arapiuns. Vagas limitadas.</p>
+    <p class="mt-1">Réveillon e Ano Novo Detox no Rio Arapiuns.</p>
     <div class="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
       {pacotes.map((p) => (
         <a href={p.id === 'reveillon' ? linkCheckoutReveillon(utmReveillon) : p.pagar} class="btn btn-primario" data-promo={p.id} data-promo-acao="pagar" data-promo-origem={origem}>

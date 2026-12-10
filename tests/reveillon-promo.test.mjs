@@ -245,6 +245,10 @@ test('a página do Réveillon lê a tabela e não grava o preço com desconto', 
   assert.match(checkout, /Café da manhã, almoço e jantar incluídos/);
   assert.doesNotMatch(pagina, /Vagas limitadas/);
   assert.match(pagina, /escassez=\{false\}/);
+  const lpPrecos = readFileSync('src/components/LandingPacote.astro', 'utf8');
+  assert.doesNotMatch(lpPrecos, /Vagas limitadas/);
+  assert.match(lpPrecos, /A Villa tem \{p\.totalBangalos\} bangalôs\./);
+  assert.doesNotMatch(readFileSync('src/pages/pt/lp/reveillon.astro', 'utf8'), /Vagas limitadas/);
   assert.doesNotMatch(readFileSync('src/pages/pt/lp/pagar-detox.astro', 'utf8'), /promocao|wecarehosting|Todas as refeições/);
 });
 

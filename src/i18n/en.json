@@ -835,7 +835,7 @@
     "a6": "Yes. From 15 guests your group has exclusive use: thirteen bungalows for up to 26 guests, the pavilion, the hammock grove and the beach, with no one else on the property.",
     "q7": "Is the river water muddy?",
     "a7": "The Arapiuns doesn't have the muddy water of the Amazon itself: it's fresh water running over white sandbanks. In front of the Villa the water stays crystal clear, even during the January high water. On WhatsApp we'll tell you how the river looks for your dates.",
-    "notaFinal": "Limited places: 13 bungalows, for at most 26 people over the New Year week.",
+    "notaFinal": "13 bungalows, for at most 26 people over the New Year week.",
     "cta": "Ask about New Year's Eve on WhatsApp",
     "ctaPagina": "See New Year's Eve",
     "verDetox": "Stay on for the Detox, 1 to 10 January",
@@ -844,7 +844,7 @@
     "q8": "Are there mosquitoes?",
     "a8": "Guests at the Villa usually notice few mosquitoes on the beach, without the swarms you find at other destinations. In the forest and at dusk they do show up, as anywhere in the Amazon: bring repellent and long sleeves.",
     "q9": "What are the dates for New Year's Eve 2026/27?",
-    "a9": "From 28 December 2026 to 2 January 2027. Packages run 4 or 5 nights, and the Villa is 1h30 from Alter do Chão. Places are limited.",
+    "a9": "From 28 December 2026 to 2 January 2027. Packages run 4 or 5 nights, and the Villa is 1h30 from Alter do Chão.",
     "q10": "What does the New Year's Eve package include?",
     "a10": "A stay of 4 to 5 nights, with yoga and meditation in the shala, a river swim and the white-sand beach. On the 31st, the piracaia on the sand. Meals are part of the stay."
   },
@@ -855,7 +855,7 @@
     "janelaCurta": "1–10 Jan",
     "campoMinimo": "2-night minimum",
     "cta": "Ask about the Detox on WhatsApp",
-    "notaFinal": "Limited places: 13 bungalows, for at most 26 people.",
+    "notaFinal": "13 bungalows, for at most 26 people.",
     "figHero": "River bath · the whole group in the water",
     "figHeroAlt": "A group of women up to their necks in the wide river, side by side, with the far bank behind them",
     "b1T": "1 to 10 January",
@@ -1293,7 +1293,7 @@
     "msg_reveillon": "I'd like to book New Year's (Dec 28, 2026 to Jan 2, 2027).",
     "msg_detox": "I'd like to book the post-New Year Detox (Jan 1–10, 2027). Arriving __, leaving __.",
     "devolucao": "No availability, full refund.",
-    "restam": "Limited availability.",
+    "restam": "",
     "preReserva": "Pre-booking received. We'll contact you to confirm availability."
   }
 }
