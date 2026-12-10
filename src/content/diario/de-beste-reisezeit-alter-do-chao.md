@@ -67,7 +67,7 @@ Keine der beiden ist die gute Jahreszeit. Es sind unterschiedliche Reisen, und d
 
 **Ein Fest:** September, wegen des Sairé.
 
-**Jahreswechsel:** Das Zeitfenster reicht vom 28. Dezember bis zum 2. Januar, und es ist als Erstes ausgebucht.
+**Jahreswechsel:** Das Zeitfenster reicht vom 28. Dezember bis zum 2. Januar.
 
 **Tierwelt:** Die Trockenzeit konzentriert Tiere in der Nähe des verbleibenden Wassers, was die Begegnung mit ihnen in der Regel erleichtert — eine Artenliste versprechen wir Ihnen jedoch nicht, denn niemand Ehrliches verspricht Tierbeobachtungen.
 

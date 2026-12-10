@@ -3,8 +3,9 @@
  * check-in 28/12/2026 (saída 2/1). O preço público foi aprovado por
  * Leonardo em 10/12/2026 20:20. Não vem do Hostaway.
  *
- * O código REVEILLON15 continua a mesma conta de antes: 15% sobre o
- * cheio anterior (9.000 / 6.000 / 5.000), não sobre este preço público.
+ * O código REVEILLON15 é 15% sobre o preço cheio anterior
+ * (9.000 / 6.000 / 5.000). Venceu em 28/11/2026 23:59:59 no horário
+ * de Brasília. Esse resultado agora é igual ao preço público.
  * O link da InfinitePay só nasce na hora do clique, com o valor já
  * calculado. Nada aqui é um URL pronto de pagamento.
  */

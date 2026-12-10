@@ -360,9 +360,12 @@ test('build de produção não leva bypass nem link pronto com valor', { skip: !
   for (const frase of FRASES) assert.doesNotMatch(html, frase, frase.toString());
 
   const lp = readFileSync('dist/pt/lp/reveillon/index.html', 'utf8');
-  assert.match(lp, /de R\$\s*9\.000 por R\$\s*7\.650/);
-  assert.match(lp, /de R\$\s*6\.000 por R\$\s*5\.100/);
-  assert.match(lp, /de R\$\s*5\.000 por R\$\s*4\.250/);
+  assert.match(lp, /R\$\s*7\.650/);
+  assert.match(lp, /R\$\s*5\.100/);
+  assert.match(lp, /R\$\s*4\.250/);
+  assert.doesNotMatch(lp, /de R\$/);
+  assert.match(lp, /Café da manhã, almoço e jantar incluídos/);
+  assert.doesNotMatch(lp, /Todas as refeições/);
   assert.match(lp, /Reserve pelo link/);
   assert.match(lp, /utm_campaign=reveillon2026/);
   assert.match(lp, /utm_content=lp-hero/);

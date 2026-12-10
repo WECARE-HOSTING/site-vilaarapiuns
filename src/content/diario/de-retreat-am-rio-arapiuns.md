@@ -94,6 +94,6 @@ Der Vertrag sieht ein **48-stündiges Widerrufsfenster** vor: Wer darin stornier
 
 **Wochentage von September bis November** bieten das beste Wetter des Jahres, mit breiten Sandstränden, und sind das andere Zeitfenster, in dem eine Buchung der gesamten Anlage realistisch ist.
 
-**Dezember bis Januar** ist Hochsaison und Jahreswechsel und ist als Erstes ausgebucht.
+**Dezember bis Januar** ist Hochsaison und Jahreswechsel.
 
 So, wie die Vorlaufzeiten in diesem Geschäft nun einmal sind — die meisten Facilitators legen den Ort sechs bis zwölf Monate vor Verkaufsstart fest —, ist das Gespräch über die Hochwassersaison des nächsten Jahres genau das, das jetzt zu führen ist.

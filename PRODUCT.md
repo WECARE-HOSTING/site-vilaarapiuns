@@ -67,7 +67,7 @@ afirmando "barco de Alter do Chão incluso" em todas as páginas.
 
 **Janela sazonal do Réveillon.** Não é uma terceira modalidade: é a modalidade
 pousada dentro de uma janela fechada de calendário, **28/12 a 02/01**, com
-pacotes de **4 a 5 noites** — alimentação completa, com a Piracaia na noite de
+pacote de **5 noites** — café da manhã, almoço e jantar, com a Piracaia na noite de
 31. Decisão do cliente em **25/08/2026**, junto com a criação da página
 `/pt/reveillon/`.
 

@@ -94,6 +94,6 @@ O contrato tem **48 horas de arrependimento**: cancelado nesse prazo, depois da 
 
 **Dias de semana entre setembro e novembro** têm o melhor clima do ano, com praias largas, e são a outra janela em que uma reserva de propriedade inteira é realista.
 
-**Dezembro a janeiro** é alta temporada e Ano Novo, e é o que esgota primeiro.
+**Dezembro a janeiro** é alta temporada e Ano Novo.
 
 Como os prazos de antecedência neste mercado são o que são — a maioria dos facilitadores fecha o espaço de seis a doze meses antes de abrir as vendas —, a conversa sobre a cheia do ano que vem é a que vale ter agora.

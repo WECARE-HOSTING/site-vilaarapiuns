@@ -33,7 +33,7 @@ interface Props {
   /** % do total cobrado como sinal. null = [SINAL A DEFINIR]. */
   sinalPct: number | null;
   /** Preço do PACOTE por pessoa conforme ocupação do bangalô (substitui precoNoitePessoa). */
-  ocupacoes?: { nome: string; pessoas: number; precoPessoa: number; precoDe?: number }[];
+  ocupacoes?: readonly { nome: string; pessoas: number; precoPessoa: number }[];
   /** Linhas "não incluído", mostradas na seção de valores. */
   aParte?: string[];
   maxHospedes?: number;
@@ -135,7 +135,7 @@ const msgPadrao = `Oi! Quero reservar: ${p.pacoteNome}`;
         <h2 class="font-display text-titulo">Valores</h2>
         {p.ocupacoes ? (
           <table class="mt-4 w-full text-left"><tbody>
-            {p.ocupacoes.map((o) => <tr class="border-b border-areia-sol/40"><th class="py-2 pr-3 font-semibold align-baseline">{o.nome}</th><td class="py-2 text-right text-mar">{o.precoDe ? <span class="font-display text-lg leading-snug sm:text-2xl">de {brlInteiro(o.precoDe)} por {brlInteiro(o.precoPessoa)}</span> : <span class="font-display text-2xl">{brl(o.precoPessoa)}</span>}</td></tr>)}
+            {p.ocupacoes.map((o) => <tr class="border-b border-areia-sol/40"><th class="py-2 pr-3 font-semibold align-baseline">{o.nome}</th><td class="py-2 text-right font-display text-2xl text-mar">{brlInteiro(o.precoPessoa)}</td></tr>)}
           </tbody></table>
         ) : (
           <p class={`mt-4 text-3xl font-display ${p.precoNoitePessoa ? 'text-mar' : 'text-erro'}`}>{p.precoNoitePessoa ? brl(p.precoNoitePessoa) : '[PREÇO A DEFINIR]'}</p>

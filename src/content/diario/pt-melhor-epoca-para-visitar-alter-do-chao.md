@@ -68,7 +68,7 @@ Nenhuma das duas é a estação boa. São viagens diferentes, e o erro é chegar
 
 **Um festival:** setembro, pelo Sairé.
 
-**Ano Novo:** a janela é de 28 de dezembro a 2 de janeiro, e é a primeira a esgotar. Essa estadia é o [Réveillon 2026/27 no Rio Arapiuns](/pt/reveillon/); de 1 a 10 de janeiro, o [Detox pós-Ano Novo](/pt/detox-pos-ano-novo/).
+**Ano Novo:** a janela é de 28 de dezembro a 2 de janeiro. Essa estadia é o [Réveillon 2026/27 no Rio Arapiuns](/pt/reveillon/); de 1 a 10 de janeiro, o [Detox pós-Ano Novo](/pt/detox-pos-ano-novo/).
 
 **Vida selvagem:** a estação seca concentra os animais perto da água que resta, o que geralmente facilita encontrá-los — mas não vamos prometer uma lista de espécies, porque ninguém honesto promete vida selvagem.
 

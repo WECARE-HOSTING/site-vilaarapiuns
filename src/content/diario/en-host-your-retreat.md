@@ -96,6 +96,6 @@ The contract carries a **48-hour cooling-off window**: cancel inside it, after s
 
 **Weekdays from September to November** are the best weather of the year, with wide beaches, and are the other window where a whole-property booking is realistic.
 
-**December to January** is high season and New Year, and books out first.
+**December to January** is high season and New Year.
 
 Lead times in this business being what they are — most facilitators lock a venue six to twelve months before they open sales — the conversation for next year's flood season is the one to have now.

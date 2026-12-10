@@ -121,6 +121,7 @@ const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', curren
     REVEILLON,
     TEXTO_GRUPO,
     avaliarCodigo,
+    normalizarCodigo,
     horaDaOrigem,
     instanteEfetivo,
     linkPagamento,
@@ -164,20 +165,8 @@ const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', curren
 
   function pintarCampo() {
     const box = f.querySelector<HTMLElement>('[data-codigo-box]');
-    const msg = f.querySelector<HTMLElement>('[data-codigo-msg]');
-    if (box) box.hidden = !aberto;
-    if (!aberto) {
-      pedido = false;
-      if (msg) {
-        msg.hidden = false;
-        msg.dataset.estado = 'encerrado';
-        msg.textContent = MSG_CODIGO_ENCERRADO;
-      }
-    } else if (msg?.dataset.estado === 'encerrado') {
-      msg.hidden = true;
-      msg.textContent = '';
-      delete msg.dataset.estado;
-    }
+    if (box) box.hidden = false;
+    if (!aberto) pedido = false;
   }
 
   function pintarPrecos(faixaCartao: Faixa) {
@@ -237,8 +226,27 @@ const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', curren
     aberto = promocaoAberta(ms, REVEILLON.fim);
     f.dataset.relogio = aberto ? 'aberto' : 'encerrado';
     pintarCampo();
-    if (!aberto || !aplicarCampo) { calc(); return; }
-    const estado = avaliarCodigo(codigoInput()?.value ?? '', ms, REVEILLON.fim, REVEILLON.codigo);
+    if (!aplicarCampo) { calc(); return; }
+    const entrada = codigoInput()?.value ?? '';
+    if (!aberto) {
+      pedido = false;
+      const msgFechado = f.querySelector<HTMLElement>('[data-codigo-msg]')!;
+      const normal = normalizarCodigo(entrada);
+      msgFechado.hidden = false;
+      if (normal === normalizarCodigo(REVEILLON.codigo)) {
+        msgFechado.dataset.estado = 'encerrado';
+        msgFechado.textContent = MSG_CODIGO_ENCERRADO;
+      } else if (!normal) {
+        msgFechado.dataset.estado = 'erro';
+        msgFechado.textContent = MSG_CODIGO_VAZIO;
+      } else {
+        msgFechado.dataset.estado = 'erro';
+        msgFechado.textContent = MSG_CODIGO_INVALIDO;
+      }
+      calc();
+      return;
+    }
+    const estado = avaliarCodigo(entrada, ms, REVEILLON.fim, REVEILLON.codigo);
     const msg = f.querySelector<HTMLElement>('[data-codigo-msg]')!;
     pedido = estado === 'aplicado';
     msg.hidden = false;

@@ -67,7 +67,7 @@ Ninguna es la estación buena. Son viajes distintos, y el error es llegar espera
 
 **Un festival:** septiembre, por Sairé.
 
-**Año Nuevo:** la ventana es del 28 de diciembre al 2 de enero, y es lo primero que se agota.
+**Año Nuevo:** la ventana es del 28 de diciembre al 2 de enero.
 
 **Fauna:** la estación seca concentra a los animales cerca del agua que queda, lo que en general facilita encontrarlos — aunque no le prometemos una lista de especies, porque nadie honesto promete fauna.
 

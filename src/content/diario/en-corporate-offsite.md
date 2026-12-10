@@ -26,7 +26,7 @@ duvidas:
   - q: "How many nights make sense?"
     a: "Getting here is a full day of travel, and getting back is another. From three nights up, the maths works. For a single night it does not — and we would rather say so before you build the budget."
   - q: "When is the best window?"
-    a: "February to June is the flood season: no beaches, but silence, flooded forest and the widest whole-property availability. Weekdays from September to November bring the best weather of the year with broad beaches. December and January are high season and go first."
+    a: "February to June is the flood season: no beaches, but silence, flooded forest and the widest whole-property availability. Weekdays from September to November bring the best weather of the year with broad beaches. December and January are high season."
 ---
 
 If you are choosing where to take a team, the question that matters is not whether the place is beautiful. It is whether it can carry your programme, whether the travel pays for itself, and whether you can contract it without it becoming a problem for your finance team.

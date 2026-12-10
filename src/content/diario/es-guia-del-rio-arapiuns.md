@@ -83,12 +83,12 @@ El viaje es largo y es así a propósito. El tramo por el río es lo que separa 
 
 ## Dónde hospedarse
 
-La oferta en el Arapiuns es corta, y eso es parte de lo que lo preserva. Existen **hospedajes comunitarios** en las comunidades — simples, baratos, gestionados por los propios habitantes, y la mejor forma de dormir dentro de la vida del río. Y existe la **Villa Arapiuns**: trece bangalôs de arquitetura tapajônica, a pie de playa, para hasta 26 huéspedes, con todas las comidas incluidas, energía solar las 24 horas, wifi Starlink y operación conducida por la comunidad. Es donde estamos escribiendo esto.
+La oferta en el Arapiuns es corta, y eso es parte de lo que lo preserva. Existen **hospedajes comunitarios** en las comunidades — simples, baratos, gestionados por los propios habitantes, y la mejor forma de dormir dentro de la vida del río. Y existe la **Villa Arapiuns**: trece bangalôs de arquitetura tapajônica, a pie de playa, para hasta 26 huéspedes, con desayuno, almuerzo y cena incluidos, energía solar las 24 horas, wifi Starlink y operación conducida por la comunidad. Es donde estamos escribiendo esto.
 
 A partir de 15 personas la Villa opera en exclusividad — lo que sirve a retiros, grupos de amigos y equipos de empresa que quieren el lugar entero.
 
 ## Antes de reservar
 
-Hoy la Villa ofrece en los bungalós **energía solar las 24 horas** y **wifi Starlink**; en la posada, **todas las comidas incluidas** (en los paquetes, desayuno y cena). El almuerzo en la comunidad se paga aparte. Casi no hay mosquitos — lo explicamos en [¿Hay mosquitos en Alter do Chão?](/es/diario/hay-mosquitos-en-alter-do-chao/). Hay primeros auxilios en el lugar e hidroavión bajo demanda; no hay atención médica.
+Hoy la Villa ofrece en los bungalós **energía solar las 24 horas** y **wifi Starlink**; en la posada, **desayuno, almuerzo y cena incluidos** (en los paquetes, desayuno y cena). El almuerzo en la comunidad se paga aparte. Casi no hay mosquitos — lo explicamos en [¿Hay mosquitos en Alter do Chão?](/es/diario/hay-mosquitos-en-alter-do-chao/). Hay primeros auxilios en el lugar e hidroavión bajo demanda; no hay atención médica.
 
 El acceso es de 1h30 desde Alter do Chão, y el aeropuerto es Santarém (STM). La llegada y las comidas se coordinan con el anfitrión antes del viaje. Octubre y noviembre son el pico de las playas, y la temporada sigue hasta enero, pasando por [Año Nuevo en el Arapiuns](/es/ano-nuevo/). Disponibilidad y condiciones: [consulte por WhatsApp](https://wa.me/5511968518330).

@@ -26,7 +26,7 @@ duvidas:
   - q: "Quantas noites fazem sentido?"
     a: "Chegar até aqui é um dia inteiro de deslocamento, e voltar é outro. Para três noites ou mais, a conta fecha. Para uma noite, não fecha — e a gente prefere dizer isso antes de você montar o orçamento."
   - q: "Qual é a melhor janela?"
-    a: "De fevereiro a junho é a cheia: sem praias, mas com silêncio, floresta alagada e a maior disponibilidade de propriedade inteira. Dias de semana entre setembro e novembro têm o melhor clima do ano com praias largas. Dezembro e janeiro são alta temporada e esgotam primeiro."
+    a: "De fevereiro a junho é a cheia: sem praias, mas com silêncio, floresta alagada e a maior disponibilidade de propriedade inteira. Dias de semana entre setembro e novembro têm o melhor clima do ano com praias largas. Dezembro e janeiro são alta temporada."
 ---
 
 Se você está escolhendo onde levar um time, a pergunta que importa não é se o lugar é bonito. É se ele aguenta o seu programa, se o deslocamento se paga, e se dá para contratar sem virar um problema para o seu financeiro.
