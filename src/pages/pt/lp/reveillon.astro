@@ -1,9 +1,10 @@
 ---
-/** LP de conversão do Réveillon (rascunho, noindex, fora do sitemap). Preços, sinal 30% e restantes confirmados pelo Leonardo em 28/10/2026. Cancelamento só deste Réveillon: até 28/11/2026 integral, de 29/11 a 13/12/2026 50%, de 14/12/2026 ou no-show sem reembolso. */
+/** LP de conversão do Réveillon (rascunho, noindex, fora do sitemap). Preço público aprovado pelo Leonardo em 10/12/2026 20:20. Cancelamento só deste Réveillon: até 28/11/2026 integral, de 29/11 a 13/12/2026 50%, de 14/12/2026 ou no-show sem reembolso. */
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
 import LandingPacote from '@/components/LandingPacote.astro';
+import { REVEILLON } from '@/data/reveillon-tabela';
 import { Image } from 'astro:assets';
 import hero from '@/assets/imgs/luau-praia.jpg';
 import a from '@/assets/imgs/jantar-praia.jpg';
@@ -43,7 +44,7 @@ const faq = [
     faq={faq} dataMin="2026-12-28" dataMax="2026-12-28" minNoites={5} maxNoites={5} datasFixas
     pacoteNome="Réveillon 28/12 a 2/1" totalBangalos={13}
     precoNoitePessoa={null} sinalPct={30} maxHospedes={26}
-    ocupacoes={[{ nome: 'Single', pessoas: 1, precoPessoa: 9000 }, { nome: 'Duplo', pessoas: 2, precoPessoa: 6000 }, { nome: 'Triplo', pessoas: 3, precoPessoa: 5000 }]}
+    ocupacoes={REVEILLON.ocupacoes.map((o, i) => ({ nome: o.nome, pessoas: o.pessoas, precoPessoa: o.precoPessoa, precoDe: [9000, 6000, 5000][i] }))}
     aParte={['voo até Santarém (STM)', 'transporte até a Villa, combinado com o anfitrião antes da viagem', 'passeios, pagos diretamente às comunidades']}
   >
     <Image slot="chegada" src={chegada} alt="Chegada à Villa" widths={[480, 800, 1200]} sizes="(min-width:640px) 50vw, 100vw" loading="lazy" class="aspect-[4/3] w-full object-cover" />
