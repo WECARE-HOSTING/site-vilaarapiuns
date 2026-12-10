@@ -6,7 +6,6 @@
  */
 import { SITE, telefoneLegivel } from '@/data/site';
 import {
-  MSG_NAO_ACUMULA,
   NOTA_CRIANCAS,
   TEXTO_ABRINDO,
   TEXTO_CARTAO,
@@ -70,18 +69,6 @@ const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', curren
       <label><span>Crianças 4–12 (50%)</span><input type="number" inputmode="numeric" name="cri412" min="0" max="10" value="0" /></label>
     </div>
     {p.promocao && <p class="ck-criancas" data-criancas-nota>{NOTA_CRIANCAS}</p>}
-
-    {p.promocao && (
-      <div class="ck-codigo" data-codigo-box>
-        <label for="ck-codigo"><span>Código promocional</span></label>
-        <div class="ck-codigo-linha">
-          <input id="ck-codigo" data-codigo-input type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40" aria-describedby="ck-codigo-aviso" />
-          <button type="button" class="ck-aplicar" data-codigo-aplicar>Aplicar</button>
-        </div>
-        <p id="ck-codigo-aviso" class="ck-codigo-aviso">{MSG_NAO_ACUMULA}</p>
-      </div>
-    )}
-    {p.promocao && <p class="ck-codigo-msg" data-codigo-msg role="status" hidden></p>}
 
     <p class="ck-resumo" data-resumo></p>
     <p class="ck-bloqueio" data-bloqueio hidden>{TEXTO_GRUPO}</p>

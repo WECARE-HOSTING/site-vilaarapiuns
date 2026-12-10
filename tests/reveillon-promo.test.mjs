@@ -354,6 +354,8 @@ test('build de produção não leva bypass nem link pronto com valor', { skip: !
   assert.match(html, /Até 3 anos não pagam/);
   assert.doesNotMatch(html, /Vagas limitadas/);
   assert.doesNotMatch(html, /Todas as refeições/);
+  assert.doesNotMatch(html, /Código promocional/);
+  assert.doesNotMatch(html, /data-codigo/);
   assert.match(html, /Dúvidas\? WhatsApp \+55 11 96851-8330/);
   assert.match(html, /href="https:\/\/wa\.me\/5511968518330"/);
   assert.doesNotMatch(html, /wa\.me\/5511968518330\?/);
@@ -366,6 +368,11 @@ test('build de produção não leva bypass nem link pronto com valor', { skip: !
   assert.doesNotMatch(lp, /de R\$/);
   assert.match(lp, /Café da manhã, almoço e jantar incluídos/);
   assert.doesNotMatch(lp, /Todas as refeições/);
+  assert.doesNotMatch(lp, /REVEILLON15/);
+  assert.match(lp, /até 13\/12\/2026: 50% de reembolso/);
+  assert.match(lp, /ou no-show: sem reembolso/);
+  assert.doesNotMatch(lp, /28\/11/);
+  assert.match(lp, /quando o total é pago no checkout, no cartão/);
   assert.match(lp, /Reserve pelo link/);
   assert.match(lp, /utm_campaign=reveillon2026/);
   assert.match(lp, /utm_content=lp-hero/);
