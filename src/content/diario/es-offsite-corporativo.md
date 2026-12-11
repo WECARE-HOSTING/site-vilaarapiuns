@@ -23,7 +23,7 @@ duvidas:
   - q: "¿Cuántas noches tienen sentido?"
     a: "Llegar hasta aquí es un día entero de viaje, y volver es otro. A partir de tres noches, la cuenta cierra. Para una sola noche no cierra, y preferimos decirlo antes de que arme el presupuesto."
   - q: "¿Cuál es la mejor ventana?"
-    a: "De febrero a junio es la crecida: sin playas, pero con silencio, bosque inundado y la mayor disponibilidad de propiedad entera. Los días de semana entre septiembre y noviembre traen el mejor clima del año con playas amplias. Diciembre y enero son temporada alta y se agotan primero."
+    a: "De febrero a junio es la crecida: sin playas, pero con silencio, bosque inundado y la mayor disponibilidad de propiedad entera. Los días de semana entre septiembre y noviembre traen el mejor clima del año con playas amplias. Diciembre y enero son temporada alta."
 ---
 
 Si está eligiendo dónde llevar a un equipo, la pregunta que importa no es si el lugar es bonito. Es si aguanta su programa, si el desplazamiento se paga, y si puede contratarlo sin que se vuelva un problema para su área financiera.

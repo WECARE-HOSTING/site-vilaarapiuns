@@ -84,6 +84,6 @@ A viagem é longa e é assim de propósito. O trecho pelo rio é o que separa o 
 
 ## Onde se hospedar
 
-A oferta no Arapiuns é curta, e isso é parte do que o preserva. Existem **hospedarias comunitárias** nas comunidades — simples, baratas, geridas pelos próprios moradores, e a melhor forma de dormir dentro da vida do rio. E existe a **Villa Arapiuns**: treze bangalôs de arquitetura tapajônica, pé na areia, para até 26 hóspedes, com alimentação completa, energia solar e operação conduzida pela comunidade. É onde estamos escrevendo isto.
+A oferta no Arapiuns é curta, e isso é parte do que o preserva. Existem **hospedarias comunitárias** nas comunidades — simples, baratas, geridas pelos próprios moradores, e a melhor forma de dormir dentro da vida do rio. E existe a **Villa Arapiuns**: treze bangalôs de arquitetura tapajônica, pé na areia, para até 26 hóspedes, com café da manhã, almoço e jantar, energia solar e operação conduzida pela comunidade. É onde estamos escrevendo isto.
 
 A partir de 15 pessoas a Villa opera em exclusividade — o que serve a retiros, grupos de amigos e equipes de empresa que querem o lugar inteiro.

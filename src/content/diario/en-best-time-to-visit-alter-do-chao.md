@@ -68,7 +68,7 @@ Neither is the good season. They are different trips, and the mistake is arrivin
 
 **A festival:** September, for Sairé.
 
-**New Year:** the window is 28 December to 2 January, and it books out first. That stay is [New Year's Eve 2026/27 on the Arapiuns](/en/new-years-eve/); from 1 to 10 January, the [post-New Year detox](/en/post-new-year-detox/).
+**New Year:** the window is 28 December to 2 January. That stay is [New Year's Eve 2026/27 on the Arapiuns](/en/new-years-eve/); from 1 to 10 January, the [post-New Year detox](/en/post-new-year-detox/).
 
 **Wildlife:** the dry season concentrates animals near remaining water, which generally makes them easier to encounter — though we will not promise you a species list, because nobody honest promises wildlife.
 

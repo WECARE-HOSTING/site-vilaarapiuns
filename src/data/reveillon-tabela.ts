@@ -1,9 +1,11 @@
 /**
  * Tabela própria do Réveillon no site. Pacote de 5 noites, por pessoa,
- * check-in 28/12/2026 (saída 2/1). Os números são os mesmos que a página
- * de fechamento já mostrava. Não vêm do Hostaway e não há segunda tabela:
- * o desconto de 15% é conta em cima destes preços cheios.
+ * check-in 28/12/2026 (saída 2/1). O preço público foi aprovado por
+ * Leonardo em 10/12/2026 20:20. Não vem do Hostaway.
  *
+ * O código REVEILLON15 é 15% sobre o preço cheio anterior
+ * (9.000 / 6.000 / 5.000). Venceu em 28/11/2026 23:59:59 no horário
+ * de Brasília. Esse resultado agora é igual ao preço público.
  * O link da InfinitePay só nasce na hora do clique, com o valor já
  * calculado. Nada aqui é um URL pronto de pagamento.
  */
@@ -23,9 +25,9 @@ export const REVEILLON = {
   totalBangalos: 13,
   maxHospedes: 26,
   ocupacoes: [
-    { nome: 'Single', pessoas: 1, precoPessoa: 9000 },
-    { nome: 'Duplo', pessoas: 2, precoPessoa: 6000 },
-    { nome: 'Triplo', pessoas: 3, precoPessoa: 5000 },
+    { nome: 'Single', pessoas: 1, precoPessoa: 7650 },
+    { nome: 'Duplo', pessoas: 2, precoPessoa: 5100 },
+    { nome: 'Triplo', pessoas: 3, precoPessoa: 4250 },
   ],
 } as const;
 

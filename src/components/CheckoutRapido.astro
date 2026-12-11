@@ -6,7 +6,6 @@
  */
 import { SITE, telefoneLegivel } from '@/data/site';
 import {
-  MSG_NAO_ACUMULA,
   NOTA_CRIANCAS,
   TEXTO_ABRINDO,
   TEXTO_CARTAO,
@@ -35,7 +34,6 @@ interface Props {
 }
 const p = Astro.props;
 const tag = p.tag ?? 'carlospecucci';
-const escassez = p.escassez !== false;
 const fim = new Date(Date.parse(p.dataMax + 'T00:00:00Z') + p.minNoites * 864e5).toISOString().slice(0, 10);
 const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
 ---
@@ -46,11 +44,7 @@ const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', curren
     <a href="/pt/" class="ck-marca">Villa Arapiuns · Rio Arapiuns, Pará</a>
     <h1 class="ck-h1">{p.nome}</h1>
     <p class="ck-promessa">{p.promessa}</p>
-    {escassez ? (
-      <p class="ck-escassez"><span>{p.datas}</span> · <strong>Vagas limitadas.</strong></p>
-    ) : (
-      <p class="ck-datas">{p.datas}</p>
-    )}
+    <p class="ck-datas">{p.datas}</p>
 
     {p.datasFixas ? (
       <input type="hidden" name="chegada" value={p.dataMin} /><input type="hidden" name="noites" value={p.maxNoites} />
@@ -75,18 +69,6 @@ const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', curren
       <label><span>Crianças 4–12 (50%)</span><input type="number" inputmode="numeric" name="cri412" min="0" max="10" value="0" /></label>
     </div>
     {p.promocao && <p class="ck-criancas" data-criancas-nota>{NOTA_CRIANCAS}</p>}
-
-    {p.promocao && (
-      <div class="ck-codigo" data-codigo-box>
-        <label for="ck-codigo"><span>Código promocional</span></label>
-        <div class="ck-codigo-linha">
-          <input id="ck-codigo" data-codigo-input type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40" aria-describedby="ck-codigo-aviso" />
-          <button type="button" class="ck-aplicar" data-codigo-aplicar>Aplicar</button>
-        </div>
-        <p id="ck-codigo-aviso" class="ck-codigo-aviso">{MSG_NAO_ACUMULA}</p>
-      </div>
-    )}
-    {p.promocao && <p class="ck-codigo-msg" data-codigo-msg role="status" hidden></p>}
 
     <p class="ck-resumo" data-resumo></p>
     <p class="ck-bloqueio" data-bloqueio hidden>{TEXTO_GRUPO}</p>
@@ -126,6 +108,7 @@ const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', curren
     REVEILLON,
     TEXTO_GRUPO,
     avaliarCodigo,
+    normalizarCodigo,
     horaDaOrigem,
     instanteEfetivo,
     linkPagamento,
@@ -169,20 +152,8 @@ const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', curren
 
   function pintarCampo() {
     const box = f.querySelector<HTMLElement>('[data-codigo-box]');
-    const msg = f.querySelector<HTMLElement>('[data-codigo-msg]');
-    if (box) box.hidden = !aberto;
-    if (!aberto) {
-      pedido = false;
-      if (msg) {
-        msg.hidden = false;
-        msg.dataset.estado = 'encerrado';
-        msg.textContent = MSG_CODIGO_ENCERRADO;
-      }
-    } else if (msg?.dataset.estado === 'encerrado') {
-      msg.hidden = true;
-      msg.textContent = '';
-      delete msg.dataset.estado;
-    }
+    if (box) box.hidden = false;
+    if (!aberto) pedido = false;
   }
 
   function pintarPrecos(faixaCartao: Faixa) {
@@ -242,8 +213,27 @@ const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', curren
     aberto = promocaoAberta(ms, REVEILLON.fim);
     f.dataset.relogio = aberto ? 'aberto' : 'encerrado';
     pintarCampo();
-    if (!aberto || !aplicarCampo) { calc(); return; }
-    const estado = avaliarCodigo(codigoInput()?.value ?? '', ms, REVEILLON.fim, REVEILLON.codigo);
+    if (!aplicarCampo) { calc(); return; }
+    const entrada = codigoInput()?.value ?? '';
+    if (!aberto) {
+      pedido = false;
+      const msgFechado = f.querySelector<HTMLElement>('[data-codigo-msg]')!;
+      const normal = normalizarCodigo(entrada);
+      msgFechado.hidden = false;
+      if (normal === normalizarCodigo(REVEILLON.codigo)) {
+        msgFechado.dataset.estado = 'encerrado';
+        msgFechado.textContent = MSG_CODIGO_ENCERRADO;
+      } else if (!normal) {
+        msgFechado.dataset.estado = 'erro';
+        msgFechado.textContent = MSG_CODIGO_VAZIO;
+      } else {
+        msgFechado.dataset.estado = 'erro';
+        msgFechado.textContent = MSG_CODIGO_INVALIDO;
+      }
+      calc();
+      return;
+    }
+    const estado = avaliarCodigo(entrada, ms, REVEILLON.fim, REVEILLON.codigo);
     const msg = f.querySelector<HTMLElement>('[data-codigo-msg]')!;
     pedido = estado === 'aplicado';
     msg.hidden = false;
@@ -310,7 +300,6 @@ const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', curren
   .ck-marca { font-family: var(--font-label); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--color-areia-funda); }
   .ck-h1 { font-size: 1.9rem; line-height: 1.05; margin-top: .35rem; }
   .ck-promessa { margin-top: .35rem; font-size: .95rem; color: var(--color-mar-fundo); }
-  .ck-escassez { margin-top: .5rem; font-size: .85rem; color: var(--color-erro); }
   .ck-datas { margin-top: .5rem; font-size: .85rem; color: var(--color-mar-fundo); }
   .ck-criancas { margin-top: .4rem; font-size: .78rem; line-height: 1.35; color: var(--color-mar-fundo); }
   .ck-linha, .ck-oc { display: grid; gap: .5rem; margin-top: .6rem; }

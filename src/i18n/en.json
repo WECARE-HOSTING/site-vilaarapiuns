@@ -82,7 +82,7 @@
     "experiences": "Trails, canoe, beach and workshops with the riverside communities of the Arapiuns.",
     "packages": "Packages departing from Alter do Chão with a set itinerary: one night with seven experiences, or two nights with ten.",
     "privateVilla": "The whole of Villa Arapiuns for one group: retreats, company teams, birdwatching and night dive-fishing with the families who live on the river. Exclusive use from 15 people.",
-    "reveillon": "New Year's Eve in the Amazon at Villa Arapiuns: see the year turn on a white-sand freshwater beach on the Arapiuns River, 1h30 from Alter do Chão. 4–5 night packages for groups and families.",
+    "reveillon": "New Year's Eve in the Amazon at Villa Arapiuns: see the year turn on a white-sand freshwater beach on the Arapiuns River, 1h30 from Alter do Chão. A 5-night package for groups and families.",
     "gettingHere": "Villa Arapiuns is 1h30 from Alter do Chão: fly to Santarém (STM), transfer to Alter do Chão, then the last stretch arranged with the host before the trip.",
     "gallery": "Photographs of Villa Arapiuns: the bungalows, the river, the forest and the Arapiuns communities.",
     "reviews": "What guests say after staying at Villa Arapiuns.",
@@ -791,8 +791,8 @@
     "intro": "From December 28 to January 2, 90 minutes from Alter do Chão. There are 13 bungalows: book your own, or close the Villa for a group of 15 to 26.",
     "campoJanela": "Dec 28 – Jan 02",
     "b1T": "The window",
-    "b1D": "Packages of 4 to 5 nights between December 28 and January 2. The trip here is long, and fewer nights are not worth it.",
-    "b1M": "4–5 nights",
+    "b1D": "A 5-night package, from December 28 to January 2. The trip here is long, and fewer nights are not worth it.",
+    "b1M": "5 nights",
     "b3T": "Exclusive use from 15 guests",
     "b3D": "Above that number, the turn of the year belongs to your group alone: all thirteen bungalows, the pavilion, the hammock grove and the beach.",
     "b3M": "15+ guests",
@@ -826,7 +826,7 @@
     "q1": "How much does New Year's Eve at Villa Arapiuns cost?",
     "a1": "Pricing is per group: it depends on the number of guests and nights, and the rate drops as the group grows. From 15 guests, the Villa closes for exclusive use. Message us on WhatsApp with your group size and dates.",
     "q2": "What's the minimum stay?",
-    "a2": "For the New Year window we work with 4–5 night packages, between December 28 and January 2.",
+    "a2": "For the New Year window the package is 5 nights, from December 28 to January 2.",
     "q3": "Is there a party? Fireworks?",
     "a3": "Not the city kind. The night of the 31st has the piracaia — fish roasted on the sand by candlelight — and a circle on the beach. No stage and no fireworks: the sky here does its own part.",
     "q5": "How do I get there from abroad?",
@@ -835,7 +835,7 @@
     "a6": "Yes. From 15 guests your group has exclusive use: thirteen bungalows for up to 26 guests, the pavilion, the hammock grove and the beach, with no one else on the property.",
     "q7": "Is the river water muddy?",
     "a7": "The Arapiuns doesn't have the muddy water of the Amazon itself: it's fresh water running over white sandbanks. In front of the Villa the water stays crystal clear, even during the January high water. On WhatsApp we'll tell you how the river looks for your dates.",
-    "notaFinal": "Limited places: 13 bungalows, for at most 26 people over the New Year week.",
+    "notaFinal": "13 bungalows, for at most 26 people over the New Year week.",
     "cta": "Ask about New Year's Eve on WhatsApp",
     "ctaPagina": "See New Year's Eve",
     "verDetox": "Stay on for the Detox, 1 to 10 January",
@@ -844,9 +844,9 @@
     "q8": "Are there mosquitoes?",
     "a8": "Guests at the Villa usually notice few mosquitoes on the beach, without the swarms you find at other destinations. In the forest and at dusk they do show up, as anywhere in the Amazon: bring repellent and long sleeves.",
     "q9": "What are the dates for New Year's Eve 2026/27?",
-    "a9": "From 28 December 2026 to 2 January 2027. Packages run 4 or 5 nights, and the Villa is 1h30 from Alter do Chão. Places are limited.",
+    "a9": "From 28 December 2026 to 2 January 2027. The package is 5 nights, and the Villa is 1h30 from Alter do Chão.",
     "q10": "What does the New Year's Eve package include?",
-    "a10": "A stay of 4 to 5 nights, with yoga and meditation in the shala, a river swim and the white-sand beach. On the 31st, the piracaia on the sand. Meals are part of the stay."
+    "a10": "A stay of 5 nights, with yoga and meditation in the shala, a river swim and the white-sand beach. On the 31st, the piracaia on the sand. Meals are part of the stay."
   },
   "detox": {
     "h1": "Detox Retreat in the Amazon, 1–10 January",
@@ -855,7 +855,7 @@
     "janelaCurta": "1–10 Jan",
     "campoMinimo": "2-night minimum",
     "cta": "Ask about the Detox on WhatsApp",
-    "notaFinal": "Limited places: 13 bungalows, for at most 26 people.",
+    "notaFinal": "13 bungalows, for at most 26 people.",
     "figHero": "River bath · the whole group in the water",
     "figHeroAlt": "A group of women up to their necks in the wide river, side by side, with the far bank behind them",
     "b1T": "1 to 10 January",
@@ -1293,7 +1293,7 @@
     "msg_reveillon": "I'd like to book New Year's (Dec 28, 2026 to Jan 2, 2027).",
     "msg_detox": "I'd like to book the post-New Year Detox (Jan 1–10, 2027). Arriving __, leaving __.",
     "devolucao": "No availability, full refund.",
-    "restam": "Limited availability.",
+    "restam": "",
     "preReserva": "Pre-booking received. We'll contact you to confirm availability."
   }
 }

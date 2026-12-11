@@ -14,7 +14,7 @@
  * públicas continuam sendo os pisos de Pousada e Pacote.
  *
  * O QUE A PÁGINA PODE AFIRMAR (e nada além): a janela 28/12–02/01 com pacotes
- * de 4–5 noites; alimentação completa (modalidade pousada); piracaia e luau,
+ * de 5 noites; café da manhã, almoço e jantar (modalidade pousada); piracaia e luau,
  * que são ritos documentados da casa; exclusividade a partir de 15 (plano
  * tarifário); crianças bem-vindas (confirmado 20/08); 1h30 de lancha desde
  * Alter do Chão. NÃO prometer: fogos, palco, show, programação de festa que
@@ -34,7 +34,7 @@ import ListaCorte from '@/components/ListaCorte.astro';
 import Campo from '@/components/Campo.astro';
 import Voluta from '@/components/Voluta.astro';
 import { href } from '@/i18n/routes';
-import { useTranslations } from '@/i18n/utils';
+import { textoDoIdioma, useTranslations } from '@/i18n/utils';
 import { SITE, linkCheckoutReveillon, whatsappUrl } from '@/data/site';
 import type { Locale } from '@/i18n/config';
 
@@ -45,6 +45,7 @@ import porDoSol from '@/assets/imgs/por-do-sol.jpg';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = useTranslations(locale);
+const notaFinal = textoDoIdioma(locale, 'reveillon.notaFinal');
 
 const blocos = [
   { titulo: t('reveillon.b1T'), detalhe: t('reveillon.b1D'), medida: t('reveillon.b1M') },
@@ -97,7 +98,7 @@ const faqSchema = {
     <a href={locale === 'pt' ? linkCheckoutReveillon('conteudo-abertura') : '/pt/lp/pagar-reveillon/#reservar'} class="btn btn-primario" data-cta="reservar_reveillon_1">{locale === 'pt' ? 'Reserve pelo link' : t('barra.fechar')}</a>
     {locale !== 'pt' && <a href={whatsappUrl(t('whatsapp.reveillon'))} class="btn btn-secundario" target="_blank" rel="noopener noreferrer" data-cta="whatsapp_reveillon_1">{t('barra.whatsapp')}</a>}
   </p>
-  <p class="numero etiqueta mt-4">{t('reveillon.notaFinal')}</p>
+  {notaFinal && <p class="numero etiqueta mt-4">{notaFinal}</p>}
 </AberturaPagina>
 
 <!-- a roda ao anoitecer: a imagem que é a promessa da página -->
@@ -117,7 +118,7 @@ const faqSchema = {
 <section class="cunha-topo secao bg-areia">
   <div class="container-editorial">
     <ListaCorte itens={blocos} nivel="h2" />
-    <p class="numero etiqueta mt-6">{t('reveillon.notaFinal')}</p>
+    {notaFinal && <p class="numero etiqueta mt-6">{notaFinal}</p>}
     <p class="mt-10">
       <a href={locale === 'pt' ? linkCheckoutReveillon('conteudo-meio') : '/pt/lp/pagar-reveillon/#reservar'} class="btn btn-primario" data-cta="reservar_reveillon_2">{locale === 'pt' ? 'Reserve pelo link' : t('barra.fechar')}</a>
     {locale !== 'pt' && <a href={whatsappUrl(t('whatsapp.reveillon'))} class="btn btn-secundario" target="_blank" rel="noopener noreferrer" data-cta="whatsapp_reveillon_2">{t('barra.whatsapp')}</a>}

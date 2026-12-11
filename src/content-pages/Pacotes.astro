@@ -24,7 +24,7 @@ import { Image } from 'astro:assets';
 import AberturaPagina from '@/components/AberturaPagina.astro';
 import Voluta from '@/components/Voluta.astro';
 import { href } from '@/i18n/routes';
-import { useTranslations } from '@/i18n/utils';
+import { textoDoIdioma, useTranslations } from '@/i18n/utils';
 import { SITE, whatsappUrl } from '@/data/site';
 import type { Locale } from '@/i18n/config';
 
@@ -43,6 +43,7 @@ import chegadaBarco from '@/assets/imgs/chegada-barco.jpg';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = useTranslations(locale);
+const notaReveillon = textoDoIdioma(locale, 'reveillon.notaFinal');
 
 const roteiro1 = [
   { nome: t('pacote.itemLagoAzul') },
@@ -209,7 +210,7 @@ const ROTEIRO_FOTOS = [
             `etiqueta`: a etiqueta é caixa alta com 0,14em de tracking, que
             serve rótulo, botão e dado — uma frase inteira nela vira grito e
             perde a leitura. Aqui ela é o que é: uma nota. */}
-        <p class="meta mt-5 opacity-90">{t('reveillon.notaFinal')}</p>
+        {notaReveillon && <p class="meta mt-5 opacity-90">{notaReveillon}</p>}
       </div>
     </div>
 

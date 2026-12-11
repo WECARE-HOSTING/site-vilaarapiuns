@@ -25,6 +25,12 @@ function lookup(dict: Dict, path: string): unknown {
  * crua. Não é ROOT_LOCALE: o português é o destino da raiz e do x-default,
  * não o dicionário de reserva.
  */
+/** Texto só deste idioma. Vazio não cai no inglês: a frase de escassez some sem trazer outra língua. */
+export function textoDoIdioma(locale: Locale, key: string): string {
+  const value = lookup(DICTS[locale], key);
+  return typeof value === 'string' ? value : '';
+}
+
 export function useTranslations(locale: Locale) {
   return function t(key: string): string {
     for (const candidate of [locale, DEFAULT_LOCALE]) {

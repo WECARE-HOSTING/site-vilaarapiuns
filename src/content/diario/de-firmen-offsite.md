@@ -26,7 +26,7 @@ duvidas:
   - q: "Wie viele Nächte sind sinnvoll?"
     a: "Die Anreise dauert einen ganzen Tag, die Rückreise ebenso. Ab drei Nächten geht die Rechnung auf. Für eine einzige Nacht nicht — und wir sagen das lieber, bevor Sie das Budget aufstellen."
   - q: "Wann ist das beste Zeitfenster?"
-    a: "Februar bis Juni ist Hochwasser: keine Strände, aber Stille, überfluteter Wald und die größte Verfügbarkeit für die ganze Anlage. Wochentage zwischen September und November bringen das beste Wetter des Jahres mit breiten Stränden. Dezember und Januar sind Hochsaison und zuerst ausgebucht."
+    a: "Februar bis Juni ist Hochwasser: keine Strände, aber Stille, überfluteter Wald und die größte Verfügbarkeit für die ganze Anlage. Wochentage zwischen September und November bringen das beste Wetter des Jahres mit breiten Stränden. Dezember und Januar sind Hochsaison."
 ---
 
 Wenn Sie entscheiden, wohin Sie ein Team mitnehmen, ist die entscheidende Frage nicht, ob der Ort schön ist. Sie lautet, ob er Ihr Programm trägt, ob sich die Anreise rechnet und ob Sie ihn buchen können, ohne dass es für Ihre Finanzabteilung zum Problem wird.

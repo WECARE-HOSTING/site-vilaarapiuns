@@ -73,10 +73,10 @@ Si el texto terminara aquí, sería propaganda. Dos honestidades.
 
 ## Qué es la Villa, entonces
 
-Trece bangalôs de arquitetura tapajônica en la margen del Arapiuns, para hasta 26 huéspedes, con todas las comidas incluidas, energía solar las 24 horas y wifi Starlink. La operación y la gestión son conducidas por la comunidad ribereña; las actividades, por quienes viven allí. A partir de 15 personas, el grupo tiene la Villa entera.
+Trece bangalôs de arquitetura tapajônica en la margen del Arapiuns, para hasta 26 huéspedes, con desayuno, almuerzo y cena incluidos, energía solar las 24 horas y wifi Starlink. La operación y la gestión son conducidas por la comunidad ribereña; las actividades, por quienes viven allí. A partir de 15 personas, el grupo tiene la Villa entera.
 
 Es turismo de base comunitaria con el confort de una posada — y la razón por la que escribimos esto es que esas dos cosas rara vez aparecen juntas, y cuando aparecen, casi siempre es la segunda la que se come a la primera.
 
 ## Para planear la visita
 
-En la Villa, todas las comidas están incluidas; el almuerzo en la comunidad se paga aparte, y va directo a quien lo prepara. Los bungalós tienen energía solar las 24 horas y wifi Starlink, y casi no hay mosquitos. Para conocer las playas y comunidades del río, lea la [guía del Río Arapiuns](/es/diario/guia-del-rio-arapiuns/); la temporada de playas va hasta enero, con [Año Nuevo en el Arapiuns](/es/ano-nuevo/). La llegada y las comidas se coordinan con el anfitrión antes del viaje: [escríbanos por WhatsApp](https://wa.me/5511968518330).
+En la Villa, el desayuno, el almuerzo y la cena están incluidos; el almuerzo en la comunidad se paga aparte, y va directo a quien lo prepara. Los bungalós tienen energía solar las 24 horas y wifi Starlink, y casi no hay mosquitos. Para conocer las playas y comunidades del río, lea la [guía del Río Arapiuns](/es/diario/guia-del-rio-arapiuns/); la temporada de playas va hasta enero, con [Año Nuevo en el Arapiuns](/es/ano-nuevo/). La llegada y las comidas se coordinan con el anfitrión antes del viaje: [escríbanos por WhatsApp](https://wa.me/5511968518330).

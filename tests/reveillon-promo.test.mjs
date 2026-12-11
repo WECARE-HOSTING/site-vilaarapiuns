@@ -45,48 +45,67 @@ function cotarRev({ single = 0, duplo = 0, triplo = 0, cri03 = 0, cri412 = 0, de
   });
 }
 
-test('tabela própria: 5 noites, por pessoa, check-in 28/12, preços cheios', () => {
+test('tabela própria: 5 noites, por pessoa, check-in 28/12, preço público de 10/12/2026', () => {
   assert.equal(REVEILLON.checkIn, '2026-12-28');
   assert.equal(REVEILLON.noites, 5);
   assert.deepEqual(REVEILLON.ocupacoes.map((o) => [o.nome, o.pessoas, o.precoPessoa]), [
-    ['Single', 1, 9000],
-    ['Duplo', 2, 6000],
-    ['Triplo', 3, 5000],
+    ['Single', 1, 7650],
+    ['Duplo', 2, 5100],
+    ['Triplo', 3, 4250],
   ]);
   assert.equal(REVEILLON.tag, 'wecarehosting');
   assert.equal(REVEILLON.descontoPct, 15);
   assert.equal(REVEILLON.sinalPct, 30);
 });
 
-test('15% em cima do preço cheio, sem uma segunda tabela', () => {
+test('REVEILLON15 continua 15% do cheio anterior, não do preço público novo', () => {
   assert.equal(precoComDesconto(9000, 15), 7650);
   assert.equal(precoComDesconto(6000, 15), 5100);
   assert.equal(precoComDesconto(5000, 15), 4250);
   assert.equal(precoComDesconto(9000, 0), 9000);
+  assert.equal(precoComDesconto(7650, 0), 7650);
 });
 
-test('sem código: duplo padrão, sinal de 30% e os três bangalôs', () => {
+function cotarCheioAnterior({ single = 0, duplo = 0, triplo = 0, cri03 = 0, cri412 = 0, desconto = true } = {}) {
+  return cotar({
+    linhas: [
+      { pessoas: 1, precoPessoa: 9000, qtd: single },
+      { pessoas: 2, precoPessoa: 6000, qtd: duplo },
+      { pessoas: 3, precoPessoa: 5000, qtd: triplo },
+    ],
+    cri03,
+    cri412,
+    noites: REVEILLON.noites,
+    porNoite: false,
+    descontoPct: desconto ? REVEILLON.descontoPct : 0,
+    sinalPct: REVEILLON.sinalPct,
+    totalBangalos: REVEILLON.totalBangalos,
+    maxHospedes: REVEILLON.maxHospedes,
+  });
+}
+
+test('sem código: o público é single 7650, duplo 10200, triplo 12750', () => {
   const duplo = cotarRev({ duplo: 1 });
-  assert.equal(duplo.total, 12000);
-  assert.equal(duplo.sinal, 3600);
-  assert.equal(duplo.pessoas, 2);
-  assert.equal(cotarRev({ single: 1 }).total, 9000);
-  assert.equal(cotarRev({ single: 1 }).sinal, 2700);
-  assert.equal(cotarRev({ triplo: 1 }).total, 15000);
-  assert.equal(cotarRev({ triplo: 1 }).sinal, 4500);
-  const tres = cotarRev({ single: 1, duplo: 1, triplo: 1 });
-  assert.equal(tres.total, 9000 + 12000 + 15000);
-  assert.equal(tres.sinal, 10800);
-});
-
-test('com REVEILLON15: single 7650, duplo 5100, triplo 4250, sinal recalculado', () => {
-  assert.equal(cotarRev({ single: 1, desconto: true }).total, 7650);
-  assert.equal(cotarRev({ single: 1, desconto: true }).sinal, 2295);
-  const duplo = cotarRev({ duplo: 1, desconto: true });
   assert.equal(duplo.total, 10200);
   assert.equal(duplo.sinal, 3060);
-  assert.equal(cotarRev({ triplo: 1, desconto: true }).total, 12750);
-  assert.equal(cotarRev({ triplo: 1, desconto: true }).sinal, 3825);
+  assert.equal(duplo.pessoas, 2);
+  assert.equal(cotarRev({ single: 1 }).total, 7650);
+  assert.equal(cotarRev({ single: 1 }).sinal, 2295);
+  assert.equal(cotarRev({ triplo: 1 }).total, 12750);
+  assert.equal(cotarRev({ triplo: 1 }).sinal, 3825);
+  const tres = cotarRev({ single: 1, duplo: 1, triplo: 1 });
+  assert.equal(tres.total, 7650 + 10200 + 12750);
+  assert.equal(tres.sinal, 9180);
+});
+
+test('com REVEILLON15 sobre o cheio anterior: single 7650, duplo 10200, triplo 12750', () => {
+  assert.equal(cotarCheioAnterior({ single: 1 }).total, 7650);
+  assert.equal(cotarCheioAnterior({ single: 1 }).sinal, 2295);
+  const duplo = cotarCheioAnterior({ duplo: 1 });
+  assert.equal(duplo.total, 10200);
+  assert.equal(duplo.sinal, 3060);
+  assert.equal(cotarCheioAnterior({ triplo: 1 }).total, 12750);
+  assert.equal(cotarCheioAnterior({ triplo: 1 }).sinal, 3825);
 });
 
 test('criança no Réveillon é 50% do triplo da faixa, não da ocupação escolhida', async () => {
@@ -94,20 +113,21 @@ test('criança no Réveillon é 50% do triplo da faixa, não da ocupação escol
   const { readFileSync } = await import('node:fs');
   const mapa = parseTabela(readFileSync('src/data/tabela-reveillon-2026-v1.txt', 'utf8'));
   const duplo = { single: 0, duplo: 1, triplo: 0, cri03: 0, cri412: 1 };
-  assert.equal(totalTabela(mapa, 'cheio', duplo).total, 14500);
-  assert.notEqual(totalTabela(mapa, 'cheio', duplo).total, 12000 + 3000);
+  assert.equal(totalTabela(mapa, 'cheio', duplo).total, 10200 + 2125);
+  assert.notEqual(totalTabela(mapa, 'cheio', duplo).total, 10200 + 2550);
   assert.equal(totalTabela(mapa, 'reveillon15', duplo).total, 12325);
   assert.equal(totalTabela(mapa, 'pix20', duplo).total, 11600);
   const bebe = totalTabela(mapa, 'cheio', { single: 0, duplo: 1, triplo: 0, cri03: 1, cri412: 0 });
-  assert.equal(bebe.total, 12000);
+  assert.equal(bebe.total, 10200);
   assert.equal(bebe.pessoas, 3);
 });
 
 test('o Pix de 20% não entra na conta e nenhum segundo desconto acumula', () => {
-  const com = cotarRev({ single: 1, desconto: true });
+  const com = cotarCheioAnterior({ single: 1 });
   assert.equal(com.total, 7650);
   assert.notEqual(com.total, Math.round(7650 * 0.8));
-  assert.equal(cotarRev({ duplo: 1, desconto: true }).total, 10200);
+  assert.equal(cotarCheioAnterior({ duplo: 1 }).total, 10200);
+  assert.equal(cotarRev({ duplo: 1 }).total, 10200);
 });
 
 test('código: maiúsculas, espaços, inválido e vazio', () => {
@@ -133,7 +153,7 @@ test('validade: 28/11/2026 23:59:59 BRT vale; o segundo seguinte encerra', () =>
   assert.equal(avaliarCodigo('nao-existe', DEPOIS), 'encerrado');
   assert.equal(MSG_CODIGO_ENCERRADO, 'Código encerrado.');
   const depois = cotarRev({ duplo: 1, desconto: false });
-  assert.equal(depois.total, 12000);
+  assert.equal(depois.total, 10200);
 });
 
 test('link da InfinitePay: vírgula e dois decimais, valor já com desconto', () => {
@@ -141,11 +161,13 @@ test('link da InfinitePay: vírgula e dois decimais, valor já com desconto', ()
   assert.equal(valorLink(3600), '3600,00');
   assert.equal(valorLink(10.2), '10,20');
   const sem = cotarRev({ duplo: 1 });
-  const com = cotarRev({ duplo: 1, desconto: true });
-  assert.equal(linkPagamento('wecarehosting', sem.sinal), 'https://pay.infinitepay.io/wecarehosting/3600,00');
+  const com = cotarCheioAnterior({ duplo: 1 });
+  assert.equal(sem.total, 10200);
+  assert.equal(linkPagamento(REVEILLON.tag, sem.total), 'https://pay.infinitepay.io/wecarehosting/10200,00');
+  assert.equal(linkPagamento('wecarehosting', sem.sinal), 'https://pay.infinitepay.io/wecarehosting/3060,00');
   assert.equal(linkPagamento(REVEILLON.tag, com.sinal), 'https://pay.infinitepay.io/wecarehosting/3060,00');
   assert.equal(linkPagamento(REVEILLON.tag, com.total), 'https://pay.infinitepay.io/wecarehosting/10200,00');
-  assert.equal(linkPagamento(REVEILLON.tag, cotarRev({ single: 1, cri412: 1, desconto: true }).sinal), 'https://pay.infinitepay.io/wecarehosting/3442,50');
+  assert.equal(linkPagamento(REVEILLON.tag, cotarCheioAnterior({ single: 1, cri412: 1 }).sinal), 'https://pay.infinitepay.io/wecarehosting/3442,50');
 });
 
 test('Detox continua por noite e sem desconto: a conta antiga não muda', () => {
@@ -213,16 +235,20 @@ test('a página do Réveillon lê a tabela e não grava o preço com desconto', 
   assert.match(pagina, /tag=\{REVEILLON\.tag\}/);
   assert.match(pagina, /promocao/);
   assert.doesNotMatch(pagina, /9000|6000|5000|7650|5100|4250/);
-  assert.match(tabela, /precoPessoa: 9000/);
-  assert.match(tabela, /precoPessoa: 6000/);
-  assert.match(tabela, /precoPessoa: 5000/);
-  assert.doesNotMatch(tabela, /7650|5100|4250/);
+  assert.match(tabela, /precoPessoa: 7650/);
+  assert.match(tabela, /precoPessoa: 5100/);
+  assert.match(tabela, /precoPessoa: 4250/);
+  assert.match(tabela, /descontoPct: 15/);
   assert.doesNotMatch(checkout, /7650|5100|4250/);
   assert.match(checkout, /tag \?\? 'carlospecucci'/);
   assert.doesNotMatch(checkout, /Todas as refeições/);
   assert.match(checkout, /Café da manhã, almoço e jantar incluídos/);
   assert.doesNotMatch(pagina, /Vagas limitadas/);
   assert.match(pagina, /escassez=\{false\}/);
+  const lpPrecos = readFileSync('src/components/LandingPacote.astro', 'utf8');
+  assert.doesNotMatch(lpPrecos, /Vagas limitadas/);
+  assert.match(lpPrecos, /A Villa tem \{p\.totalBangalos\} bangalôs\./);
+  assert.doesNotMatch(readFileSync('src/pages/pt/lp/reveillon.astro', 'utf8'), /Vagas limitadas/);
   assert.doesNotMatch(readFileSync('src/pages/pt/lp/pagar-detox.astro', 'utf8'), /promocao|wecarehosting|Todas as refeições/);
 });
 
@@ -306,10 +332,12 @@ test('build de produção não leva bypass nem link pronto com valor', { skip: !
   assert.match(html, /data-tag="wecarehosting"/);
   assert.doesNotMatch(html, /carlospecucci/);
   assert.match(html, /data-promo="1"/);
-  assert.match(html, /data-preco="9000"/);
-  assert.match(html, /data-preco="6000"/);
-  assert.match(html, /data-preco="5000"/);
-  assert.doesNotMatch(html, /7650|5100|4250/);
+  assert.match(html, /data-preco="7650"/);
+  assert.match(html, /data-preco="5100"/);
+  assert.match(html, /data-preco="4250"/);
+  assert.doesNotMatch(html, /data-preco="9000"/);
+  assert.doesNotMatch(html, /data-preco="6000"/);
+  assert.doesNotMatch(html, /data-preco="5000"/);
   assert.doesNotMatch(html, /pay\.infinitepay\.io\/[a-z0-9]+\/\d/);
   assert.match(html, new RegExp(TEXTO_CARTAO.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
   assert.match(html, new RegExp(TEXTO_REFEICOES.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
@@ -326,12 +354,25 @@ test('build de produção não leva bypass nem link pronto com valor', { skip: !
   assert.match(html, /Até 3 anos não pagam/);
   assert.doesNotMatch(html, /Vagas limitadas/);
   assert.doesNotMatch(html, /Todas as refeições/);
+  assert.doesNotMatch(html, /Código promocional/);
+  assert.doesNotMatch(html, /data-codigo/);
   assert.match(html, /Dúvidas\? WhatsApp \+55 11 96851-8330/);
   assert.match(html, /href="https:\/\/wa\.me\/5511968518330"/);
   assert.doesNotMatch(html, /wa\.me\/5511968518330\?/);
   for (const frase of FRASES) assert.doesNotMatch(html, frase, frase.toString());
 
   const lp = readFileSync('dist/pt/lp/reveillon/index.html', 'utf8');
+  assert.match(lp, /R\$\s*7\.650/);
+  assert.match(lp, /R\$\s*5\.100/);
+  assert.match(lp, /R\$\s*4\.250/);
+  assert.doesNotMatch(lp, /de R\$/);
+  assert.match(lp, /Café da manhã, almoço e jantar incluídos/);
+  assert.doesNotMatch(lp, /Todas as refeições/);
+  assert.doesNotMatch(lp, /REVEILLON15/);
+  assert.match(lp, /até 13\/12\/2026: 50% de reembolso/);
+  assert.match(lp, /ou no-show: sem reembolso/);
+  assert.doesNotMatch(lp, /28\/11/);
+  assert.match(lp, /quando o total é pago no checkout, no cartão/);
   assert.match(lp, /Reserve pelo link/);
   assert.match(lp, /utm_campaign=reveillon2026/);
   assert.match(lp, /utm_content=lp-hero/);

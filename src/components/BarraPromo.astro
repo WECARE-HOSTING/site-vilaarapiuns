@@ -1,7 +1,6 @@
 ---
 /** Barra fina no topo de todas as páginas PT (01/11/2026). Some nas páginas de
- * pagamento, na LP do Detox (o texto dela traz "areia branca" e "Vagas
- * limitadas", que essa página não publica) e depois da janela dos pacotes.
+ * pagamento, na LP do Detox e depois da janela dos pacotes.
  * Uma linha no celular. Na página de conteúdo do Detox o HTML fica o de antes. */
 const caminho = Astro.url.pathname;
 const agora = new Date();
@@ -12,12 +11,12 @@ const preservarDetox = caminho.startsWith('/pt/detox');
 const naRotaReveillon = caminho === '/pt/reveillon/' || caminho.startsWith('/pt/lp/reveillon/');
 const faixaDesktop = naRotaReveillon
   ? 'Vire o ano na água cristalina do Rio Arapiuns.'
-  : 'Vire o ano na areia branca do Rio Arapiuns. Vagas limitadas.';
+  : 'Vire o ano na areia branca do Rio Arapiuns.';
 const linkRev = (origem) => `/pt/lp/pagar-reveillon/?${new URLSearchParams({ utm_source: 'site', utm_medium: 'cta', utm_campaign: 'reveillon2026', utm_content: origem })}`;
 ---
 {mostra && preservarDetox && (
   <div class="barra-promo" role="region" aria-label="Pacotes de virada">
-    <span class="hidden sm:inline">Vire o ano na areia branca do Rio Arapiuns. Vagas limitadas.</span>
+    <span class="hidden sm:inline">Vire o ano na areia branca do Rio Arapiuns.</span>
     <span class="sm:hidden">Réveillon e Detox no Arapiuns</span>
     {rev && <a href="/pt/lp/pagar-reveillon/" data-promo="reveillon" data-promo-acao="pagar" data-promo-origem="barra">Garanta o Réveillon</a>}
     {det && <a href="/pt/lp/pagar-detox/" data-promo="detox" data-promo-acao="pagar" data-promo-origem="barra">Garanta o Detox</a>}

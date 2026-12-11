@@ -10,18 +10,25 @@ const mapa = parseTabela(bruto);
 const ANTES = Date.parse('2026-11-25T12:00:00-03:00');
 const DEPOIS = Date.parse('2026-11-29T00:00:00-03:00');
 
-test('tabela v1: pix 80% do cheio e criança é metade do triplo da faixa', () => {
+test('tabela v1: preço público de 10/12 e faixas Pix e REVEILLON15 de 25/11', () => {
   assert.equal(mapa.validade_descontos, '2026-11-28T23:59:59-03:00');
   assert.equal(numero(mapa, 'pessoa.pix20.single'), 7200);
   assert.equal(numero(mapa, 'pessoa.pix20.duplo'), 4800);
   assert.equal(numero(mapa, 'pessoa.pix20.triplo'), 4000);
-  assert.equal(numero(mapa, 'pessoa.cheio.single'), 9000);
+  assert.equal(numero(mapa, 'pessoa.cheio.single'), 7650);
+  assert.equal(numero(mapa, 'pessoa.cheio.duplo'), 5100);
+  assert.equal(numero(mapa, 'pessoa.cheio.triplo'), 4250);
+  assert.equal(numero(mapa, 'pessoa.reveillon15.single'), 7650);
   assert.equal(numero(mapa, 'pessoa.reveillon15.duplo'), 5100);
-  assert.equal(numero(mapa, 'pessoa.cheio.crianca_4_12'), 2500);
+  assert.equal(numero(mapa, 'pessoa.reveillon15.triplo'), 4250);
+  assert.notEqual(numero(mapa, 'pessoa.pix20.single'), 6120);
+  assert.equal(numero(mapa, 'pessoa.cheio.crianca_4_12'), 2125);
   assert.equal(numero(mapa, 'pessoa.reveillon15.crianca_4_12'), 2125);
   assert.equal(numero(mapa, 'pessoa.pix20.crianca_4_12'), 2000);
   assert.equal(numero(mapa, 'pessoa.cheio.crianca_ate_3'), 0);
-  assert.equal(numero(mapa, 'total_quarto.cheio.duplo'), 12000);
+  assert.equal(numero(mapa, 'total_quarto.cheio.single'), 7650);
+  assert.equal(numero(mapa, 'total_quarto.cheio.duplo'), 10200);
+  assert.equal(numero(mapa, 'total_quarto.cheio.triplo'), 12750);
   assert.equal(numero(mapa, 'total_quarto.reveillon15.duplo'), 10200);
   assert.equal(numero(mapa, 'total_quarto.pix20.duplo'), 9600);
   assert.doesNotMatch(bruto, /cliente/i);
@@ -29,15 +36,15 @@ test('tabela v1: pix 80% do cheio e criança é metade do triplo da faixa', () =
 
 test('criança é 50% do triplo da faixa, em qualquer ocupação', () => {
   const duplo = { single: 0, duplo: 1, triplo: 0, cri03: 0, cri412: 1 };
-  assert.equal(totalTabela(mapa, 'cheio', duplo).total, 14500);
+  assert.equal(totalTabela(mapa, 'cheio', duplo).total, 10200 + 2125);
   assert.equal(totalTabela(mapa, 'reveillon15', duplo).total, 12325);
   assert.equal(totalTabela(mapa, 'pix20', duplo).total, 11600);
   const single = { single: 1, duplo: 0, triplo: 0, cri03: 0, cri412: 1 };
-  assert.equal(totalTabela(mapa, 'cheio', single).total, 9000 + 2500);
+  assert.equal(totalTabela(mapa, 'cheio', single).total, 7650 + 2125);
   assert.equal(totalTabela(mapa, 'reveillon15', single).total, 7650 + 2125);
   assert.equal(totalTabela(mapa, 'pix20', single).total, 7200 + 2000);
   const bebe = { single: 1, duplo: 0, triplo: 0, cri03: 1, cri412: 0 };
-  assert.equal(totalTabela(mapa, 'cheio', bebe).total, 9000);
+  assert.equal(totalTabela(mapa, 'cheio', bebe).total, 7650);
   assert.equal(totalTabela(mapa, 'reveillon15', bebe).total, 7650);
   assert.equal(totalTabela(mapa, 'pix20', bebe).total, 7200);
 });
@@ -48,7 +55,7 @@ test('bebê não entra no limite de 26; criança de 4 a 12 entra', () => {
   assert.equal(comBebe.pessoas, 27);
   assert.equal(comBebe.acimaDe26, false);
   assert.equal(comBebe.ok, true);
-  assert.equal(comBebe.total, 13 * 12000);
+  assert.equal(comBebe.total, 13 * 10200);
   const comCrianca = totalTabela(mapa, 'cheio', { ...base, cri03: 0, cri412: 1 });
   assert.equal(comCrianca.acimaDe26, true);
   assert.equal(comCrianca.ok, false);
@@ -57,7 +64,7 @@ test('bebê não entra no limite de 26; criança de 4 a 12 entra', () => {
 
 test('totais: duplo, duplo com criança, e trava acima de 26', () => {
   const duplo = totalTabela(mapa, 'cheio', { single: 0, duplo: 1, triplo: 0, cri03: 0, cri412: 0 });
-  assert.equal(duplo.total, 12000);
+  assert.equal(duplo.total, 10200);
   assert.equal(duplo.ok, true);
   const comCrianca = totalTabela(mapa, 'pix20', { single: 0, duplo: 1, triplo: 0, cri03: 1, cri412: 1 });
   assert.equal(comCrianca.total, 9600 + 2000);

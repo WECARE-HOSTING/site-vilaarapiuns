@@ -82,7 +82,7 @@
     "experiences": "Wanderwege, Kanu, Strand und Workshops mit den Flussgemeinden des Arapiuns.",
     "packages": "Pakete ab Alter do Chão mit festem Programm: eine Nacht mit sieben Erlebnissen oder zwei Nächte mit zehn.",
     "privateVilla": "Die ganze Villa Arapiuns für eine Gruppe: Retreats, Firmenteams, Vogelbeobachtung und nächtliches Tauchfischen mit den Familien am Fluss. Exklusivnutzung ab 15 Personen.",
-    "reveillon": "Silvester im Amazonas in der Villa Arapiuns: Jahreswechsel an einem weißen Süßwasserstrand am Rio Arapiuns, 1,5 Stunden von Alter do Chão. Pakete mit 4–5 Nächten für Gruppen und Familien.",
+    "reveillon": "Silvester im Amazonas in der Villa Arapiuns: Jahreswechsel an einem weißen Süßwasserstrand am Rio Arapiuns, 1,5 Stunden von Alter do Chão. Ein Paket mit 5 Nächten für Gruppen und Familien.",
     "gettingHere": "So erreichen Sie die Villa Arapiuns: Flug nach Santarém, Transfer nach Alter do Chão und von dort 1,5 Stunden bis zur Villa. Die Logistik wird vor der Reise mit dem Gastgeber abgestimmt.",
     "gallery": "Fotos der Villa Arapiuns: die Bungalows, der Fluss, der Wald und die Gemeinden des Arapiuns.",
     "reviews": "Was Gäste nach ihrem Aufenthalt in der Villa Arapiuns erzählen.",
@@ -791,8 +791,8 @@
     "intro": "Zwischen dem 28. Dezember und dem 2. Januar wechselt das Jahr hier: weißer Süßwasserstrand, die Piracaia am Flussufer, ein Kerzenkreis im Sand — und keine Menschenmassen. Alter do Chão ist an Silvester überfüllt; die Villa liegt 1,5 Stunden flussaufwärts, zwischen zwei Schutzgebieten.",
     "campoJanela": "28. Dez – 02. Jan",
     "b1T": "Das Zeitfenster",
-    "b1D": "Pakete mit 4–5 Nächten zwischen dem 28. Dezember und dem 2. Januar — die Reise braucht diesen Atem, und genau er lässt die Stadt aus dem Körper weichen.",
-    "b1M": "4–5 Nächte",
+    "b1D": "Ein Paket mit 5 Nächten, vom 28. Dezember bis zum 2. Januar — die Reise braucht diesen Atem, und genau er lässt die Stadt aus dem Körper weichen.",
+    "b1M": "5 Nächte",
     "b3T": "Exklusivität ab 15 Gästen",
     "b3D": "Ab dieser Zahl gehört der Jahreswechsel allein Ihrer Gruppe: alle dreizehn Bungalows, der Pavillon, der Hängemattenhain und der Strand.",
     "b3M": "15+ Gäste",
@@ -826,7 +826,7 @@
     "q1": "Was kostet Silvester in der Villa Arapiuns?",
     "a1": "Die Konditionen gelten pro Gruppe: Sie hängen von Personenzahl und Nächten ab, und der Preis sinkt, je größer die Gruppe. Ab 15 Gästen schließt die Villa exklusiv. Schreiben Sie uns auf WhatsApp mit Gruppengröße und Daten.",
     "q2": "Wie viele Nächte mindestens?",
-    "a2": "Im Silvesterfenster arbeiten wir mit Paketen von 4–5 Nächten, zwischen dem 28. Dezember und dem 2. Januar.",
+    "a2": "Im Silvesterfenster ist das Paket 5 Nächte, vom 28. Dezember bis zum 2. Januar.",
     "q3": "Gibt es eine Party? Feuerwerk?",
     "a3": "Nicht wie in der Stadt. Die Nacht des 31. hat die Piracaia — Fisch, im Sand bei Kerzenlicht gegrillt — und den Kreis am Strand. Keine Bühne, kein Feuerwerk: der Himmel hier übernimmt seinen Teil.",
     "q5": "Wie reise ich aus dem Ausland an?",
@@ -835,7 +835,7 @@
     "a6": "Ja. Ab 15 Gästen hat Ihre Gruppe Exklusivrecht: dreizehn Bungalows für bis zu 26 Gäste, der Pavillon, der Hängemattenhain und der Strand, ohne Fremde am Termin.",
     "q7": "Ist das Flusswasser schlammig?",
     "a7": "Der Arapiuns hat nicht das schlammige Wasser des Amazonas: Es ist Süßwasser, das über weiße Sandbänke fließt. Vor der Villa bleibt das Wasser kristallklar, auch beim Hochwasser im Januar. Per WhatsApp sagen wir Ihnen, wie der Fluss zu Ihren Daten aussieht.",
-    "notaFinal": "Das Silvesterfenster hat nur einen Termin — und dreizehn Bungalows.",
+    "notaFinal": "Dreizehn Bungalows.",
     "cta": "Silvester auf WhatsApp anfragen",
     "ctaPagina": "Silvester ansehen",
     "verDetox": "Bleiben Sie zum Detox, 1. bis 10. Januar",
@@ -844,9 +844,9 @@
     "q8": "Gibt es Mücken?",
     "a8": "Gäste der Villa bemerken am Strand meist nur wenige Mücken, ohne die Plagegeister anderer Reiseziele. Im Wald und in der Abenddämmerung tauchen sie auf, wie überall im Amazonas: Bring Mückenschutz und lange Ärmel mit.",
     "q9": "Welche Daten hat Silvester 2026/27?",
-    "a9": "Vom 28. Dezember 2026 bis zum 2. Januar 2027. Die Pakete umfassen 4 oder 5 Nächte, und die Villa liegt 1,5 Stunden von Alter do Chão. Die Plätze sind begrenzt.",
+    "a9": "Vom 28. Dezember 2026 bis zum 2. Januar 2027. Das Paket umfasst 5 Nächte, und die Villa liegt 1,5 Stunden von Alter do Chão.",
     "q10": "Was ist im Silvesterpaket enthalten?",
-    "a10": "Der Aufenthalt von 4 bis 5 Nächten, mit Yoga und Meditation in der Shala, einem Bad im Fluss und dem weißen Sandstrand. Am 31. die Piracaia im Sand. Die Mahlzeiten gehören zum Aufenthalt."
+    "a10": "Der Aufenthalt von 5 Nächten, mit Yoga und Meditation in der Shala, einem Bad im Fluss und dem weißen Sandstrand. Am 31. die Piracaia im Sand. Die Mahlzeiten gehören zum Aufenthalt."
   },
   "detox": {
     "h1": "Detox-Retreat im Amazonas, 1. bis 10. Januar",
@@ -855,7 +855,7 @@
     "janelaCurta": "1.–10. Jan",
     "campoMinimo": "mindestens 2 Nächte",
     "cta": "Detox per WhatsApp anfragen",
-    "notaFinal": "Begrenzte Plätze: 13 Bungalows, für höchstens 26 Personen.",
+    "notaFinal": "13 Bungalows, für höchstens 26 Personen.",
     "figHero": "Bad im Fluss · die ganze Gruppe im Wasser",
     "figHeroAlt": "Eine Gruppe Frauen bis zum Hals im breiten Fluss, nebeneinander, mit dem anderen Ufer im Hintergrund",
     "b1T": "1. bis 10. Januar",
@@ -1293,7 +1293,7 @@
     "msg_reveillon": "Ich möchte Silvester buchen (28.12.2026 bis 02.01.2027).",
     "msg_detox": "Ich möchte das Detox nach Neujahr buchen (1. bis 10.01.2027). Anreise am __, Abreise am __.",
     "devolucao": "Keine Verfügbarkeit: volle Rückerstattung.",
-    "restam": "Begrenzte Plätze.",
+    "restam": "",
     "preReserva": "Vorreservierung erhalten. Wir melden uns, um die Verfügbarkeit zu bestätigen."
   }
 }

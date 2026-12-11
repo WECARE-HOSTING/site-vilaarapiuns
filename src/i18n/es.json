@@ -82,7 +82,7 @@
     "experiences": "Senderos, canoa, playa y talleres con las comunidades ribereñas del Arapiuns.",
     "packages": "Paquetes desde Alter do Chão con itinerario cerrado: una noche con siete experiencias, o dos noches con diez.",
     "privateVilla": "La Villa Arapiuns entera para un solo grupo: retiros, equipos de empresa, observación de aves y la pesca a pulmón nocturna con los ribereños. Exclusividad a partir de 15 personas.",
-    "reveillon": "Fin de Año en la Amazonía en Villa Arapiuns: el año nuevo en una playa fluvial de arena blanca en el Río Arapiuns, a 1h30 de Alter do Chão. Paquetes de 4 a 5 noches para grupos y familias.",
+    "reveillon": "Fin de Año en la Amazonía en Villa Arapiuns: el año nuevo en una playa fluvial de arena blanca en el Río Arapiuns, a 1h30 de Alter do Chão. Paquete de 5 noches para grupos y familias.",
     "gettingHere": "Cómo llegar a Villa Arapiuns: vuelo hasta Santarém, traslado a Alter do Chão y, desde allí, 1h30 hasta la Villa. La logística se coordina con el anfitrión antes del viaje.",
     "gallery": "Fotos de Villa Arapiuns: los bungalós, el río, la selva y las comunidades del Arapiuns.",
     "reviews": "Lo que cuentan los huéspedes después de alojarse en Villa Arapiuns.",
@@ -791,8 +791,8 @@
     "intro": "Entre el 28 de diciembre y el 2 de enero, el año cambia aquí: playa de agua dulce y arena blanca, la piracaia a la orilla del río, la ronda de velas en la arena — y ninguna multitud. Alter do Chão se llena en Año Nuevo; la Villa está a 1h30 río arriba, entre dos áreas de preservación.",
     "campoJanela": "28 dic – 02 ene",
     "b1T": "La ventana",
-    "b1D": "Paquetes de 4 a 5 noches entre el 28 de diciembre y el 2 de enero — el viaje pide ese tiempo, y es lo que hace que la ciudad salga del cuerpo.",
-    "b1M": "4–5 noches",
+    "b1D": "Paquete de 5 noches, del 28 de diciembre al 2 de enero — el viaje pide ese tiempo, y es lo que hace que la ciudad salga del cuerpo.",
+    "b1M": "5 noches",
     "b3T": "Exclusividad desde 15",
     "b3D": "Por encima de ese número, el Año Nuevo es solo de su grupo: los trece bungalós, el pabellón, el hamacario y la playa.",
     "b3M": "15+ personas",
@@ -826,7 +826,7 @@
     "q1": "¿Cuánto cuesta el Fin de Año en Villa Arapiuns?",
     "a1": "La condición es por grupo: depende del número de personas y de noches, y la tarifa baja a medida que el grupo crece. A partir de 15 personas, la Villa se cierra en exclusividad. Escríbanos por WhatsApp con el tamaño del grupo y las fechas.",
     "q2": "¿Cuál es el mínimo de noches?",
-    "a2": "En la ventana de Año Nuevo trabajamos con paquetes de 4 a 5 noches, entre el 28 de diciembre y el 2 de enero.",
+    "a2": "En la ventana de Año Nuevo el paquete es de 5 noches, del 28 de diciembre al 2 de enero.",
     "q3": "¿Hay fiesta? ¿Fuegos artificiales?",
     "a3": "No al estilo de ciudad. La noche del 31 tiene la piracaia — pescado asado en la arena, a la luz de las velas — y la ronda en la playa. Sin escenario y sin fuegos: el cielo de aquí hace su parte.",
     "q5": "¿Cómo llego desde el exterior?",
@@ -835,7 +835,7 @@
     "a6": "Sí. A partir de 15 personas el grupo tiene derecho de exclusividad: trece bungalós para hasta 26 huéspedes, el pabellón, el hamacario y la playa, sin nadie más en la fecha.",
     "q7": "¿El agua del río es turbia?",
     "a7": "El Arapiuns no tiene el agua turbia del Amazonas: es agua dulce que corre sobre bancos de arena blanca. Frente a la Villa, el agua sigue cristalina incluso en la crecida de enero. Por WhatsApp le contamos cómo está el río en sus fechas.",
-    "notaFinal": "La ventana de Año Nuevo tiene una sola fecha — y trece bungalós.",
+    "notaFinal": "Trece bungalós.",
     "cta": "Consultar el Fin de Año por WhatsApp",
     "ctaPagina": "Ver el Fin de Año",
     "verDetox": "Quédese para el Detox, del 1 al 10 de enero",
@@ -844,9 +844,9 @@
     "q8": "¿Hay mosquitos?",
     "a8": "Quienes se hospedan en la Villa suelen notar pocos mosquitos en la playa, sin los zancudos de otros destinos. En la selva y al atardecer aparecen, como en toda la Amazonía: trae repelente y manga larga.",
     "q9": "¿Cuáles son las fechas del Fin de Año 2026/27?",
-    "a9": "Del 28 de diciembre de 2026 al 2 de enero de 2027. Los paquetes son de 4 o 5 noches, y la Villa está a 1h30 de Alter do Chão. Plazas limitadas.",
+    "a9": "Del 28 de diciembre de 2026 al 2 de enero de 2027. El paquete es de 5 noches, y la Villa está a 1h30 de Alter do Chão.",
     "q10": "¿Qué incluye el paquete de Fin de Año?",
-    "a10": "La estancia de 4 a 5 noches, con yoga y meditación en la shala, baño de río y la playa de arena blanca. El 31, la piracaia en la arena. Las comidas forman parte de la estancia."
+    "a10": "La estancia de 5 noches, con yoga y meditación en la shala, baño de río y la playa de arena blanca. El 31, la piracaia en la arena. Las comidas forman parte de la estancia."
   },
   "detox": {
     "h1": "Retiro Detox en la Amazonía, del 1 al 10 de enero",
@@ -855,7 +855,7 @@
     "janelaCurta": "1–10 ene",
     "campoMinimo": "mínimo 2 noches",
     "cta": "Consultar el Detox por WhatsApp",
-    "notaFinal": "Plazas limitadas: son 13 bungalós, para un máximo de 26 personas.",
+    "notaFinal": "Son 13 bungalós, para un máximo de 26 personas.",
     "figHero": "Baño de río · todo el grupo en el agua",
     "figHeroAlt": "Un grupo de mujeres con el agua hasta el cuello, una al lado de la otra en el río ancho, con la otra orilla al fondo",
     "b1T": "Del 1 al 10 de enero",
@@ -1293,7 +1293,7 @@
     "msg_reveillon": "Quiero reservar el Año Nuevo (28/12/2026 al 02/01/2027).",
     "msg_detox": "Quiero reservar el Detox post Año Nuevo (1 al 10/01/2027). Llegada el __, salida el __.",
     "devolucao": "Sin disponibilidad, devolución total del importe.",
-    "restam": "Plazas limitadas.",
+    "restam": "",
     "preReserva": "Prerreserva recibida. Nos pondremos en contacto para confirmar la disponibilidad."
   }
 }

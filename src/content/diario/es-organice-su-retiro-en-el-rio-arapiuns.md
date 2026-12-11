@@ -94,6 +94,6 @@ El contrato tiene **48 horas de desistimiento**: si se cancela dentro de ese pla
 
 **Los días de semana de septiembre a noviembre** tienen el mejor clima del año, con playas amplias, y son la otra ventana en la que una reserva de propiedad exclusiva es realista.
 
-**De diciembre a enero** es temporada alta y Año Nuevo, y es lo primero que se agota.
+**De diciembre a enero** es temporada alta y Año Nuevo.
 
 Dados los tiempos de anticipación de este negocio — la mayoría de los facilitadores aseguran un lugar entre seis y doce meses antes de abrir las ventas — la conversación sobre la temporada de crecida del próximo año es la que hay que tener ahora.
