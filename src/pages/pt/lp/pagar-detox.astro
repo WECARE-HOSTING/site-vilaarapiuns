@@ -6,7 +6,8 @@
  */
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import CheckoutDetox from '@/components/CheckoutDetox.astro';
+import { TEXTO_FORA, TEXTO_NAO_E_SAUDE, TEXTO_REFEICOES } from '@/data/detox-tabela';
 ---
-<BaseLayout locale="pt" pageKey="detox" title="Reservar o Retiro Detox | Villa Arapiuns | Rio Arapiuns" description="Retiro Detox de 1 a 10/1/2027 no Rio Arapiuns. Café da manhã, almoço e jantar incluídos. Yoga e meditação guiadas." imageAlt="Rio Arapiuns em frente à Villa" indexavel={false} caminho="/pt/lp/pagar-detox/" semSchemaNegocio>
+<BaseLayout locale="pt" pageKey="detox" title="Reservar o Retiro Detox | Villa Arapiuns | Rio Arapiuns" description={`Retiro Detox de 1 a 10/1/2027 no Rio Arapiuns. ${TEXTO_REFEICOES} ${TEXTO_NAO_E_SAUDE} ${TEXTO_FORA}`} imageAlt="Rio Arapiuns em frente à Villa" indexavel={false} caminho="/pt/lp/pagar-detox/" semSchemaNegocio>
   <CheckoutDetox />
 </BaseLayout>

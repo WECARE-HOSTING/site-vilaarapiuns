@@ -8,6 +8,7 @@
 import { Image } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
 import { SITE, linkCheckoutReveillon, whatsappUrl } from '@/data/site';
+import { TEXTO_FORA, TEXTO_NAO_E_SAUDE } from '@/data/detox-tabela';
 
 interface Item { t: string; d: string }
 interface Props {
@@ -130,7 +131,7 @@ const msgPadrao = `Oi! Quero reservar: ${p.pacoteNome}`;
         <h2 class="font-display text-titulo">Valores</h2>
         <p class="mt-4 text-xl font-semibold">O valor é por pessoa, por noite, pela ocupação do bangalô. A conta fecha na reserva.</p>
         <p class="mt-3">O pagamento é integral, no cartão. Sinal só para grupos grandes, pelo WhatsApp +55 11 96851-8330.</p>
-        <p class="mt-3">Café da manhã, almoço e jantar incluídos. Yoga e meditação guiadas.</p>
+        <p class="mt-3">Café da manhã, almoço e jantar incluídos. Yoga e meditação guiadas. {TEXTO_NAO_E_SAUDE} {TEXTO_FORA}</p>
         <p class="mt-5 flex flex-wrap gap-3">
           <a href={p.reservaHref} class="btn btn-primario" data-cta="reservar_detox_lp_valores">Reservar</a>
           {linkCondicao && <a href={linkCondicao} class="btn btn-secundario" target="_blank" rel="noopener noreferrer">Tirar dúvidas</a>}

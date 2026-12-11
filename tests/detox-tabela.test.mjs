@@ -97,11 +97,18 @@ test('a tabela não publica 850 nem desconto', () => {
   assert.doesNotMatch(pt.detox.b4D + pt.detox.a2 + MSG_DUVIDA, /\b850\b/);
   for (const idioma of ['en', 'es', 'de', 'ja']) {
     const dic = JSON.parse(readFileSync(`src/i18n/${idioma}.json`, 'utf8'));
-    assert.doesNotMatch(dic.detox.a2 + dic.detox.b4D, /1\.440|1440|R\$\s*960|R\$\s*800/);
+    const bloco = dic.detox.b4T + dic.detox.b4D + dic.detox.b4M + dic.detox.a2;
+    assert.doesNotMatch(bloco, /1\.440|1440|R\$\s*960|R\$\s*800|\d/);
+    assert.match(bloco, /WhatsApp/);
+    assert.doesNotMatch(bloco, /quote|proposta|Angebot|ご提案|per group|por grupo|je Gruppe|グループごと/i);
   }
   const llms = readFileSync('public/llms.txt', 'utf8');
   assert.match(llms, /Price on request via WhatsApp/);
-  assert.match(llms, /Payment, Post-New Year Detox \(1 to 10 January 2027\):\*\* The stay is paid in full by credit card\. A deposit is only for large groups, on WhatsApp \+55 11 96851-8330\./);
+  assert.match(llms, /The online checkout exists only in Portuguese, at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-detox\//);
+  assert.match(llms, /English, Spanish, German and Japanese book through WhatsApp/);
+  assert.match(llms, /Other languages book through WhatsApp/);
+  assert.match(llms, /The 30% retention rule for smaller packages does not apply to the Detox/);
+  assert.match(llms, /Up to 30 days before check-in: 100% refund\. From 29 to 15 days before check-in: 50% refund\. With 14 days or less, or on a no-show: no refund/);
   assert.doesNotMatch(llms, /Post-New Year Detox\): 30% deposit/);
   assert.doesNotMatch(llms, /groups and the Post-New Year Detox/);
   assert.doesNotMatch(llms, /1\.440|1440|wecarehosting/);
