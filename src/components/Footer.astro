@@ -23,6 +23,8 @@ const colunaVisita = ['lodge', 'dining', 'gallery'] as const;
  */
 const temDiario = (await idiomasComDiario()).includes(locale);
 const colunaReserva = ['packages', 'privateVilla', 'reveillon', 'detox', 'gettingHere', 'reviews', 'book'] as const;
+const linkReservar = checkoutReservar(caminho);
+const reservarExterno = linkReservar.startsWith('http');
 ---
 
 <footer class="bg-mar-fundo sobre-escuro">
@@ -53,7 +55,7 @@ const colunaReserva = ['packages', 'privateVilla', 'reveillon', 'detox', 'gettin
         <p id="rodape-visita" class="etiqueta mb-5">{t('footer.visita')}</p>
         <ul class="space-y-2.5 text-sm">
           {colunaVisita.map((k) => (
-            <li><a href={k === 'book' ? checkoutReservar(Astro.url.pathname) : href(locale, k)} data-cta={k === 'book' ? 'reservar_rodape' : undefined} class="inline-block py-1 hover:text-areia">{t(`nav.${k}`)}</a></li>
+            <li><a href={k === 'book' ? linkReservar : href(locale, k)} data-cta={k === 'book' ? 'reservar_rodape' : undefined} target={k === 'book' && reservarExterno ? '_blank' : undefined} rel={k === 'book' && reservarExterno ? 'noopener noreferrer' : undefined} class="inline-block py-1 hover:text-areia">{t(`nav.${k}`)}</a></li>
           ))}
           {temDiario && (
             <li><a href={caminhoDoIndice(locale)} class="inline-block py-1 hover:text-areia">{t('diario.titulo')}</a></li>
@@ -65,7 +67,7 @@ const colunaReserva = ['packages', 'privateVilla', 'reveillon', 'detox', 'gettin
         <p id="rodape-reserva" class="etiqueta mb-5">{t('footer.reserva')}</p>
         <ul class="space-y-2.5 text-sm">
           {colunaReserva.map((k) => (
-            <li><a href={k === 'book' ? checkoutReservar(Astro.url.pathname) : href(locale, k)} data-cta={k === 'book' ? 'reservar_rodape' : undefined} class="inline-block py-1 hover:text-areia">{t(`nav.${k}`)}</a></li>
+            <li><a href={k === 'book' ? linkReservar : href(locale, k)} data-cta={k === 'book' ? 'reservar_rodape' : undefined} target={k === 'book' && reservarExterno ? '_blank' : undefined} rel={k === 'book' && reservarExterno ? 'noopener noreferrer' : undefined} class="inline-block py-1 hover:text-areia">{t(`nav.${k}`)}</a></li>
           ))}
         </ul>
       </nav>

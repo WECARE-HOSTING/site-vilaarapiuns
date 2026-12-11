@@ -286,7 +286,7 @@ export const PACOTES = [
 ] as const;
 
 
-/** Checkout do Réveillon, com a origem do clique. O Detox continua em pagar-detox. */
+/** Checkout do Réveillon, com a origem do clique. O Detox em português abre pagar-detox. */
 export function linkCheckoutReveillon(origem: string): string {
   const q = new URLSearchParams({
     utm_source: 'site',
@@ -297,7 +297,22 @@ export function linkCheckoutReveillon(origem: string): string {
   return `/pt/lp/pagar-reveillon/?${q}`;
 }
 
+/** Dúvida do Detox nos idiomas sem tabela pública. Sem valor. */
+const DUVIDA_DETOX: Record<string, string> = {
+  en: 'Hello! I have a question about the Detox retreat from 1 to 10 January 2027.',
+  es: '¡Hola! Tengo una duda sobre el retiro Detox del 1 al 10 de enero de 2027.',
+  de: 'Hallo! Ich habe eine Frage zum Detox-Retreat vom 1. bis 10. Januar 2027.',
+  ja: 'こんにちは。2027年1月1日から10日までのデトックス・リトリートについて質問があります。',
+};
+
 /** "Reservar" do header/menu/rodapé abre o checkout PT (decisão do Leonardo, 31/10).
- *  Páginas Detox → pagar-detox; todas as outras → pagar-reveillon. /reservar/ continua no ar. */
-export const checkoutReservar = (pathname: string, origem = 'menu') =>
-  pathname.includes('detox') ? '/pt/lp/pagar-detox/#reservar' : linkCheckoutReveillon(origem);
+ *  Detox em português → pagar-detox. Detox nos outros idiomas continua no WhatsApp,
+ *  sem preço. O restante → pagar-reveillon. /reservar/ continua no ar. */
+export function checkoutReservar(pathname: string, origem = 'menu'): string {
+  if (pathname.includes('detox')) {
+    if (pathname.includes('/pt/')) return '/pt/lp/pagar-detox/#reservar';
+    const idioma = pathname.split('/').filter(Boolean)[0] ?? 'en';
+    return whatsappUrl(DUVIDA_DETOX[idioma] ?? DUVIDA_DETOX.en);
+  }
+  return linkCheckoutReveillon(origem);
+}

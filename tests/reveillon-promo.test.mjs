@@ -381,13 +381,19 @@ test('build de produção não leva bypass nem link pronto com valor', { skip: !
 
   const detox = readFileSync('dist/pt/lp/pagar-detox/index.html', 'utf8');
   assert.doesNotMatch(detox, /carlospecucci/);
-  assert.doesNotMatch(detox, /wecarehosting/);
-  assert.doesNotMatch(detox, /data-tag=/);
+  assert.match(detox, /data-tag="wecarehosting"/);
+  assert.match(detox, /data-preco="1440"/);
+  assert.match(detox, /data-preco="960"/);
+  assert.match(detox, /data-preco="800"/);
+  assert.doesNotMatch(detox, /data-preco="850"/);
   assert.match(detox, /Café da manhã, almoço e jantar incluídos/);
+  assert.match(detox, /Yoga e meditação guiadas/);
   assert.doesNotMatch(detox, /Todas as refeições/);
   assert.doesNotMatch(detox, /data-promo="1"/);
-  assert.doesNotMatch(detox, /data-preco=/);
-  assert.doesNotMatch(detox, /Crianças de 4 a 12 anos pagam 50%/);
+  assert.match(detox, /50% da diária por pessoa da ocupação escolhida/);
+  assert.doesNotMatch(detox, /pay\.infinitepay\.io\/[a-z0-9]+\/\d/);
+  assert.doesNotMatch(detox, /Vagas limitadas/);
+  for (const frase of FRASES) assert.doesNotMatch(detox, frase, frase.toString());
 
   const detoxLp = readFileSync('dist/pt/lp/detox-pos-reveillon/index.html', 'utf8');
   assert.doesNotMatch(detoxLp, /carlospecucci/);
