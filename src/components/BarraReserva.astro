@@ -19,8 +19,8 @@ interface Props { locale: Locale; pacote: 'reveillon' | 'detox' }
 const { locale, pacote } = Astro.props;
 const t = useTranslations(locale);
 const etiqueta = t(`barra.${pacote}`);
-/* "Reservar" leva ao checkout /pt/lp/pagar-{pacote}/ (sinal 30% via link
-   InfinitePay). Só existe em PT: todos os idiomas apontam para ele. */
+/* "Reservar" no Réveillon PT abre o checkout com pagamento integral.
+   Sinal só para grupos grandes, pelo WhatsApp. O checkout só existe em PT. */
 const ptRev = locale === 'pt' && pacote === 'reveillon';
 const fechar = ptRev ? linkCheckoutReveillon('conteudo-barra') : `/pt/lp/pagar-${pacote}/#reservar`; /* só existe em PT por ora */
 const conversar = whatsappUrl(t(`whatsapp.${pacote}`));

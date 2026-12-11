@@ -2,14 +2,15 @@
 /**
  * Checkout do Réveillon. O valor sai da TABELA-REVEILLON-2026.
  * Pagamento: pay.infinitepay.io/{tag}/{valor com vírgula}, montado no clique.
- * Sinal de 30% não entra neste caminho. O pagamento não passa pelo WhatsApp.
+ * Pagamento integral no cartão. Sinal só para grupo grande, combinado no WhatsApp.
+ * Esta página não calcula nem mostra sinal.
  */
-import { SITE, telefoneLegivel } from '@/data/site';
+import { SITE, telefoneLegivel, textoComLinkWhatsapp } from '@/data/site';
 import {
   NOTA_CRIANCAS,
   TEXTO_ABRINDO,
-  TEXTO_CARTAO,
   TEXTO_GRUPO,
+  TEXTO_PAGAMENTO_REVEILLON,
   TEXTO_PIX_CONFERE,
 } from '@/data/reveillon-tabela';
 
@@ -25,7 +26,6 @@ interface Props {
   dataMin: string;
   dataMax: string;
   datasFixas?: boolean;
-  sinalPct: number;
   totalBangalos: number;
   maxHospedes: number;
   tag?: string;
@@ -82,7 +82,7 @@ const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', curren
     <p class="ck-nota" data-confirma>{TEXTO_PIX_CONFERE}</p>
     <button type="submit" name="modo" value="total" class="ck-btn" data-pagar-total>Pagar total</button>
     <p class="ck-devolucao">Sem disponibilidade, devolução integral do valor.</p>
-    <p class="ck-nota">{TEXTO_CARTAO}</p>
+    <p class="ck-nota" set:html={textoComLinkWhatsapp(TEXTO_PAGAMENTO_REVEILLON)} />
     <p class="ck-nota">Café da manhã, almoço e jantar incluídos.</p>
     <p class="ck-prereserva" data-prereserva role="status" hidden>{TEXTO_ABRINDO}</p>
 

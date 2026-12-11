@@ -260,6 +260,21 @@ export function telefoneLegivel(): string {
 }
 
 /**
+ * Escapa o texto e transforma o telefone canônico num link para o WhatsApp,
+ * sem mensagem pronta. O número visível continua o de telefoneLegivel().
+ */
+export function textoComLinkWhatsapp(texto: string): string {
+  const tel = telefoneLegivel();
+  const href = `https://wa.me/${SITE.contact.whatsapp}`;
+  const seguro = texto
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;');
+  return seguro.replaceAll(tel, `<a href="${href}" target="_blank" rel="noopener noreferrer">${tel}</a>`);
+}
+
+/**
  * AS DUAS MODALIDADES. É a estrutura central do produto e o site não a
  * expressava — pior, afirmava "barco incluso" em toda página, o que só é
  * verdade no pacote. O plano tarifário é explícito: na pousada, "não incluso:

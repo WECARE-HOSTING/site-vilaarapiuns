@@ -13,6 +13,7 @@ import {
   TEXTO_ABRINDO,
   TEXTO_CARTAO,
   TEXTO_GRUPO,
+  TEXTO_PAGAMENTO_REVEILLON,
   TEXTO_PIX_CONFERE,
   TEXTO_PROMESSA,
   TEXTO_REFEICOES,
@@ -216,6 +217,26 @@ test('hora do servidor vem do header Date, sem cache; se falhar, vale o relógio
 test('textos da página e um código só', () => {
   assert.equal(TEXTO_PROMESSA, '5 noites de rio, floresta e silêncio para começar o ano.');
   assert.equal(TEXTO_CARTAO, 'Cartão de crédito em até 12x, pela InfinitePay.');
+  assert.equal(
+    TEXTO_PAGAMENTO_REVEILLON,
+    'A reserva direta no site é com pagamento integral no cartão. Cartão de crédito em até 12x, pela InfinitePay. Sinal só para grupos grandes, pelo WhatsApp +55 11 96851-8330.',
+  );
+  const pt = JSON.parse(readFileSync('src/i18n/pt.json', 'utf8'));
+  assert.equal(pt.reveillon.q11, 'Como funciona o pagamento?');
+  assert.equal(pt.reveillon.a11, TEXTO_PAGAMENTO_REVEILLON);
+  const traducoes = {
+    en: 'paid in full by card',
+    es: 'se paga íntegra con tarjeta',
+    de: 'vollständig per Karte bezahlt',
+    ja: '全額お支払い',
+  };
+  for (const [idioma, trecho] of Object.entries(traducoes)) {
+    const dic = JSON.parse(readFileSync(`src/i18n/${idioma}.json`, 'utf8'));
+    assert.equal(dic.reveillon.q11.length > 0, true, idioma);
+    assert.match(dic.reveillon.a11, new RegExp(trecho), idioma);
+    assert.match(dic.reveillon.a11, /\+55 11 96851-8330/, idioma);
+    assert.doesNotMatch(dic.reveillon.a11, /30\s*%|R\$|7\.650|7650|5\.100|4\.250/, idioma);
+  }
   assert.equal(TEXTO_REFEICOES, 'Café da manhã, almoço e jantar incluídos.');
   assert.equal(TEXTO_PIX_CONFERE, 'A reserva só fica confirmada depois que a Villa conferir o pagamento.');
   assert.equal(TEXTO_ABRINDO, 'Abrindo o pagamento…');
@@ -223,7 +244,7 @@ test('textos da página e um código só', () => {
   assert.equal(NOTA_CRIANCAS, 'Crianças de 4 a 12 anos pagam 50% do valor por pessoa do triplo. Até 3 anos não pagam.');
   assert.doesNotMatch(TEXTO_CARTAO, /sem juros/i);
   const proibidos = [/sem juros/i, /sem acréscimo/i, /sem acrescimo/i, /juros/i];
-  const textos = [TEXTO_PROMESSA, TEXTO_CARTAO, TEXTO_REFEICOES, TEXTO_PIX_CONFERE, TEXTO_ABRINDO, TEXTO_GRUPO, NOTA_CRIANCAS, MSG_CODIGO_OK, MSG_CODIGO_INVALIDO, MSG_CODIGO_ENCERRADO];
+  const textos = [TEXTO_PROMESSA, TEXTO_CARTAO, TEXTO_PAGAMENTO_REVEILLON, TEXTO_REFEICOES, TEXTO_PIX_CONFERE, TEXTO_ABRINDO, TEXTO_GRUPO, NOTA_CRIANCAS, MSG_CODIGO_OK, MSG_CODIGO_INVALIDO, MSG_CODIGO_ENCERRADO];
   for (const texto of textos) for (const regra of proibidos) assert.doesNotMatch(texto, regra);
 });
 
@@ -372,7 +393,26 @@ test('build de produção não leva bypass nem link pronto com valor', { skip: !
   assert.match(lp, /até 13\/12\/2026: 50% de reembolso/);
   assert.match(lp, /ou no-show: sem reembolso/);
   assert.doesNotMatch(lp, /28\/11/);
-  assert.match(lp, /quando o total é pago no checkout, no cartão/);
+  assert.match(lp, /A reserva direta no site é com pagamento integral no cartão/);
+  assert.match(lp, /Cartão de crédito em até 12x, pela InfinitePay\./);
+  assert.match(lp, /Sinal só para grupos grandes, pelo WhatsApp/);
+  assert.match(lp, /href="https:\/\/wa\.me\/5511968518330"/);
+  assert.doesNotMatch(lp, /sinal de \d+%/);
+  assert.doesNotMatch(lp, /quando o total é pago no checkout/);
+  assert.match(html, /A reserva direta no site é com pagamento integral no cartão/);
+  assert.match(html, /Sinal só para grupos grandes, pelo WhatsApp/);
+  for (const [caminho, trecho] of [
+    ['dist/pt/reveillon/index.html', 'pagamento integral no cartão'],
+    ['dist/en/new-years-eve/index.html', 'paid in full by card'],
+    ['dist/es/ano-nuevo/index.html', 'se paga íntegra con tarjeta'],
+    ['dist/de/silvester/index.html', 'vollständig per Karte bezahlt'],
+    ['dist/ja/new-year/index.html', '全額お支払い'],
+  ]) {
+    const pagina = readFileSync(caminho, 'utf8');
+    assert.match(pagina, new RegExp(trecho), caminho);
+    assert.match(pagina, /href="https:\/\/wa\.me\/5511968518330"/, caminho);
+    assert.doesNotMatch(pagina, /30\s*%/, caminho);
+  }
   assert.match(lp, /Reserve pelo link/);
   assert.match(lp, /utm_campaign=reveillon2026/);
   assert.match(lp, /utm_content=lp-hero/);
