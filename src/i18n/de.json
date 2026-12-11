@@ -627,7 +627,7 @@
     "incD": "Unterkunft · Aktivitäten des Programms",
     "opcNota": "Als optional gekennzeichnete Punkte hängen vom Interesse der Gruppe ab.",
     "cancelaT": "Zahlung und Stornierung",
-    "cancelaD": "Karte und PIX. Innerhalb von 48 Stunden nach Unterschrift und Anzahlung wird der volle Betrag erstattet. Danach werden bei Stornierung dreißig Tage oder mehr vor Anreise 30 % des Gesamtbetrags einbehalten; innerhalb von dreißig Tagen erfolgt keine Rückerstattung. Für Retreats und Firmengruppen gelten eigene, längere Fristen.",
+    "cancelaD": "Karte und PIX. Innerhalb von 48 Stunden nach Unterschrift und Anzahlung wird der volle Betrag erstattet. Danach werden bei Stornierung dreißig Tage oder mehr vor Anreise 30 % des Gesamtbetrags einbehalten; innerhalb von dreißig Tagen erfolgt keine Rückerstattung. Für Retreats und Firmengruppen gelten eigene, längere Fristen. Silvester hat eine eigene Regel. Eine direkte Buchung auf der Website wird vollständig per Karte bezahlt. Eine bis zum 13. Dezember 2026 beantragte Stornierung wird zu 50 % erstattet. Ab dem 14. Dezember 2026 oder bei Nichterscheinen gibt es keine Rückerstattung. Die Buchung kann kostenlos auf eine andere Person übertragen werden.",
     "opcionalLabel": "optional",
     "roteiroFotoT": "Der Reiseplan in Bildern",
     "roteiroFotoI": "Nicht jeder Programmpunkt hat ein Foto in unserem Archiv — die, die es haben, sind hier, unretuschiert und ohne Inszenierung.",
@@ -846,7 +846,9 @@
     "q9": "Welche Daten hat Silvester 2026/27?",
     "a9": "Vom 28. Dezember 2026 bis zum 2. Januar 2027. Das Paket umfasst 5 Nächte, und die Villa liegt 1,5 Stunden von Alter do Chão.",
     "q10": "Was ist im Silvesterpaket enthalten?",
-    "a10": "Der Aufenthalt von 5 Nächten, mit Yoga und Meditation in der Shala, einem Bad im Fluss und dem weißen Sandstrand. Am 31. die Piracaia im Sand. Die Mahlzeiten gehören zum Aufenthalt."
+    "a10": "Der Aufenthalt von 5 Nächten, mit Yoga und Meditation in der Shala, einem Bad im Fluss und dem weißen Sandstrand. Am 31. die Piracaia im Sand. Die Mahlzeiten gehören zum Aufenthalt.",
+    "q11": "Wie funktioniert die Zahlung?",
+    "a11": "Eine direkte Buchung auf der Website wird vollständig per Karte bezahlt. Kreditkarte in bis zu 12 Raten, über InfinitePay. Eine Anzahlung gibt es nur für große Gruppen, über WhatsApp +55 11 96851-8330."
   },
   "detox": {
     "h1": "Detox-Retreat im Amazonas, 1. bis 10. Januar",

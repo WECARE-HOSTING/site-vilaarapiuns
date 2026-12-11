@@ -21,6 +21,7 @@ export const REVEILLON = {
   fim: '2026-11-28T23:59:59-03:00',
   checkIn: '2026-12-28',
   noites: 5,
+  /** Não entra na página. A reserva no site é integral; sinal de grupo grande fica no WhatsApp. */
   sinalPct: 30,
   totalBangalos: 13,
   maxHospedes: 26,
@@ -33,6 +34,10 @@ export const REVEILLON = {
 
 export const TEXTO_PROMESSA = '5 noites de rio, floresta e silêncio para começar o ano.';
 export const TEXTO_CARTAO = 'Cartão de crédito em até 12x, pela InfinitePay.';
+/** Reserva direta no site: pagamento integral. Sinal só para grupo grande, no WhatsApp. */
+export const TEXTO_PAGAMENTO_INTEGRAL = 'A reserva direta no site é com pagamento integral no cartão.';
+export const TEXTO_SINAL_GRUPO = 'Sinal só para grupos grandes, pelo WhatsApp +55 11 96851-8330.';
+export const TEXTO_PAGAMENTO_REVEILLON = `${TEXTO_PAGAMENTO_INTEGRAL} ${TEXTO_CARTAO} ${TEXTO_SINAL_GRUPO}`;
 export const TEXTO_REFEICOES = 'Café da manhã, almoço e jantar incluídos.';
 export const TEXTO_PIX_CONFERE = 'A reserva só fica confirmada depois que a Villa conferir o pagamento.';
 export const TEXTO_ABRINDO = 'Abrindo o pagamento…';

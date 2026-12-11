@@ -11,6 +11,7 @@
  * As linhas são `emenda` (junta de folha), nunca traço decorativo.
  */
 import Voluta from '@/components/Voluta.astro';
+import { textoComLinkWhatsapp } from '@/data/site';
 
 interface Item {
   /** Número da peça. Só quando a ordem informa algo. */
@@ -47,7 +48,7 @@ const T = nivel;
       {it.n && <span class="numero etiqueta pt-1 opacity-75">{it.n}</span>}
       <div>
         <T class="font-display text-secao">{it.titulo}</T>
-        {it.detalhe && <p class="mt-1.5">{it.detalhe}</p>}
+        {it.detalhe && <p class="mt-1.5" set:html={textoComLinkWhatsapp(it.detalhe)} />}
       </div>
       {it.medida && (
         <p
