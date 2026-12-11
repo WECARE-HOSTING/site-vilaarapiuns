@@ -19,6 +19,7 @@ test('pagar-detox: checkout da tabela, noindex, sem promo e sem Pix', { skip: !e
   assert.equal(html.includes('850'), false);
   assert.ok(html.includes('Café da manhã, almoço e jantar incluídos. Yoga e meditação guiadas.'));
   assert.ok(html.includes('Cartão de crédito em até 12x, pela InfinitePay.'));
+  assert.ok(html.includes('O pagamento é integral, no cartão. Sinal só para grupos grandes, pelo WhatsApp +55 11 96851-8330.'));
   assert.ok(html.includes('reembolso de 100% até 30 dias antes do check-in'));
   assert.ok(html.includes('De 29 a 15 dias antes, reembolso de 50%'));
   assert.ok(html.includes('ou no-show, sem reembolso'));
@@ -66,6 +67,7 @@ test('página PT: Reservar abre o checkout, Tirar dúvidas abre o WhatsApp, FAQ 
   assert.ok(html.includes('R$'));
   assert.ok(html.includes('1.440'));
   assert.ok(html.includes('Por pessoa, por noite'));
+  assert.ok(html.includes('O pagamento é integral, no cartão. Sinal só para grupos grandes, pelo WhatsApp +55 11 96851-8330.'));
   assert.equal(html.includes('responde com a proposta'), false);
   assert.equal(html.includes('sob proposta'), false);
   const schemas = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]);

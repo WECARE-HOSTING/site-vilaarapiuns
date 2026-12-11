@@ -34,6 +34,7 @@ export const TEXTO_CARTAO = 'Cartão de crédito em até 12x, pela InfinitePay.'
 export const TEXTO_REFEICOES = 'Café da manhã, almoço e jantar incluídos. Yoga e meditação guiadas.';
 export const TEXTO_CANCELAMENTO = 'Cancelamento: reembolso de 100% até 30 dias antes do check-in. De 29 a 15 dias antes, reembolso de 50%. Com 14 dias ou menos, ou no-show, sem reembolso.';
 export const TEXTO_DEVOLUCAO = 'Sem disponibilidade, devolução integral do valor.';
+export const TEXTO_PAGAMENTO = 'O pagamento é integral, no cartão. Sinal só para grupos grandes, pelo WhatsApp +55 11 96851-8330.';
 export const TEXTO_ABRINDO = 'Abrindo o pagamento…';
 export const TEXTO_CAPACIDADE = 'A Villa tem 13 bangalôs e recebe até 26 pessoas. Acima disso, a proposta é à parte.';
 /** 4–12: metade da diária da ocupação escolhida. Se houver mais de uma, vale a mais baixa, como no cálculo do Réveillon. 0–3: zero. */

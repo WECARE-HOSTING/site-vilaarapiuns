@@ -101,5 +101,8 @@ test('a tabela não publica 850 nem desconto', () => {
   }
   const llms = readFileSync('public/llms.txt', 'utf8');
   assert.match(llms, /Price on request via WhatsApp/);
+  assert.match(llms, /Payment, Post-New Year Detox \(1 to 10 January 2027\):\*\* The stay is paid in full by credit card\. A deposit is only for large groups, on WhatsApp \+55 11 96851-8330\./);
+  assert.doesNotMatch(llms, /Post-New Year Detox\): 30% deposit/);
+  assert.doesNotMatch(llms, /groups and the Post-New Year Detox/);
   assert.doesNotMatch(llms, /1\.440|1440|wecarehosting/);
 });
