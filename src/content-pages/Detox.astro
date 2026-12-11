@@ -7,16 +7,18 @@
  * campo de dados e WhatsApp, lista de corte, seções curtas, FAQ com schema).
  *
  * O QUE A PÁGINA PODE AFIRMAR (e nada além): janela de 1 a 10/01/2027,
- * check-in a partir de sexta 1/01, mínimo de 1 a 3/01 (2 noites), saída até
+ * check-in a partir de sexta 1/01, mínimo de 2 noites, saída até
  * domingo 10/01; 13 bangalôs e até 26 pessoas; exclusividade
  * a partir de 15; a casa não serve álcool nessas datas; cardápio EM FECHAMENTO
  * na direção comida da floresta, açaí, spirulina e shots.
  *
- * NÃO AFIRMAR: preço (decisão de 11/10/2026, a Gabriela negocia no WhatsApp);
- * o que está incluso (refeições, barco, atividades: a Gabriela explica no
- * WhatsApp); nenhum efeito de saúde; açaí fresco (janeiro é entressafra no
- * Pará). A linha de aviso diz que não é programa médico nem terapêutico e que
- * a Villa não tem estrutura médica no local.
+ * PREÇO (dono, 11/12/2026): em português, a tabela é pública e Reservar abre
+ * /pt/lp/pagar-detox/. EN, ES, DE e JA ficam sem valor; o botão de reserva
+ * deles continua no WhatsApp. O JSON-LD desta página não leva os números.
+ * Incluso: café da manhã, almoço e jantar, e yoga e meditação guiadas.
+ * É um retiro. A linha de aviso diz que não é programa médico e que a Villa
+ * não tem estrutura médica no local. Não afirmar açaí fresco (janeiro é
+ * entressafra no Pará).
  *
  * FAQPage em JSON-LD com as mesmas chaves do texto visível, só com respostas
  * confirmadas.
@@ -41,6 +43,8 @@ const { locale } = Astro.props;
 const t = useTranslations(locale);
 const notaFinal = textoDoIdioma(locale, 'detox.notaFinal');
 const wa = whatsappUrl(t('whatsapp.detox'));
+const ehPt = locale === 'pt';
+const reservarHref = ehPt ? '/pt/lp/pagar-detox/#reservar' : wa;
 
 const blocos = [
   { titulo: t('detox.b1T'), detalhe: t('detox.b1D'), medida: t('detox.b1M') },
@@ -73,8 +77,8 @@ const faqSchema = {
     <Voluta />
     {t('detox.campoBangalos')}
   </Campo>
-  <p class="mt-8">
-    <a href="/pt/lp/pagar-detox/#reservar" class="btn btn-primario" data-cta="reservar_detox_1">{t('barra.fechar')}</a>
+  <p class="mt-8 flex flex-wrap gap-3">
+    <a href={reservarHref} class="btn btn-primario" data-cta="reservar_detox_1" target={ehPt ? undefined : '_blank'} rel={ehPt ? undefined : 'noopener noreferrer'}>{t('barra.fechar')}</a>
     <a href={wa} class="btn btn-secundario" target="_blank" rel="noopener noreferrer" data-cta="whatsapp_detox_1">{t('barra.whatsapp')}</a>
   </p>
   {notaFinal && <p class="numero etiqueta mt-4">{notaFinal}</p>}
@@ -97,9 +101,9 @@ const faqSchema = {
   <div class="container-editorial">
     <ListaCorte itens={blocos} nivel="h2" />
     {notaFinal && <p class="numero etiqueta mt-6">{notaFinal}</p>}
-    <p class="mt-10">
-      <a href="/pt/lp/pagar-detox/#reservar" class="btn btn-primario" data-cta="reservar_detox_2">{t('barra.fechar')}</a>
-    <a href={wa} class="btn btn-secundario" target="_blank" rel="noopener noreferrer" data-cta="whatsapp_detox_2">{t('barra.whatsapp')}</a>
+    <p class="mt-10 flex flex-wrap gap-3">
+      <a href={reservarHref} class="btn btn-primario" data-cta="reservar_detox_2" target={ehPt ? undefined : '_blank'} rel={ehPt ? undefined : 'noopener noreferrer'}>{t('barra.fechar')}</a>
+      <a href={wa} class="btn btn-secundario" target="_blank" rel="noopener noreferrer" data-cta="whatsapp_detox_2">{t('barra.whatsapp')}</a>
     </p>
   </div>
 </section>
@@ -161,9 +165,9 @@ const faqSchema = {
     <h2 class="font-display text-titulo">{t('detox.faqT')}</h2>
     <ListaCorte itens={duvidas} class="mt-10" />
     <p class="lead container-texto mt-12 sm:mx-0">{t('detox.ctaFinalD')}</p>
-    <p class="mt-6">
-      <a href="/pt/lp/pagar-detox/#reservar" class="btn btn-primario" data-cta="reservar_detox_3">{t('barra.fechar')}</a>
-    <a href={wa} class="btn btn-secundario" target="_blank" rel="noopener noreferrer" data-cta="whatsapp_detox_3">{t('barra.whatsapp')}</a>
+    <p class="mt-6 flex flex-wrap gap-3">
+      <a href={reservarHref} class="btn btn-primario" data-cta="reservar_detox_3" target={ehPt ? undefined : '_blank'} rel={ehPt ? undefined : 'noopener noreferrer'}>{t('barra.fechar')}</a>
+      <a href={wa} class="btn btn-secundario" target="_blank" rel="noopener noreferrer" data-cta="whatsapp_detox_3">{t('barra.whatsapp')}</a>
     </p>
   </div>
 </section>

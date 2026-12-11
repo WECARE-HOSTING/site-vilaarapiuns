@@ -1,10 +1,11 @@
 ---
-/** LP de conversão do Detox (rascunho, noindex, fora do sitemap). Valor por grupo, sob proposta: sem preço público. */
+/** LP de conversão do Detox (rascunho, noindex, fora do sitemap). A tabela fica no checkout. */
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
 import LandingPacote from '@/components/LandingPacote.astro';
 import { Image } from 'astro:assets';
+import { MSG_DUVIDA } from '@/data/detox-tabela';
 import hero from '@/assets/imgs/agua-transparente.jpg';
 import a from '@/assets/imgs/banho-rio-grupo.jpg';
 import b from '@/assets/imgs/cafe-manha.jpg';
@@ -40,7 +41,8 @@ const faq = [
     faq={faq} dataMin="2027-01-01" dataMax="2027-01-08" minNoites={2} maxNoites={9}
     pacoteNome="Detox pós-Réveillon" totalBangalos={13}
     precoNoitePessoa={null} sinalPct={null} maxHospedes={26}
-    condicaoMensagem="Oi! Quero saber a condição do Detox de 1 a 10/1/2027."
+    reservaHref="/pt/lp/pagar-detox/#reservar"
+    condicaoMensagem={MSG_DUVIDA}
     aParte={['voo até Santarém (STM)', 'transporte até a Villa, combinado com o anfitrião antes da viagem', 'passeios, pagos diretamente às comunidades']}
   >
     <Image slot="chegada" src={chegada} alt="O rio a caminho da Villa" widths={[480, 800, 1200]} sizes="(min-width:640px) 50vw, 100vw" loading="lazy" class="aspect-[4/3] w-full object-cover" />

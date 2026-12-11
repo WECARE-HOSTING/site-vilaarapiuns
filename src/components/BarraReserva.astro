@@ -19,11 +19,12 @@ interface Props { locale: Locale; pacote: 'reveillon' | 'detox' }
 const { locale, pacote } = Astro.props;
 const t = useTranslations(locale);
 const etiqueta = t(`barra.${pacote}`);
-/* "Reservar" leva ao checkout /pt/lp/pagar-{pacote}/ (sinal 30% via link
-   InfinitePay). Só existe em PT: todos os idiomas apontam para ele. */
+/* Réveillon em PT abre o checkout com UTM. Detox em PT abre pagar-detox.
+   Detox nos outros idiomas fica no WhatsApp, sem preço. */
 const ptRev = locale === 'pt' && pacote === 'reveillon';
-const fechar = ptRev ? linkCheckoutReveillon('conteudo-barra') : `/pt/lp/pagar-${pacote}/#reservar`; /* só existe em PT por ora */
+const detoxFora = pacote === 'detox' && locale !== 'pt';
 const conversar = whatsappUrl(t(`whatsapp.${pacote}`));
+const fechar = ptRev ? linkCheckoutReveillon('conteudo-barra') : detoxFora ? conversar : `/pt/lp/pagar-${pacote}/#reservar`;
 const avise = whatsappUrl(t('whatsapp.aviseme'));
 ---
 <aside class="barra-reserva" aria-label={t('barra.rotulo')}>
@@ -35,7 +36,7 @@ const avise = whatsappUrl(t('whatsapp.aviseme'));
     </p>
     <div class="barra-reserva__acoes" style={ptRev ? 'grid-template-columns: 1fr' : undefined}>
       {!ptRev && <a href={conversar} class="barra-reserva__btn barra-reserva__btn--sec" target="_blank" rel="noopener noreferrer" data-cta={`whatsapp_${pacote}`}>{t('barra.whatsapp')}</a>}
-      <a href={fechar} class="barra-reserva__btn barra-reserva__btn--pri" data-cta={`reservar_${pacote}`}>{ptRev ? 'Reserve pelo link' : t('barra.fechar')}</a>
+      <a href={fechar} class="barra-reserva__btn barra-reserva__btn--pri" data-cta={`reservar_${pacote}`} target={detoxFora ? '_blank' : undefined} rel={detoxFora ? 'noopener noreferrer' : undefined}>{ptRev ? 'Reserve pelo link' : t('barra.fechar')}</a>
     </div>
   </div>
 </aside>

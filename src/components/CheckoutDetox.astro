@@ -1,0 +1,199 @@
+---
+/**
+ * Checkout do Retiro Detox. O valor sai de detox-tabela.
+ * Pagamento: pay.infinitepay.io/tag/valor, montado no clique.
+ * Sem código, sem preço riscado, sem Pix. O pagamento não passa pelo WhatsApp.
+ */
+import { whatsappUrl, telefoneLegivel } from '@/data/site';
+import {
+  DETOX,
+  MSG_DUVIDA,
+  NOTA_CRIANCAS,
+  TEXTO_ABRINDO,
+  TEXTO_CANCELAMENTO,
+  TEXTO_CARTAO,
+  TEXTO_DEVOLUCAO,
+  TEXTO_PROMESSA,
+  TEXTO_REFEICOES,
+  totalDetox,
+} from '@/data/detox-tabela';
+
+const exemplo = totalDetox({
+  checkIn: DETOX.checkInMin,
+  checkOut: '2027-01-03',
+  single: 0,
+  duplo: 1,
+  triplo: 0,
+  cri03: 0,
+  cri412: 0,
+});
+const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+const brl0 = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+const duvida = whatsappUrl(MSG_DUVIDA);
+---
+<main class="ck">
+  <form id="reservar" class="ck-caixa" data-tag={DETOX.tag} data-pacote={DETOX.nome} data-min={DETOX.minNoites} data-max-noites={DETOX.maxNoites} data-in={DETOX.checkInMin} data-out={DETOX.checkOutMax} data-bangalos={DETOX.totalBangalos} data-max={DETOX.maxHospedes}>
+    <a href="/pt/" class="ck-marca">Villa Arapiuns · Rio Arapiuns, Pará</a>
+    <h1 class="ck-h1">{DETOX.nome}</h1>
+    <p class="ck-promessa">{TEXTO_PROMESSA}</p>
+    <p class="ck-datas">{DETOX.datas}</p>
+
+    <div class="ck-linha">
+      <label><span>Chegada (check-in)</span><input type="date" name="chegada" required min={DETOX.checkInMin} max={DETOX.checkInMax} value={DETOX.checkInMin} /></label>
+      <label><span>Saída (check-out)</span><input type="date" name="saida" required min="2027-01-03" max={DETOX.checkOutMax} value="2027-01-03" /></label>
+    </div>
+
+    <p class="ck-rot">Quantos bangalôs?</p>
+    <div class="ck-oc">
+      {DETOX.ocupacoes.map((o, i) => (
+        <label>
+          <span>{o.nome}<small>{brl0(o.precoPessoa)}<span data-sufixo>/pessoa/noite</span></small></span>
+          <input type="number" inputmode="numeric" name={['single', 'duplo', 'triplo'][i]} min="0" max={DETOX.totalBangalos} value={i === 1 ? 1 : 0} data-pessoas={o.pessoas} data-preco={o.precoPessoa} data-oc={['single', 'duplo', 'triplo'][i]} aria-label={`Bangalôs ${o.nome}`} />
+        </label>
+      ))}
+    </div>
+    <div class="ck-linha">
+      <label><span>Crianças 0–3 (grátis)</span><input type="number" inputmode="numeric" name="cri03" min="0" max="10" value="0" /></label>
+      <label><span>Crianças 4–12 (50%)</span><input type="number" inputmode="numeric" name="cri412" min="0" max="10" value="0" /></label>
+    </div>
+    <p class="ck-criancas">{NOTA_CRIANCAS}</p>
+
+    <p class="ck-resumo" data-resumo>1 Duplo · {exemplo.noites} noites · {exemplo.pessoas} pessoas</p>
+    <p class="ck-aviso" data-aviso hidden></p>
+    <dl class="ck-total">
+      <dt>Total</dt>
+      <dd data-total-agora>{brl(exemplo.total)}</dd>
+    </dl>
+    <button type="submit" class="ck-btn" data-pagar-total>Pagar total</button>
+    <p class="ck-devolucao">{TEXTO_DEVOLUCAO}</p>
+    <p class="ck-nota">{TEXTO_CARTAO}</p>
+    <p class="ck-nota">{TEXTO_REFEICOES}</p>
+    <p class="ck-nota">{TEXTO_CANCELAMENTO}</p>
+    <p class="ck-prereserva" data-prereserva role="status" hidden>{TEXTO_ABRINDO}</p>
+
+    <nav class="ck-links" aria-label="Saiba mais">
+      <a href="/pt/detox-pos-ano-novo/">O retiro</a>
+      <a href="/pt/lp/detox-pos-reveillon/#incluido">O que está incluído</a>
+      <a href="/pt/lp/detox-pos-reveillon/#chegar">Como chegar</a>
+      <a href="/pt/lp/detox-pos-reveillon/#faq">Perguntas frequentes</a>
+      <a href={duvida} target="_blank" rel="noopener noreferrer">Tirar dúvidas · WhatsApp {telefoneLegivel()}</a>
+    </nav>
+  </form>
+</main>
+
+<script>
+  import { lerUtmSessao } from '@/lib/utm-sessao';
+  import {
+    DETOX,
+    MSG_DATAS,
+    MSG_NOITES,
+    MSG_VAZIO,
+    TEXTO_CAPACIDADE,
+    linkDetox,
+    totalDetox,
+  } from '@/data/detox-tabela';
+
+  const f = document.querySelector<HTMLFormElement>('#reservar')!;
+  const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+  const val = (nome: string) => Math.max(Math.floor(+((f.elements.namedItem(nome) as HTMLInputElement | null)?.value ?? 0) || 0), 0);
+  const DIA = 864e5;
+
+  function isoMais(iso: string, dias: number): string {
+    return new Date(Date.parse(`${iso}T00:00:00Z`) + dias * DIA).toISOString().slice(0, 10);
+  }
+
+  function ajustarDatas() {
+    const chegada = f.elements.namedItem('chegada') as HTMLInputElement;
+    const saida = f.elements.namedItem('saida') as HTMLInputElement;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(chegada.value)) return;
+    if (chegada.min && chegada.value < chegada.min) chegada.value = chegada.min;
+    if (chegada.max && chegada.value > chegada.max) chegada.value = chegada.max;
+    const minSaida = isoMais(chegada.value, DETOX.minNoites);
+    saida.min = minSaida;
+    saida.max = DETOX.checkOutMax;
+    if (saida.value < minSaida) saida.value = minSaida;
+    if (saida.value > DETOX.checkOutMax) saida.value = DETOX.checkOutMax;
+  }
+
+  function pedido() {
+    const chegada = (f.elements.namedItem('chegada') as HTMLInputElement).value;
+    const saida = (f.elements.namedItem('saida') as HTMLInputElement).value;
+    return {
+      checkIn: chegada,
+      checkOut: saida,
+      single: val('single'),
+      duplo: val('duplo'),
+      triplo: val('triplo'),
+      cri03: val('cri03'),
+      cri412: val('cri412'),
+    };
+  }
+
+  function calc() {
+    ajustarDatas();
+    const p = pedido();
+    const r = totalDetox(p);
+    const nomes = [...f.querySelectorAll<HTMLInputElement>('[data-oc]')].flatMap((i) => {
+      const q = Math.max(Math.floor(+i.value || 0), 0);
+      return q ? [`${q} ${i.getAttribute('aria-label')!.replace('Bangalôs ', '')}`] : [];
+    });
+    const criancas = p.cri03 + p.cri412;
+    f.querySelector('[data-resumo]')!.textContent = `${nomes.join(' + ') || 'escolha os bangalôs'}${criancas ? ` + ${criancas} criança(s)` : ''} · ${r.noites || 0} noites · ${r.pessoas} pessoas`;
+    const aviso = f.querySelector<HTMLElement>('[data-aviso]')!;
+    const botao = f.querySelector<HTMLButtonElement>('[data-pagar-total]')!;
+    const mensagens = { datas: MSG_DATAS, noites: MSG_NOITES, vazio: MSG_VAZIO, capacidade: TEXTO_CAPACIDADE, ok: '' };
+    aviso.hidden = r.ok;
+    aviso.textContent = r.ok ? '' : mensagens[r.motivo];
+    botao.disabled = !r.ok;
+    f.querySelector('[data-total-agora]')!.textContent = r.ok ? brl(r.total) : '—';
+    return r;
+  }
+
+  f.addEventListener('input', () => { calc(); });
+
+  const pre = f.querySelector<HTMLElement>('[data-prereserva]')!;
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const r = calc();
+    if (!r.ok) return;
+    pre.hidden = false;
+    const u = lerUtmSessao(location.search, sessionStorage);
+    (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.('event', 'click_reservar', {
+      pacote: DETOX.nome, modo: 'total', forma_pagamento: 'cartao', destino: 'infinitepay', pagina: location.pathname,
+      codigo: 'nenhum',
+      utm_source: u.utm_source, utm_campaign: u.utm_campaign, utm_content: u.utm_content, transport_type: 'beacon',
+    });
+    window.open(linkDetox(r.total), '_blank', 'noopener');
+  });
+
+  calc();
+</script>
+
+<style>
+  .ck { min-height: 100svh; background: var(--color-areia-clara); display: flex; justify-content: center; padding: 1rem .9rem 2rem; }
+  .ck-caixa { width: 100%; max-width: 30rem; }
+  .ck-marca { font-family: var(--font-label); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--color-areia-funda); }
+  .ck-h1 { font-size: 1.9rem; line-height: 1.05; margin-top: .35rem; }
+  .ck-promessa { margin-top: .35rem; font-size: .95rem; color: var(--color-mar-fundo); }
+  .ck-datas { margin-top: .5rem; font-size: .85rem; color: var(--color-mar-fundo); }
+  .ck-criancas { margin-top: .4rem; font-size: .78rem; line-height: 1.35; color: var(--color-mar-fundo); }
+  .ck-linha, .ck-oc { display: grid; gap: .5rem; margin-top: .6rem; }
+  .ck-linha { grid-template-columns: 1fr 1fr; }
+  .ck-oc { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: .3rem; }
+  .ck label > span { display: block; font-family: var(--font-label); font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--color-areia-funda); }
+  .ck label small { display: block; text-transform: none; letter-spacing: 0; color: var(--color-mar); font-family: var(--font-sans); font-size: .72rem; }
+  .ck input { width: 100%; padding: .6rem; font-size: 1.05rem; border: 1px solid var(--color-areia-sol); background: #fff; color: var(--color-mar-fundo); }
+  .ck-total { display: grid; grid-template-columns: 1fr auto; gap: .15rem .5rem; margin-top: .3rem; font-size: .9rem; align-items: baseline; }
+  .ck-resumo { margin-top: .8rem; padding-top: .6rem; border-top: 1px solid var(--color-areia-sol); font-size: .78rem; color: var(--color-mar); }
+  .ck-aviso { margin-top: .6rem; font-weight: 700; color: var(--color-mar-fundo); }
+  .ck-rot { margin-top: .7rem; font-weight: 700; font-size: .85rem; color: var(--color-mar-fundo); }
+  .ck-total dd { text-align: right; font-weight: 700; }
+  .ck-btn { display: block; width: 100%; margin-top: .7rem; padding: 1rem; background: var(--color-ceu); color: #fff; font-weight: 800; font-size: 1.1rem; border-radius: .25rem; text-align: center; }
+  .ck-btn:hover { background: var(--color-ceu-hover); color: #fff; }
+  .ck-btn:disabled { opacity: .45; cursor: not-allowed; }
+  .ck-devolucao { margin-top: .5rem; text-align: center; font-weight: 700; font-size: .85rem; color: var(--color-mar-fundo); }
+  .ck-prereserva { margin-top: .6rem; padding: .7rem; text-align: center; font-weight: 700; background: var(--color-espuma); color: var(--color-mar-fundo); }
+  .ck-nota { margin-top: .5rem; font-size: .75rem; text-align: center; color: var(--color-mar-fundo); }
+  .ck-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem .9rem; margin-top: 1.4rem; font-size: .78rem; }
+  .ck-links a { color: var(--color-ceu); text-decoration: underline; }
+</style>

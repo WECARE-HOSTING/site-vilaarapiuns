@@ -40,14 +40,17 @@ interface Props {
   /** true: precoPessoa das ocupações é por noite (× noites). */
   porNoite?: boolean;
   /**
-   * Sem preço público. Quando vem preenchida, a tabela, o sinal e os botões
-   * de pagamento saem, e o visitante pede a condição no WhatsApp com este texto.
+   * Quando vem preenchida e não há reservaHref, a tabela e os botões de
+   * pagamento saem, e o visitante pede a condição no WhatsApp com este texto.
    * A LP do Réveillon não passa a prop.
    */
   condicaoMensagem?: string;
+  /** Checkout. Com isto, Reservar abre a página de pagamento e o WhatsApp fica só para dúvida. */
+  reservaHref?: string;
 }
 const p = Astro.props;
 const linkCondicao = p.condicaoMensagem ? whatsappUrl(p.condicaoMensagem) : null;
+const semCalculadora = Boolean(p.condicaoMensagem || p.reservaHref);
 const fim = new Date(Date.parse(p.dataMax + 'T00:00:00Z') + p.minNoites * 864e5).toISOString().slice(0, 10);
 const WA = `https://wa.me/${SITE.contact.whatsapp}`;
 /** Link público InfinitePay: pay.infinitepay.io/{InfiniteTag}/{valor com vírgula}. Sem valor dá 500. */
@@ -65,7 +68,7 @@ const msgPadrao = `Oi! Quero reservar: ${p.pacoteNome}`;
       <h1 style="color:#fff;text-shadow:0 2px 16px rgb(0 0 0 / .45)" class="font-display text-4xl sm:text-6xl leading-[1.05] mt-3 max-w-3xl">{p.h1}</h1>
       <p class="mt-5 text-lg sm:text-xl max-w-2xl text-espuma">{p.promessa}</p>
       <ul class="mt-6 flex flex-wrap gap-2">{p.campo.map((c) => <li class="lp-chip">{c}</li>)}</ul>
-      {!p.condicaoMensagem && !p.datasFixas && (
+      {!semCalculadora && !p.datasFixas && (
         <div data-rapido class="mt-6 grid grid-cols-2 gap-2 max-w-md text-mar-fundo">
           <label class="block"><span class="lp-rotulo" style="color:#fff">Chegada (check-in)</span>
             <input type="date" name="r-chegada" min={p.dataMin} max={p.dataMax} value={p.dataMin} class="lp-campo bg-white" /></label>
@@ -74,13 +77,16 @@ const msgPadrao = `Oi! Quero reservar: ${p.pacoteNome}`;
           <p data-rapido-resumo class="col-span-2 text-sm text-espuma"></p>
         </div>
       )}
-      <p class={`${p.datasFixas || p.condicaoMensagem ? 'mt-8' : 'mt-4'} flex flex-wrap gap-3`}>
-        {linkCondicao ? (
+      <p class={`${p.datasFixas || semCalculadora ? 'mt-8' : 'mt-4'} flex flex-wrap gap-3`}>
+        {p.reservaHref ? (
+          <a href={p.reservaHref} class="btn btn-primario" data-cta="reservar_detox_lp">Reservar</a>
+        ) : linkCondicao ? (
           <a href={linkCondicao} class="btn btn-primario" target="_blank" rel="noopener noreferrer" data-cta="whatsapp_detox_lp">Falar no WhatsApp</a>
         ) : (
           <a href={linkCheckoutReveillon('lp-hero')} class="btn btn-primario" data-cta="reservar_reveillon_lp">Reserve pelo link</a>
         )}
-        {linkCondicao && <a href={linkCondicao} class="lp-btn-claro" target="_blank" rel="noopener">Consultar no WhatsApp</a>}
+        {p.reservaHref && linkCondicao && <a href={linkCondicao} class="lp-btn-claro" target="_blank" rel="noopener noreferrer">Tirar dúvidas</a>}
+        {!p.reservaHref && linkCondicao && <a href={linkCondicao} class="lp-btn-claro" target="_blank" rel="noopener">Consultar no WhatsApp</a>}
       </p>
     </div>
   </section>
@@ -118,7 +124,21 @@ const msgPadrao = `Oi! Quero reservar: ${p.pacoteNome}`;
     </div>
   </section>
 
-  {p.condicaoMensagem ? (
+  {p.reservaHref ? (
+    <section class="secao" id="reservar">
+      <div class="container-editorial">
+        <h2 class="font-display text-titulo">Valores</h2>
+        <p class="mt-4 text-xl font-semibold">O valor é por pessoa, por noite, pela ocupação do bangalô. A conta fecha na reserva.</p>
+        <p class="mt-3">Café da manhã, almoço e jantar incluídos. Yoga e meditação guiadas.</p>
+        <p class="mt-5 flex flex-wrap gap-3">
+          <a href={p.reservaHref} class="btn btn-primario" data-cta="reservar_detox_lp_valores">Reservar</a>
+          {linkCondicao && <a href={linkCondicao} class="btn btn-secundario" target="_blank" rel="noopener noreferrer">Tirar dúvidas</a>}
+        </p>
+        {p.aParte && <p class="mt-4 text-sm"><strong>À parte:</strong> {p.aParte.join(' · ')}</p>}
+        <p class="mt-6">A Villa tem {p.totalBangalos} bangalôs.</p>
+      </div>
+    </section>
+  ) : p.condicaoMensagem ? (
     <section class="secao" id="reservar">
       <div class="container-editorial">
         <h2 class="font-display text-titulo">Valores</h2>
@@ -202,7 +222,7 @@ const msgPadrao = `Oi! Quero reservar: ${p.pacoteNome}`;
     </div>
   </section>
 
-  {!p.condicaoMensagem && <a href={linkCheckoutReveillon('lp-sticky')} class="lp-sticky sm:hidden" data-cta="reservar_reveillon_lp_sticky">Reserve pelo link</a>}
+  {p.reservaHref ? <a href={p.reservaHref} class="lp-sticky sm:hidden" data-cta="reservar_detox_lp_sticky">Reservar</a> : !p.condicaoMensagem && <a href={linkCheckoutReveillon('lp-sticky')} class="lp-sticky sm:hidden" data-cta="reservar_reveillon_lp_sticky">Reserve pelo link</a>}
 </div>
 
 <script>
