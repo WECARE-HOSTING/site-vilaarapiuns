@@ -237,6 +237,19 @@ test('textos da página e um código só', () => {
     assert.match(dic.reveillon.a11, /\+55 11 96851-8330/, idioma);
     assert.doesNotMatch(dic.reveillon.a11, /30\s*%|R\$|7\.650|7650|5\.100|4\.250/, idioma);
   }
+  const regras = {
+    pt: /O Réveillon tem regra própria\. A reserva direta no site é com pagamento integral no cartão\. Cancelamento pedido até 13\/12\/2026: 50% de reembolso\. De 14\/12\/2026 em diante, ou no-show: sem reembolso\. A reserva pode ser transferida para outra pessoa sem custo\.$/,
+    en: /New Year's Eve has its own rule\. A booking made on the site is paid in full by card\. A cancellation requested until 13 December 2026 is refunded at 50%\. From 14 December 2026, or no-show, there is no refund\. The booking can be transferred to another person at no charge\.$/,
+    es: /El Fin de Año tiene una regla propia\. La reserva directa en el sitio se paga íntegra con tarjeta\. La cancelación pedida hasta el 13 de diciembre de 2026 se reembolsa al 50%\. A partir del 14 de diciembre de 2026, o si no se presenta, no hay devolución\. La reserva se puede transferir a otra persona sin costo\.$/,
+    de: /Silvester hat eine eigene Regel\. Eine direkte Buchung auf der Website wird vollständig per Karte bezahlt\. Eine bis zum 13\. Dezember 2026 beantragte Stornierung wird zu 50 % erstattet\. Ab dem 14\. Dezember 2026 oder bei Nichterscheinen gibt es keine Rückerstattung\. Die Buchung kann kostenlos auf eine andere Person übertragen werden\.$/,
+    ja: /年越しには別の規定があります。サイトでの直接予約は、カードで全額お支払いいただきます。2026年12月13日までのキャンセルは50%を返金いたします。2026年12月14日以降、またはご連絡なくお越しにならない場合は返金いたしません。ご予約は別の方へ無料で譲渡できます。$/,
+  };
+  for (const [idioma, regra] of Object.entries(regras)) {
+    const dic = JSON.parse(readFileSync(`src/i18n/${idioma}.json`, 'utf8'));
+    assert.match(dic.pacote.cancelaD, regra, idioma);
+    assert.doesNotMatch(dic.pacote.cancelaD, /\d+\s*(pessoas|people|guests|Gäste|huéspedes|名)/, idioma);
+  }
+  assert.match(readFileSync('public/llms.txt', 'utf8'), /packages other than Réveillon, groups and the Post-New Year Detox\):\*\* 30% deposit holds the dates/);
   assert.equal(TEXTO_REFEICOES, 'Café da manhã, almoço e jantar incluídos.');
   assert.equal(TEXTO_PIX_CONFERE, 'A reserva só fica confirmada depois que a Villa conferir o pagamento.');
   assert.equal(TEXTO_ABRINDO, 'Abrindo o pagamento…');
