@@ -69,7 +69,7 @@ Esse é o argumento para ficar mais tempo, e preferimos dizer isso direto a deix
 
 ## O que levar
 
-O sol é o risco de verdade, não a fauna: você está perto da Linha do Equador, no sol, ao lado de uma água que reflete a luz. Chapéu, manga comprida, protetor solar de fator alto.
+O sol é o risco de verdade, não a fauna: você está perto da Linha do Equador, sob sol forte, ao lado de uma água que reflete a luz. Chapéu, manga comprida, protetor solar de fator alto.
 
 Repelente para as trilhas de mata no fim da tarde — embora a praia em si não tenha mosquito, o que surpreende gente o bastante pra termos escrito sobre isso à parte.
 
