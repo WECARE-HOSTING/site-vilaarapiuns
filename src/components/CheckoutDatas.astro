@@ -59,8 +59,8 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     </div>
     <p class="ck-criancas" data-criancas></p>
 
-    <p class="ck-resumo" data-resumo>Escolha as datas.</p>
-    <p class="ck-aviso" data-aviso>Escolha o check-in e o check-out.</p>
+    <p class="ck-resumo" data-resumo>Escolha o check-in e o check-out.</p>
+    <p class="ck-aviso" data-aviso hidden></p>
     <p class="ck-pacote" data-pacote-linha hidden>
       <a data-pacote-reveillon href={PACOTE_REVEILLON_HREF}>{LINK_PACOTE_ROTULO}</a>
     </p>
@@ -75,7 +75,7 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     <button type="submit" class="ck-btn" data-pagar-total disabled>Pagar total</button>
     <a class="ck-btn" data-whatsapp href={duvida} hidden target="_blank" rel="noopener noreferrer">Reservar pelo WhatsApp</a>
     <p class="ck-nota" data-pagamento hidden>{TEXTO_PAGAMENTO}</p>
-    <p class="ck-nota">{TEXTO_CARTAO}</p>
+    <p class="ck-nota" data-cartao hidden>{TEXTO_CARTAO}</p>
     <p class="ck-nota" data-refeicoes>{TEXTO_REFEICOES_GERAL}</p>
     <p class="ck-nota">{TEXTO_FORA}</p>
     <p class="ck-prereserva" data-prereserva role="status" hidden>{TEXTO_ABRINDO}</p>
@@ -90,7 +90,7 @@ const duvida = whatsappUrl(MSG_DUVIDA);
 
 <script>
   import { lerUtmSessao } from '@/lib/utm-sessao';
-  import { NOTA_CRIANCAS, TEXTO_CANCELAMENTO, TEXTO_CAPACIDADE, TEXTO_REFEICOES } from '@/data/detox-tabela';
+  import { NOTA_CRIANCAS, TEXTO_CANCELAMENTO, TEXTO_CAPACIDADE } from '@/data/detox-tabela';
   import {
     DIARIA_GERAL_PP,
     LIMPEZA_ESTADIA,
@@ -145,8 +145,14 @@ const duvida = whatsappUrl(MSG_DUVIDA);
       return q ? [`${q} ${i.getAttribute('aria-label')!.replace('Bangalôs ', '')}`] : [];
     });
     const criancas = p.cri03 + p.cri412;
-    const quando = p.checkIn && p.checkOut ? `${dataBr(p.checkIn)}–${dataBr(p.checkOut)} · ` : '';
-    f.querySelector('[data-resumo]')!.textContent = `${quando}${nomes.join(' + ') || 'escolha os bangalôs'}${criancas ? ` + ${criancas} criança(s)` : ''} · ${r.noites || 0} noites · ${r.adultos} adultos`;
+    const rotulo = (n: number, um: string, varios: string) => `${n} ${n === 1 ? um : varios}`;
+    const resumo = f.querySelector('[data-resumo]')!;
+    if (!p.checkIn || !p.checkOut) resumo.textContent = MSG_DATAS;
+    else {
+      const quando = `${dataBr(p.checkIn)}–${dataBr(p.checkOut)} · `;
+      const criancaTxt = criancas ? ` + ${rotulo(criancas, 'criança', 'crianças')}` : '';
+      resumo.textContent = `${quando}${nomes.join(' + ') || 'escolha os bangalôs'}${criancaTxt} · ${rotulo(r.noites || 0, 'noite', 'noites')} · ${rotulo(r.adultos, 'adulto', 'adultos')}`;
+    }
 
     const mensagens = {
       datas: MSG_DATAS,
@@ -163,8 +169,9 @@ const duvida = whatsappUrl(MSG_DUVIDA);
       ok: '',
     };
     const aviso = f.querySelector<HTMLElement>('[data-aviso]')!;
-    aviso.hidden = r.motivo === 'ok';
-    aviso.textContent = mensagens[r.motivo];
+    const semDatas = !p.checkIn || !p.checkOut;
+    aviso.hidden = semDatas || r.motivo === 'ok';
+    aviso.textContent = semDatas || r.motivo === 'ok' ? '' : mensagens[r.motivo];
 
     const pacote = f.querySelector<HTMLElement>('[data-pacote-linha]')!;
     pacote.hidden = !r.mostraPacoteReveillon;
@@ -188,6 +195,8 @@ const duvida = whatsappUrl(MSG_DUVIDA);
 
     const pagamento = f.querySelector<HTMLElement>('[data-pagamento]')!;
     pagamento.hidden = r.destino !== 'infinitepay';
+    const cartao = f.querySelector<HTMLElement>('[data-cartao]')!;
+    cartao.hidden = r.destino !== 'infinitepay';
 
     const cancelamento = f.querySelector<HTMLElement>('[data-cancelamento]')!;
     const textoRegra = r.familia === 'detox' ? TEXTO_CANCELAMENTO : (r.textoCancelamento || r.notaCancelamento || '');
@@ -213,7 +222,7 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     f.querySelector<HTMLElement>('[data-tarifa-base]')!.hidden = r.familia === 'detox';
 
     const refeicoes = f.querySelector<HTMLElement>('[data-refeicoes]')!;
-    refeicoes.textContent = r.familia === 'detox' ? TEXTO_REFEICOES : TEXTO_REFEICOES_GERAL;
+    refeicoes.textContent = TEXTO_REFEICOES_GERAL;
 
     const nota = f.querySelector<HTMLElement>('[data-criancas]')!;
     nota.textContent = r.familia === 'detox' ? NOTA_CRIANCAS : '';

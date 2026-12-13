@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { join } from 'node:path';
 import { test } from 'node:test';
 
 import { DETOX, TEXTO_CANCELAMENTO } from '../src/data/detox-tabela.ts';
@@ -96,7 +97,7 @@ test('2 adultos, 2 noites em 01–03/03/2027 = 3.750, sem link enquanto o cancel
   assert.equal(r.linkPagamento, null);
   assert.equal(r.textoCancelamento, null);
   assert.equal(r.notaCancelamento, NOTA_CANCELAMENTO_WHATSAPP);
-  assert.match(r.conta, /^850 × 2 adultos × 2 noites \+ R\$ 350 de limpeza = R\$\s*3\.750,00$/);
+  assert.match(r.conta, /^R\$ 850 × 2 adultos × 2 noites \+ R\$ 350 de limpeza = R\$\s*3\.750,00$/);
   const texto = decodeURIComponent(r.linkWhatsapp.split('text=')[1]);
   assert.match(texto, /01\/03\/2027/);
   assert.match(texto, /03\/03\/2027/);
@@ -303,6 +304,21 @@ test('Detox com criança de 4 a 12 separa a linha e o total fecha', () => {
   assert.match(readFileSync('src/components/CheckoutDatas.astro', 'utf8'), /data-detox-nota hidden>\{NOTA_DETOX\}/);
   assert.match(readFileSync('src/components/CheckoutDatas.astro', 'utf8'), /data-pagamento hidden/);
   assert.match(readFileSync('src/components/CheckoutDatas.astro', 'utf8'), /pagamento\.hidden = r\.destino !== 'infinitepay'/);
+  assert.match(readFileSync('src/components/CheckoutDatas.astro', 'utf8'), /cartao\.hidden = r\.destino !== 'infinitepay'/);
+  assert.doesNotMatch(readFileSync('src/components/CheckoutDatas.astro', 'utf8'), /Yoga e meditação guiadas|criança\(s\)/);
+  assert.match(readFileSync('src/data/detox-tabela.ts', 'utf8'), /Yoga e meditação guiadas/);
+  const duas = cotarDatas({
+    checkIn: '2027-01-02',
+    checkOut: '2027-01-04',
+    single: 0,
+    duplo: 2,
+    triplo: 0,
+    cri03: 0,
+    cri412: 2,
+  }, { hoje: '2027-01-01' });
+  assert.equal(duas.total, 9600);
+  assert.match(duas.conta, /2 crianças/);
+  assert.doesNotMatch(duas.conta, /criança\(s\)/);
 });
 
 test('estadia de Detox mostra o cancelamento da tabela, sem copiar o texto', () => {
@@ -358,6 +374,26 @@ test('a tarifa aparece por extenso e a cópia nova não usa os atalhos proibidos
   }
   const pt = JSON.parse(readFileSync('src/i18n/pt.json', 'utf8'));
   assert.equal(pt.modo.condPousada, '2 noites · bangalô duplo');
+});
+
+function listarTexto(dir, acc = []) {
+  for (const nome of readdirSync(dir)) {
+    const caminho = join(dir, nome);
+    if (statSync(caminho).isDirectory()) {
+      listarTexto(caminho, acc);
+      continue;
+    }
+    if (/\.(astro|ts|tsx|js|mjs|cjs|json|md|txt|css|html|svg|xml)$/i.test(nome)) acc.push(caminho);
+  }
+  return acc;
+}
+
+test('areia branca não aparece em src nem em public', () => {
+  for (const raiz of ['src', 'public']) {
+    for (const arquivo of listarTexto(raiz)) {
+      assert.doesNotMatch(readFileSync(arquivo, 'utf8'), /areia branca/i, arquivo);
+    }
+  }
 });
 
 test('llms.txt publica a diária geral e não o preço da semana do Réveillon', () => {

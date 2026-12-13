@@ -236,7 +236,7 @@ function rotulo(n: number, um: string, varios: string): string {
 }
 
 function contaGeral(adultos: number, noites: number, total: number): string {
-  return `${DIARIA_GERAL_PP} × ${rotulo(adultos, 'adulto', 'adultos')} × ${rotulo(noites, 'noite', 'noites')} + R$ ${LIMPEZA_ESTADIA} de limpeza = ${reais(total)}`;
+  return `R$ ${DIARIA_GERAL_PP} × ${rotulo(adultos, 'adulto', 'adultos')} × ${rotulo(noites, 'noite', 'noites')} + R$ ${LIMPEZA_ESTADIA} de limpeza = ${reais(total)}`;
 }
 
 function contaDetox(pedido: PedidoDatas, noites: number, total: number): string {

@@ -49,7 +49,7 @@ Se o destino é o próprio Alter do Chão, a viagem acabou. Se é o Arapiuns, fa
 
 ## Etapa 3 — De Alter do Chão até o Arapiuns
 
-De Alter do Chão são **cerca de 1h30**, rio acima, até a Villa Arapiuns. Você sai do Tapajós, entra no Arapiuns, e a água muda de cara pelo caminho: mais clara, mais quieta, com bancos de areia branca surgindo dos dois lados.
+De Alter do Chão são **cerca de 1h30**, rio acima, até a Villa Arapiuns. Você sai do Tapajós, entra no Arapiuns, e a água muda de cara pelo caminho: mais clara, mais quieta, com praias surgindo dos dois lados.
 
 Duas coisas costumam pegar as pessoas de surpresa aqui.
 
@@ -69,7 +69,7 @@ Esse é o argumento para ficar mais tempo, e preferimos dizer isso direto a deix
 
 ## O que levar
 
-O sol é o risco de verdade, não a fauna: você está perto da Linha do Equador, sobre areia branca, ao lado de uma água que reflete a luz. Chapéu, manga comprida, protetor solar de fator alto.
+O sol é o risco de verdade, não a fauna: você está perto da Linha do Equador, no sol, ao lado de uma água que reflete a luz. Chapéu, manga comprida, protetor solar de fator alto.
 
 Repelente para as trilhas de mata no fim da tarde — embora a praia em si não tenha mosquito, o que surpreende gente o bastante pra termos escrito sobre isso à parte.
 

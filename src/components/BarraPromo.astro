@@ -11,12 +11,12 @@ const preservarDetox = caminho.startsWith('/pt/detox');
 const naRotaReveillon = caminho === '/pt/reveillon/' || caminho.startsWith('/pt/lp/reveillon/');
 const faixaDesktop = naRotaReveillon
   ? 'Vire o ano na água cristalina do Rio Arapiuns.'
-  : 'Vire o ano na areia branca do Rio Arapiuns.';
+  : 'Vire o ano no Rio Arapiuns.';
 const linkRev = (origem) => `/pt/lp/pagar-reveillon/?${new URLSearchParams({ utm_source: 'site', utm_medium: 'cta', utm_campaign: 'reveillon2026', utm_content: origem })}`;
 ---
 {mostra && preservarDetox && (
   <div class="barra-promo" role="region" aria-label="Pacotes de virada">
-    <span class="hidden sm:inline">Vire o ano na areia branca do Rio Arapiuns.</span>
+    <span class="hidden sm:inline">Vire o ano no Rio Arapiuns.</span>
     <span class="sm:hidden">Réveillon e Detox no Arapiuns</span>
     {rev && <a href="/pt/lp/pagar-reveillon/" data-promo="reveillon" data-promo-acao="pagar" data-promo-origem="barra">Garanta o Réveillon</a>}
     {det && <a href="/pt/lp/pagar-detox/" data-promo="detox" data-promo-acao="pagar" data-promo-origem="barra">Garanta o Detox</a>}
