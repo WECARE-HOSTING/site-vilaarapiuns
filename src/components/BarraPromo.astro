@@ -6,7 +6,7 @@ const caminho = Astro.url.pathname;
 const agora = new Date();
 const rev = agora < new Date('2027-01-03T00:00:00-03:00');
 const det = agora < new Date('2027-01-11T00:00:00-03:00');
-const mostra = caminho.startsWith('/pt/') && !caminho.startsWith('/pt/lp/pagar-') && !caminho.startsWith('/pt/lp/detox-pos-reveillon') && (rev || det);
+const mostra = caminho.startsWith('/pt/') && !caminho.startsWith('/pt/lp/pagar-') && !caminho.startsWith('/pt/lp/detox-pos-reveillon') && !caminho.startsWith('/pt/reservar-datas') && (rev || det);
 const preservarDetox = caminho.startsWith('/pt/detox');
 const naRotaReveillon = caminho === '/pt/reveillon/' || caminho.startsWith('/pt/lp/reveillon/');
 const faixaDesktop = naRotaReveillon

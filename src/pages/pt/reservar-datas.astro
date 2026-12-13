@@ -1,0 +1,12 @@
+---
+/**
+ * Checkout de qualquer data. noindex, como pagar-reveillon e pagar-detox.
+ * Sem preço no JSON-LD (semSchemaNegocio).
+ */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import CheckoutDatas from '@/components/CheckoutDatas.astro';
+import { TEXTO_FORA, TEXTO_REFEICOES_GERAL } from '@/data/tarifa-geral';
+---
+<BaseLayout locale="pt" pageKey="book" title="Reservar datas | Villa Arapiuns | Rio Arapiuns" description={`Reserve as datas na Villa Arapiuns, no Rio Arapiuns. ${TEXTO_REFEICOES_GERAL} ${TEXTO_FORA}`} imageAlt="Rio Arapiuns em frente à Villa" indexavel={false} caminho="/pt/reservar-datas/" semSchemaNegocio>
+  <CheckoutDatas />
+</BaseLayout>

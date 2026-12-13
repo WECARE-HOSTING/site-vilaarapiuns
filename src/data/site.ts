@@ -305,14 +305,18 @@ const DUVIDA_DETOX: Record<string, string> = {
   ja: 'こんにちは。2027年1月1日から10日までのデトックス・リトリートについて質問があります。',
 };
 
-/** "Reservar" do header/menu/rodapé abre o checkout PT (decisão do Leonardo, 31/10).
- *  Detox em português → pagar-detox. Detox nos outros idiomas continua no WhatsApp,
- *  sem preço. O restante → pagar-reveillon. /reservar/ continua no ar. */
+/** "Reservar" do header, do menu e do rodapé.
+ *  Detox em português → pagar-detox. Detox nos outros idiomas continua no WhatsApp.
+ *  Páginas do Réveillon continuam no checkout do pacote fechado.
+ *  O restante em português abre o calendário /pt/reservar-datas/.
+ *  EN/ES/DE/JA ficam no caminho que já tinham. /reservar/ continua no ar. */
 export function checkoutReservar(pathname: string, origem = 'menu'): string {
   if (pathname.includes('detox')) {
     if (pathname.includes('/pt/')) return '/pt/lp/pagar-detox/#reservar';
     const idioma = pathname.split('/').filter(Boolean)[0] ?? 'en';
     return whatsappUrl(DUVIDA_DETOX[idioma] ?? DUVIDA_DETOX.en);
   }
+  if (pathname.includes('reveillon')) return linkCheckoutReveillon(origem);
+  if (pathname.includes('/pt/')) return '/pt/reservar-datas/';
   return linkCheckoutReveillon(origem);
 }
