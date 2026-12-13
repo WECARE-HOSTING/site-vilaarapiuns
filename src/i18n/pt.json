@@ -77,7 +77,7 @@
   },
   "desc": {
     "home": "Site oficial da Villa Arapiuns: pousada na Amazônia com 13 bangalôs no Rio Arapiuns, a 1h30 de Alter do Chão. Reserve direto com a casa pelo WhatsApp +55 11 96851-8330.",
-    "lodge": "Pousada no Rio Arapiuns, a 1h30 de Alter do Chão: 13 bangalôs entre a floresta e a areia branca. Réveillon e praias.",
+    "lodge": "Pousada no Rio Arapiuns, a 1h30 de Alter do Chão: 13 bangalôs entre a floresta e o rio. Réveillon e praias.",
     "dining": "A mesa da Villa Arapiuns: peixe do rio, farinha da comunidade, café passado na hora — e a Piracaia à beira-rio.",
     "experiences": "Trilhas, canoa, praia e oficinas com as comunidades ribeirinhas do Arapiuns.",
     "packages": "Pacotes saindo de Alter do Chão com roteiro fechado: uma noite com sete experiências, ou duas noites com dez.",
@@ -135,7 +135,7 @@
       },
       {
         "id": "agua",
-        "assunto": "A água cristalina e a areia branca",
+        "assunto": "A água cristalina do rio",
         "alt": "Banco de areia dentro do rio, com a água rasa tão clara que se vê o fundo ondulado pela luz"
       },
       {
@@ -290,7 +290,7 @@
     "heroReelItens": [
       {
         "id": "aguaTransparente",
-        "legenda": "Água cristalina e areia branca",
+        "legenda": "Água cristalina do rio",
         "alt": "Banco de areia dentro do rio, com a água rasa tão clara que se vê o fundo ondulado pela luz"
       },
       {
@@ -337,7 +337,7 @@
     "heroPaisagem": [
       {
         "id": "praiaBranca",
-        "alt": "Banco de areia branca no Rio Arapiuns, com a água parada espelhando um céu de nuvens altas e uma cobertura de palha na ponta"
+        "alt": "Rio Arapiuns, com a água parada espelhando um céu de nuvens altas e uma cobertura de palha na ponta"
       },
       {
         "alt": "Banco de areia dourada avançando no rio sob um céu azul profundo com nuvens altas, com uma trilha de pegadas na areia"
@@ -378,7 +378,7 @@
     "porPax": "por pessoa / noite",
     "porPacote": "por pessoa / 1 noite",
     "porPacote2": "por pessoa / 2 noites",
-    "condPousada": "4 noites · quarto duplo",
+    "condPousada": "2 noites · bangalô duplo",
     "condPacote": "1 noite · saindo de Alter do Chão",
     "condPacote2": "2 noites · saindo de Alter do Chão"
   },
@@ -402,7 +402,7 @@
     "c2T": "Pavilhão de refeições",
     "c2D": "Teto de palha, mesa comprida de madeira, aberto para a floresta.",
     "c3T": "Praia de água doce",
-    "c3D": "Pé na areia, água cristalina e areia branca. É a frente da pousada.",
+    "c3D": "Água cristalina na frente da pousada.",
     "c4T": "Shala de Yoga",
     "c4D": "Espaço coberto para prática, ou para não fazer nada.",
     "viverT": "Como é viver aqui",
@@ -455,16 +455,16 @@
     "gente": "Com as comunidades",
     "nota": "Alguns passeios são pagos diretamente às famílias que recebem o grupo. Cada item diz onde entra.",
     "estacoesT": "O rio tem duas estações",
-    "estacoesI": "Não existe época ruim para vir — existem duas paisagens diferentes, e elas mudam o que se pode fazer. A água cristalina e a areia branca estão lá nas duas.",
+    "estacoesI": "Não existe época ruim para vir — existem duas paisagens diferentes, e elas mudam o que se pode fazer. A água cristalina está lá nas duas.",
     "cheiaT": "A cheia",
     "cheiaQuando": "janeiro a julho",
     "cheiaD": "O rio sobe e entra na floresta. Nascem os igapós, a mata alagada, e a canoa passa por dentro deles — navegando entre as copas das árvores, por onde no resto do ano se caminharia.",
     "secaT": "A seca",
     "secaQuando": "agosto a dezembro",
-    "secaD": "A água recua e as praias aparecem: bancos de areia branca que não existiam no semestre anterior, e que vão desaparecer outra vez quando o rio subir.",
+    "secaD": "A água recua e as praias aparecem: praias que não existiam no semestre anterior, e que vão desaparecer outra vez quando o rio subir.",
     "estacoesNota": "A água do Arapiuns é quente o ano todo. A diferença entre as estações é a paisagem, não o clima.",
     "figIgapoAlt": "Canoa de madeira azul e branca encostada na areia clara, diante de arbustos e palmeiras com o tronco submerso na água do igapó",
-    "figAguaTransparente": "Água cristalina e areia branca · o fundo à vista",
+    "figAguaTransparente": "Água cristalina · o fundo à vista",
     "figAguaTransparenteAlt": "Banco de areia dourada avançando para dentro do rio, com a água rasa tão clara que se vê o fundo ondulado pela luz",
     "figTucuxi": "Boto tucuxi",
     "figTucuxiAlt": "Dois botos tucuxi emergindo juntos na superfície de um rio, levantando respingo, a água refletindo o verde da mata",
@@ -492,7 +492,7 @@
       },
       {
         "titulo": "Ponta Grande",
-        "detalhe": "Pôr do sol na praia de areia branca, com banho de rio. Dá para ir de caiaque.",
+        "detalhe": "Fim de tarde na praia, com banho de rio. Dá para ir de caiaque.",
         "medida": "No pacote",
         "marcado": true
       },
@@ -808,7 +808,7 @@
     "v1T": "A piracaia de 31",
     "v1D": "O jantar da virada é o rito da casa: peixe do rio assado na areia, à luz de velas, servido em roda pela equipe que vive aqui.",
     "v2T": "A praia no primeiro dia",
-    "v2D": "Areia branca e água doce cristalina. O primeiro banho do ano é a poucos passos do bangalô.",
+    "v2D": "Água doce cristalina. O primeiro banho do ano é a poucos passos do bangalô.",
     "v3T": "Longe da multidão",
     "v3D": "Alter do Chão recebe dezenas de milhares de pessoas na virada. Perto o bastante para chegar; longe o bastante para dormir ouvindo o rio.",
     "figLuau": "O luau · velas e fogo na areia",
@@ -836,7 +836,7 @@
     "q6": "Posso fechar a Villa inteira?",
     "a6": "Exclusividade para grupos sob consulta: os 13 bangalôs, a shala, o pavilhão, o redário e a praia, sem ninguém de fora na data. Chame no WhatsApp.",
     "q7": "A água do rio é barrenta?",
-    "a7": "O Arapiuns não tem a água barrenta do Amazonas: é água doce, que corre sobre bancos de areia branca. Em frente à Villa, a água continua cristalina mesmo na cheia de janeiro. No WhatsApp a gente conta como o rio está na sua data.",
+    "a7": "O Arapiuns não tem a água barrenta do Amazonas: é água doce, que corre sobre bancos de areia. Em frente à Villa, a água continua cristalina mesmo na cheia de janeiro. No WhatsApp a gente conta como o rio está na sua data.",
     "notaFinal": "",
     "cta": "Consultar a virada no WhatsApp",
     "ctaPagina": "Ver o réveillon",
@@ -846,7 +846,7 @@
     "q9": "Quais são as datas do Réveillon 2026/27?",
     "a9": "De 28 de dezembro de 2026 a 2 de janeiro de 2027. O pacote é de 5 noites, a 1h30 de Alter do Chão.",
     "q10": "O que o pacote de Réveillon inclui?",
-    "a10": "A estadia de 5 noites, com yoga e meditação na shala, banho de rio e a praia de areia branca. No dia 31, a piracaia na areia. As refeições fazem parte da estadia."
+    "a10": "A estadia de 5 noites, com yoga e meditação na shala, banho de rio e a praia. No dia 31, a piracaia na areia. As refeições fazem parte da estadia."
   },
   "detox": {
     "h1": "Retiro Detox na Amazônia, de 1 a 10 de janeiro",
@@ -896,7 +896,7 @@
     "q6": "Como chego?",
     "a6": "Voo até Santarém (STM), traslado por terra até Alter do Chão e, de lá, 1h30 até a Villa. A logística combinamos com você antes da viagem.",
     "q7": "A água do rio é barrenta?",
-    "a7": "O Arapiuns não tem a água barrenta do Amazonas: é água doce, que corre sobre bancos de areia branca. Em frente à Villa, a água continua cristalina mesmo na cheia de janeiro. No WhatsApp a gente conta como o rio está na sua data.",
+    "a7": "O Arapiuns não tem a água barrenta do Amazonas: é água doce, que corre sobre bancos de areia. Em frente à Villa, a água continua cristalina mesmo na cheia de janeiro. No WhatsApp a gente conta como o rio está na sua data.",
     "ctaFinalD": "Diga quantas pessoas são e quando querem chegar.",
     "ctaPagina": "Ver o Detox",
     "nome": "Detox pós-Ano Novo",
@@ -1007,7 +1007,7 @@
           },
           {
             "id": "aguaTransparente",
-            "leg": "Água cristalina e areia branca",
+            "leg": "Água cristalina do rio",
             "alt": "Banco de areia dentro do rio, com a água rasa tão clara que o fundo aparece ondulado pela luz"
           },
           {
@@ -1210,7 +1210,7 @@
     "skipToContent": "Ir para o conteúdo"
   },
   "seo": {
-    "ogImageAlt": "Banco de areia branca no Rio Arapiuns, com quiosque de palha, na Villa Arapiuns"
+    "ogImageAlt": "Rio Arapiuns, com quiosque de palha, na Villa Arapiuns"
   },
   "carousel": {
     "heroLabel": "A Villa Arapiuns em trinta fotos",

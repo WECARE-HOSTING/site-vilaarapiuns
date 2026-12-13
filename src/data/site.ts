@@ -305,14 +305,30 @@ const DUVIDA_DETOX: Record<string, string> = {
   ja: 'こんにちは。2027年1月1日から10日までのデトックス・リトリートについて質問があります。',
 };
 
-/** "Reservar" do header/menu/rodapé abre o checkout PT (decisão do Leonardo, 31/10).
- *  Detox em português → pagar-detox. Detox nos outros idiomas continua no WhatsApp,
- *  sem preço. O restante → pagar-reveillon. /reservar/ continua no ar. */
+/**
+ * Mesma frase de `whatsapp.home` em cada idioma. O header Book de EN/ES/DE/JA
+ * usa esta mensagem, igual ao botão do corpo da home. O teste compara com o dicionário.
+ */
+const RESERVA_FORA: Record<string, string> = {
+  en: "Hello! I'm writing from the Villa Arapiuns website home page and would like to know dates and rates.",
+  es: '¡Hola! Vengo de la página de inicio del sitio de Villa Arapiuns y quería saber fechas y precios.',
+  de: 'Hallo! Ich komme von der Startseite der Villa Arapiuns und hätte gern Termine und Preise.',
+  ja: 'こんにちは。ヴィラ・アラピウンスのサイトのトップページを見て連絡しました。日程と料金を知りたいです。',
+};
+
+/** "Reservar" do header, do menu e do rodapé.
+ *  Detox em português → pagar-detox. Detox nos outros idiomas continua no WhatsApp.
+ *  Páginas do Réveillon em português continuam no checkout do pacote fechado.
+ *  O restante em português abre o calendário /pt/reservar-datas/.
+ *  EN/ES/DE/JA abrem o WhatsApp nesse idioma, não um checkout em português. */
 export function checkoutReservar(pathname: string, origem = 'menu'): string {
   if (pathname.includes('detox')) {
     if (pathname.includes('/pt/')) return '/pt/lp/pagar-detox/#reservar';
     const idioma = pathname.split('/').filter(Boolean)[0] ?? 'en';
     return whatsappUrl(DUVIDA_DETOX[idioma] ?? DUVIDA_DETOX.en);
   }
-  return linkCheckoutReveillon(origem);
+  if (pathname.includes('/pt/') && pathname.includes('reveillon')) return linkCheckoutReveillon(origem);
+  if (pathname.includes('/pt/')) return '/pt/reservar-datas/';
+  const idioma = pathname.split('/').filter(Boolean)[0] ?? 'en';
+  return whatsappUrl(RESERVA_FORA[idioma] ?? RESERVA_FORA.en);
 }

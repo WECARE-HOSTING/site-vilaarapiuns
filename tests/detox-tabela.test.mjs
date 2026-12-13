@@ -104,7 +104,8 @@ test('a tabela não publica 850 nem desconto', () => {
   }
   const llms = readFileSync('public/llms.txt', 'utf8');
   assert.match(llms, /Price on request via WhatsApp/);
-  assert.match(llms, /The online checkout exists only in Portuguese, at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-detox\//);
+  assert.match(llms, /The Portuguese checkout is at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-detox\//);
+  assert.doesNotMatch(llms, /The online checkout exists only in Portuguese/);
   assert.match(llms, /English, Spanish, German and Japanese book through WhatsApp/);
   assert.match(llms, /Other languages book through WhatsApp/);
   assert.match(llms, /The 30% retention rule for smaller packages does not apply to the Detox/);

@@ -5,7 +5,7 @@ slug: tem-mosquito-em-alter-do-chao
 titulo: "Tem mosquito em Alter do Chão? A resposta honesta"
 tituloCurto: "Tem mosquito em Alter do Chão?"
 descricao: "Por que as praias de água clara do Tapajós e do Arapiuns quase não têm mosquito, onde você vai encontrar mosquito de verdade, e o que isso muda numa viagem à Amazônia."
-resposta: "Muito menos do que se imagina. As praias de areia branca de Alter do Chão e do Rio Arapiuns ficam em rios de água clara, com fundo de areia e margem aberta ao sol e ao vento — condição ruim para a larva do mosquito se desenvolver. O mosquito que assombra o imaginário amazônico vive em igarapé escuro de mata fechada e em várzea barrenta, não nessas praias. Você vai encontrá-lo numa trilha ao anoitecer, não no jantar na areia."
+resposta: "Muito menos do que se imagina. As praias de Alter do Chão e do Rio Arapiuns ficam em rios de água clara, com fundo de areia e margem aberta ao sol e ao vento — condição ruim para a larva do mosquito se desenvolver. O mosquito que assombra o imaginário amazônico vive em igarapé escuro de mata fechada e em várzea barrenta, não nessas praias. Você vai encontrá-lo numa trilha ao anoitecer, não no jantar na areia."
 data: 2026-08-27
 revisado: 2026-10-28
 imagem: agua-transparente

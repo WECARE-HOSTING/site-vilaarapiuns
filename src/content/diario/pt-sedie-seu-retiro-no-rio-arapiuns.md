@@ -5,7 +5,7 @@ slug: sedie-seu-retiro-no-rio-arapiuns
 titulo: "Sedie seu retiro no Rio Arapiuns"
 tituloCurto: "Sedie seu retiro"
 descricao: "Um espaço de retiro de propriedade inteira na Amazônia brasileira: treze bangalôs, um pavilhão coberto, uma shala de yoga e uma praia de água doce privativa, para grupos a partir de quinze pessoas."
-resposta: "A partir de quinze pessoas, a Villa Arapiuns vira espaço de grupo único: treze bangalôs para até vinte e seis pessoas, um pavilhão coberto de palha, uma shala de yoga, um redário e uma praia privativa de areia branca no Rio Arapiuns, a uma hora e meia de Alter do Chão. Energia solar e equipe local. As diárias dependem do tamanho do grupo e do número de noites, e os meses de cheia, de fevereiro a junho, são os mais tranquilos e com maior disponibilidade."
+resposta: "A partir de quinze pessoas, a Villa Arapiuns vira espaço de grupo único: treze bangalôs para até vinte e seis pessoas, um pavilhão coberto de palha, uma shala de yoga, um redário e uma praia privativa no Rio Arapiuns, a uma hora e meia de Alter do Chão. Energia solar e equipe local. As diárias dependem do tamanho do grupo e do número de noites, e os meses de cheia, de fevereiro a junho, são os mais tranquilos e com maior disponibilidade."
 data: 2026-08-31
 imagem: shala-cheia
 imagemAlt: "Uma dezena de pessoas em pé sobre tapetes ao longo de um deck de madeira sob um longo telhado de palha, com as mãos unidas na altura do peito, e painéis solares instalados acima da linha do telhado"
@@ -46,7 +46,7 @@ Treze bangalôs na margem do Rio Arapiuns, no Pará — a uma hora e meia de Alt
 
 **O redário.** Redes estendidas entre as árvores — o espaço para onde as pessoas vão quando precisam não estar numa sessão.
 
-**A praia.** Areia branca, água doce, água clara, bem em frente. É o espaço que a maioria dos grupos subestima e acaba mais usando: sessões ao entardecer, encerramentos, banho entre os blocos.
+**A praia.** Água doce, água clara, bem em frente. É o espaço que a maioria dos grupos subestima e acaba mais usando: sessões ao entardecer, encerramentos, banho entre os blocos.
 
 **O salão de refeições.** Todo mundo comendo junto, o que, para um retiro, é um espaço de trabalho tanto quanto o pavilhão.
 
