@@ -152,18 +152,48 @@ test('o pacote de Réveillon continua no link existente, sem preço novo', () =>
   assert.match(tabela, /precoPessoa: 4250/);
 });
 
-test('Reservar em português abre o calendário; Réveillon, Detox e os outros idiomas ficam', () => {
+test('Reservar em português abre o calendário; EN/ES/DE/JA abrem o WhatsApp da home', () => {
   assert.equal(checkoutReservar('/pt/'), '/pt/reservar-datas/');
   assert.equal(checkoutReservar('/pt/pousada/'), '/pt/reservar-datas/');
   assert.match(checkoutReservar('/pt/reveillon/'), /\/pt\/lp\/pagar-reveillon\//);
   assert.equal(checkoutReservar('/pt/detox-pos-ano-novo/'), '/pt/lp/pagar-detox/#reservar');
   assert.equal(checkoutReservar('/pt/lp/detox-pos-reveillon/'), '/pt/lp/pagar-detox/#reservar');
-  for (const idioma of ['/en/', '/es/', '/de/', '/ja/']) {
-    const href = checkoutReservar(idioma);
-    assert.equal(href.includes('/pt/reservar-datas/'), false, idioma);
-    assert.match(href, /\/pt\/lp\/pagar-reveillon\//, idioma);
+  for (const idioma of ['en', 'es', 'de', 'ja']) {
+    const dic = JSON.parse(readFileSync(`src/i18n/${idioma}.json`, 'utf8'));
+    const href = checkoutReservar(`/${idioma}/`);
+    assert.equal(href.startsWith('https://wa.me/5511968518330?text='), true, idioma);
+    assert.equal(decodeURIComponent(href.split('text=')[1]), dic.whatsapp.home, idioma);
+    assert.equal(href.includes('/pt/'), false, idioma);
+    const interno = checkoutReservar(`/${idioma}/lodge/`);
+    assert.equal(interno.includes('/pt/lp/'), false, idioma);
   }
+  assert.match(checkoutReservar('/en/post-new-year-detox/'), /wa\.me\/5511968518330/);
   assert.equal(urlEntraNoSitemap('https://villaarapiuns.com.br/pt/reservar-datas/'), false);
+});
+
+test('na home PT o Reserve pelo link genérico abre o calendário e o pacote de Réveillon fica na barra e no card', () => {
+  const home = readFileSync('src/content-pages/Home.astro', 'utf8');
+  assert.match(home, /href="\/pt\/reservar-datas\/"[^>]*>Reserve pelo link/);
+  assert.doesNotMatch(home, /linkCheckoutReveillon|pagar-reveillon/);
+  const barra = readFileSync('src/components/BarraPromo.astro', 'utf8');
+  assert.match(barra, /pagar-reveillon/);
+  assert.match(barra, /Reserve pelo link/);
+  const cards = readFileSync('src/components/PromoPacotes.astro', 'utf8');
+  assert.match(cards, /linkCheckoutReveillon/);
+  assert.match(cards, /Reserve pelo link/);
+});
+
+test('llms.txt publica a diária geral e não o preço da semana do Réveillon', () => {
+  const llms = readFileSync('public/llms.txt', 'utf8');
+  assert.match(llms, /Portuguese direct booking for any date is at https:\/\/villaarapiuns\.com\.br\/pt\/reservar-datas\/ \(minimum 2 nights, full payment by card, deposit only for large groups on WhatsApp\)/);
+  assert.match(llms, /Outside the Réveillon week and the Detox, the rate is R\$ 850 per person per night, including the bungalow with breakfast, lunch and dinner, plus R\$ 350 cleaning per stay/);
+  assert.match(llms, /Réveillon is the 5-night package at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-reveillon\//);
+  assert.match(llms, /Detox is at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-detox\//);
+  assert.match(llms, /English, Spanish, German and Japanese book via WhatsApp \+55 11 96851-8330/);
+  assert.doesNotMatch(llms, /No prices are published/);
+  assert.doesNotMatch(llms, /The online checkout exists only in Portuguese/);
+  assert.doesNotMatch(llms, /3[,.]?000|31\/12|NOITE_ANO_NOVO/);
+  assert.doesNotMatch(llms, /Cancellation, direct booking|cancellation for general dates/i);
 });
 
 const NOVOS = [
@@ -246,15 +276,19 @@ test('a página publicada é noindex, sem preço pronto e sem as palavras proibi
   for (const regra of PROIBIDOS) assert.doesNotMatch(html, regra, regra.toString());
 
   const home = readFileSync('dist/pt/index.html', 'utf8');
-  const header = home.match(/<a\b[^>]*data-cta="reservar_header"[^>]*>/i)?.[0] ?? '';
-  assert.match(header, /href="\/pt\/reservar-datas\/"/);
-  const rodape = home.match(/<a\b[^>]*data-cta="reservar_rodape"[^>]*>/i)?.[0] ?? '';
-  assert.match(rodape, /href="\/pt\/reservar-datas\/"/);
+  const tag = (html, cta) => html.match(new RegExp(`<a\\b[^>]*data-cta="${cta}"[^>]*>`, 'i'))?.[0] ?? '';
+  assert.match(tag(home, 'reservar_header'), /href="\/pt\/reservar-datas\/"/);
+  assert.match(tag(home, 'reservar_rodape'), /href="\/pt\/reservar-datas\/"/);
+  assert.match(tag(home, 'reservar_datas_home'), /href="\/pt\/reservar-datas\/"/);
+  assert.match(home, /utm_content=barra-promo/);
+  assert.match(home, /utm_content=home-card/);
+  assert.match(home, /href="\/pt\/lp\/pagar-reveillon\/\?utm_source=site/);
 
   const en = readFileSync('dist/en/index.html', 'utf8');
-  const headerEn = en.match(/<a\b[^>]*data-cta="reservar_header"[^>]*>/i)?.[0] ?? '';
-  assert.doesNotMatch(headerEn, /reservar-datas/);
-  assert.match(headerEn, /pagar-reveillon/);
+  const headerEn = tag(en, 'reservar_header');
+  assert.match(headerEn, /https:\/\/wa\.me\/5511968518330\?text=/);
+  assert.match(decodeURIComponent(headerEn), /would like to know dates and rates/);
+  assert.doesNotMatch(headerEn, /pagar-reveillon|reservar-datas/);
 
   const lp = readFileSync('dist/pt/lp/reveillon/index.html', 'utf8');
   const headerLp = lp.match(/<a\b[^>]*data-cta="reservar_header"[^>]*>/i)?.[0] ?? '';

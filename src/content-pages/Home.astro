@@ -36,7 +36,7 @@ import LinhaDoDia from '@/components/LinhaDoDia.astro';
 import MapaSituacao from '@/components/MapaSituacao.astro';
 import { href } from '@/i18n/routes';
 import { useTranslations, useList } from '@/i18n/utils';
-import { SITE, linkCheckoutReveillon, whatsappUrl } from '@/data/site';
+import { SITE, whatsappUrl } from '@/data/site';
 import { ACOMODACOES } from '@/data/acomodacoes';
 import { HTML_LANG, type Locale } from '@/i18n/config';
 
@@ -369,11 +369,9 @@ const vistaCartaz = await getImage({ src: villaDeCimaPoster, width: 1280, format
     </div>
     <p class="mt-5 max-w-[40ch] text-lg leading-snug text-white [text-shadow:0_1px_3px_rgb(13_50_68_/_0.6),0_1px_16px_rgb(13_50_68_/_0.5)] sm:text-xl">{t('home.heroSub')}</p>
 
-    {/* SEO W43 (D7). O primeiro comando é a conversa: WhatsApp com a origem
-        escrita na mensagem ("Vim pela página inicial…"), para quem atende
-        saber de onde veio o contato sem depender de analytics. O segundo é a
-        oferta do calendário: o Réveillon até a virada passar, e os pacotes
-        depois. A troca acontece sozinha no primeiro build depois de 2/1. */}
+    {/* O primeiro comando é a conversa no WhatsApp. O segundo é o Detox
+        enquanto a janela estiver aberta. "Reserve pelo link", em português,
+        abre o calendário geral. O pacote de Réveillon fica na barra e no card. */}
     <div class="mt-8 flex max-w-sm flex-col gap-3 sm:max-w-none sm:flex-row sm:flex-wrap">
       <a href={whatsappUrl(t('whatsapp.home'))} class="btn btn-primario" target="_blank" rel="noopener noreferrer">{t('cta.whatsapp')}</a>
       {mostraDetox ? (
@@ -382,11 +380,11 @@ const vistaCartaz = await getImage({ src: villaDeCimaPoster, width: 1280, format
         <a href={href(locale, 'packages')} class="btn btn-secundario border-white/85 text-white">{t('cta.seePackages')}</a>
       )}
     </div>
-    {/* O Réveillon continua a um toque, como terceiro comando, mais discreto. */}
+    {/* Reserva geral, em português. Os outros idiomas seguem para a página do Réveillon. */}
     {mostraReveillon && (
       <p class="mt-4">
         {locale === 'pt' ? (
-          <a href={linkCheckoutReveillon('home-reveillon')} data-cta="reservar_reveillon_home" class="etiqueta text-white no-underline underline-offset-[0.3em] hover:underline [text-shadow:0_1px_3px_rgb(13_50_68_/_0.6)]">Reserve pelo link</a>
+          <a href="/pt/reservar-datas/" data-cta="reservar_datas_home" class="etiqueta text-white no-underline underline-offset-[0.3em] hover:underline [text-shadow:0_1px_3px_rgb(13_50_68_/_0.6)]">Reserve pelo link</a>
         ) : (
           <a href={href(locale, 'reveillon')} class="etiqueta text-white no-underline underline-offset-[0.3em] hover:underline [text-shadow:0_1px_3px_rgb(13_50_68_/_0.6)]">{t('nav.reveillon')} · {t('reveillon.campoJanela')}</a>
         )}
