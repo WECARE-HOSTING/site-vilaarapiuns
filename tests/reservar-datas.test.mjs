@@ -12,6 +12,7 @@ import {
   DIARIA_GERAL_PP,
   LIMPEZA_ESTADIA,
   NOTA_CANCELAMENTO_WHATSAPP,
+  NOTA_DETOX,
   NOITE_ANO_NOVO_PP,
   TEXTO_BASE,
   TEXTO_TARIFA,
@@ -272,10 +273,43 @@ test('4 pessoas num bangalô e 10 adultos vão para o WhatsApp', () => {
   assert.equal(dez.destino, 'whatsapp');
 });
 
+test('Detox com criança de 4 a 12 separa a linha e o total fecha', () => {
+  const r = cotarDatas({
+    checkIn: '2027-01-02',
+    checkOut: '2027-01-04',
+    single: 0,
+    duplo: 1,
+    triplo: 0,
+    cri03: 0,
+    cri412: 1,
+  }, { hoje: '2027-01-01' });
+  assert.equal(r.total, 4800);
+  assert.equal(r.destino, 'infinitepay');
+  assert.match(r.conta, /R\$ 960 × 2 adultos × 2 noites \+ 50% de R\$ 960 × 1 criança × 2 noites/);
+  assert.match(r.conta, /4\.800,00/);
+  assert.doesNotMatch(r.conta, /1 crianças|1 adultos|2 pessoas/);
+  const um = cotarDatas({
+    checkIn: '2027-01-02',
+    checkOut: '2027-01-04',
+    single: 1,
+    duplo: 0,
+    triplo: 0,
+    cri03: 0,
+    cri412: 0,
+  }, { hoje: '2027-01-01' });
+  assert.match(um.conta, /1 adulto/);
+  assert.doesNotMatch(um.conta, /1 adultos/);
+  assert.equal(NOTA_DETOX, 'Vivência de bem-estar, não é tratamento.');
+  assert.match(readFileSync('src/components/CheckoutDatas.astro', 'utf8'), /data-detox-nota hidden>\{NOTA_DETOX\}/);
+  assert.match(readFileSync('src/components/CheckoutDatas.astro', 'utf8'), /data-pagamento hidden/);
+  assert.match(readFileSync('src/components/CheckoutDatas.astro', 'utf8'), /pagamento\.hidden = r\.destino !== 'infinitepay'/);
+});
+
 test('estadia de Detox mostra o cancelamento da tabela, sem copiar o texto', () => {
   const r = cotarDatas({ checkIn: '2027-01-02', checkOut: '2027-01-04', ...duplo }, { hoje: '2027-01-01' });
   assert.equal(r.textoCancelamento, TEXTO_CANCELAMENTO);
-  assert.match(r.conta, /960 × 2 pessoas × 2 noites/);
+  assert.match(r.conta, /960 × 2 adultos × 2 noites/);
+  assert.doesNotMatch(r.conta, /1 adultos|1 crianças/);
   const checkout = readFileSync('src/components/CheckoutDatas.astro', 'utf8');
   assert.match(checkout, /TEXTO_CANCELAMENTO/);
   assert.doesNotMatch(checkout, /reembolso de 100%/);
@@ -328,10 +362,17 @@ test('a tarifa aparece por extenso e a cópia nova não usa os atalhos proibidos
 
 test('llms.txt publica a diária geral e não o preço da semana do Réveillon', () => {
   const llms = readFileSync('public/llms.txt', 'utf8');
-  assert.match(llms, /Portuguese direct booking for any date is at https:\/\/villaarapiuns\.com\.br\/pt\/reservar-datas\/ \(minimum 2 nights, full payment by card, deposit only for large groups on WhatsApp\)/);
+  assert.match(llms, /Portuguese direct booking for any date is at https:\/\/villaarapiuns\.com\.br\/pt\/reservar-datas\/ \(minimum 2 nights\)\./);
+  assert.match(llms, /On ordinary dates the page shows the amount and the stay is closed only on WhatsApp/);
+  assert.match(llms, /Card payment applies only to the Réveillon and Detox packages/);
+  assert.doesNotMatch(llms, /full payment by card at https:\/\/villaarapiuns\.com\.br\/pt\/reservar-datas\//);
+  assert.match(llms, /a 30% deposit holds the dates; the balance is due in full seven days before check-in/);
+  assert.match(llms, /large groups and exclusive use of the Villa/);
+  assert.match(llms, /This deposit does not apply to the Réveillon or Detox packages/);
+  assert.doesNotMatch(llms, /Payment, packages and groups/);
   assert.match(llms, /Outside the Réveillon week and the Detox, the rate is R\$ 850 per person per night, including the bungalow with breakfast, lunch and dinner, plus R\$ 350 cleaning per stay/);
-  assert.match(llms, /Réveillon is the 5-night package at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-reveillon\//);
-  assert.match(llms, /Detox is at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-detox\//);
+  assert.match(llms, /Réveillon is the 5-night package, paid in full by card, at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-reveillon\//);
+  assert.match(llms, /Detox is paid in full by card at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-detox\//);
   assert.match(llms, /English, Spanish, German and Japanese book via WhatsApp \+55 11 96851-8330/);
   assert.match(llms, /30% deposit holds the dates; the balance is due in full seven days before check-in/);
   assert.doesNotMatch(llms, /No prices are published/);
@@ -364,7 +405,7 @@ const PROIBIDOS = [
   /\bcaribe\b/i,
   /perto de/i,
   /\bcura\b/i,
-  /\btratamento\b/i,
+  /(?<!não é )\btratamento\b/i,
   /\bterapia\b/i,
   /\bpix\b/i,
   /c[oó]digo promocional/i,

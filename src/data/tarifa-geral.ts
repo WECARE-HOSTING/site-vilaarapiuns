@@ -53,6 +53,7 @@ export const LINK_PACOTE_ROTULO = 'Pacote fechado de 5 noites, de 28/12 a 2/1';
 
 export const TEXTO_CARTAO = 'Cartão de crédito em até 12x, pela InfinitePay.';
 export const TEXTO_PAGAMENTO = 'A reserva direta no site é com pagamento integral no cartão. Sinal só para grupos grandes, pelo WhatsApp +55 11 96851-8330.';
+export const NOTA_DETOX = 'Vivência de bem-estar, não é tratamento.';
 export const TEXTO_FORA = 'Voo, transporte até a Villa e passeios não estão incluídos.';
 export const TEXTO_REFEICOES_GERAL = 'Café da manhã, almoço e jantar incluídos.';
 export const TEXTO_ABRINDO = 'Abrindo o pagamento…';
@@ -230,8 +231,12 @@ export function mensagemReserva(pedido: PedidoDatas, adultos: number, total: num
   ].filter(Boolean).join(' ');
 }
 
+function rotulo(n: number, um: string, varios: string): string {
+  return `${n} ${n === 1 ? um : varios}`;
+}
+
 function contaGeral(adultos: number, noites: number, total: number): string {
-  return `${DIARIA_GERAL_PP} × ${adultos} adultos × ${noites} noites + R$ ${LIMPEZA_ESTADIA} de limpeza = ${reais(total)}`;
+  return `${DIARIA_GERAL_PP} × ${rotulo(adultos, 'adulto', 'adultos')} × ${rotulo(noites, 'noite', 'noites')} + R$ ${LIMPEZA_ESTADIA} de limpeza = ${reais(total)}`;
 }
 
 function contaDetox(pedido: PedidoDatas, noites: number, total: number): string {
@@ -240,7 +245,16 @@ function contaDetox(pedido: PedidoDatas, noites: number, total: number): string 
     { qtd: inteiro(pedido.duplo), pessoas: 2, preco: DETOX.ocupacoes[1].precoPessoa },
     { qtd: inteiro(pedido.triplo), pessoas: 3, preco: DETOX.ocupacoes[2].precoPessoa },
   ].filter((linha) => linha.qtd > 0);
-  const partes = linhas.map((linha) => `R$ ${linha.preco.toLocaleString('pt-BR')} × ${linha.qtd * linha.pessoas} pessoas × ${noites} noites`);
+  const partes = linhas.map((linha) => {
+    const adultos = linha.qtd * linha.pessoas;
+    const diaria = linha.preco.toLocaleString('pt-BR');
+    return `R$ ${diaria} × ${rotulo(adultos, 'adulto', 'adultos')} × ${rotulo(noites, 'noite', 'noites')}`;
+  });
+  const cri412 = inteiro(pedido.cri412);
+  if (cri412 && linhas.length) {
+    const base = Math.min(...linhas.map((linha) => linha.preco));
+    partes.push(`50% de R$ ${base.toLocaleString('pt-BR')} × ${rotulo(cri412, 'criança', 'crianças')} × ${rotulo(noites, 'noite', 'noites')}`);
+  }
   return `${partes.join(' + ')} = ${reais(total)}`;
 }
 

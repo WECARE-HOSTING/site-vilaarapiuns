@@ -13,6 +13,7 @@ import {
   TEXTO_ABRINDO,
   TEXTO_BASE,
   TEXTO_CARTAO,
+  NOTA_DETOX,
   TEXTO_FORA,
   TEXTO_PAGAMENTO,
   TEXTO_REFEICOES_GERAL,
@@ -69,10 +70,11 @@ const duvida = whatsappUrl(MSG_DUVIDA);
       <dd data-total-agora>—</dd>
     </dl>
     <p class="ck-conta" data-conta hidden></p>
+    <p class="ck-conta" data-detox-nota hidden>{NOTA_DETOX}</p>
     <p class="ck-cancelamento" data-cancelamento hidden></p>
     <button type="submit" class="ck-btn" data-pagar-total disabled>Pagar total</button>
     <a class="ck-btn" data-whatsapp href={duvida} hidden target="_blank" rel="noopener noreferrer">Reservar pelo WhatsApp</a>
-    <p class="ck-nota">{TEXTO_PAGAMENTO}</p>
+    <p class="ck-nota" data-pagamento hidden>{TEXTO_PAGAMENTO}</p>
     <p class="ck-nota">{TEXTO_CARTAO}</p>
     <p class="ck-nota" data-refeicoes>{TEXTO_REFEICOES_GERAL}</p>
     <p class="ck-nota">{TEXTO_FORA}</p>
@@ -180,6 +182,12 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     const conta = f.querySelector<HTMLElement>('[data-conta]')!;
     conta.hidden = !r.conta;
     conta.textContent = r.conta ?? '';
+
+    const notaDetox = f.querySelector<HTMLElement>('[data-detox-nota]')!;
+    notaDetox.hidden = r.familia !== 'detox';
+
+    const pagamento = f.querySelector<HTMLElement>('[data-pagamento]')!;
+    pagamento.hidden = r.destino !== 'infinitepay';
 
     const cancelamento = f.querySelector<HTMLElement>('[data-cancelamento]')!;
     const textoRegra = r.familia === 'detox' ? TEXTO_CANCELAMENTO : (r.textoCancelamento || r.notaCancelamento || '');
