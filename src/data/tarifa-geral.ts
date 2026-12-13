@@ -43,6 +43,8 @@ export const DETOX_NOITE_DE = '2027-01-02';
 export const DETOX_NOITE_ATE = '2027-01-09';
 
 export const MIN_NOITES = 2;
+/** Check-out neste dia ainda tem preço. O dia seguinte, ou um check-in a partir daqui, vai para o WhatsApp. */
+export const DATA_LIMITE_RESERVA = '2027-05-01';
 export const TOTAL_BANGALOS = SITE.capacity.cabins;
 export const MAX_HOSPEDES = SITE.capacity.maxGuests;
 /** Mesma conta do Réveillon e do Detox. O identificador só entra no link. */
@@ -74,6 +76,7 @@ export const MSG_VAZIO = 'Escolha ao menos um bangalô.';
 export const MSG_PASSADO = 'O check-in precisa ser a partir de hoje.';
 export const MSG_CONSULTA = 'Para estas datas, confirme a disponibilidade pelo WhatsApp.';
 export const MSG_COMBINACAO = 'Para esta combinação, fale com a gente no WhatsApp.';
+export const MSG_LIMITE = 'Para datas a partir de maio de 2027, fale com a gente no WhatsApp.';
 export const MSG_DUVIDA = 'Olá! Tenho uma dúvida sobre reservar datas na Villa Arapiuns.';
 
 export type ClasseNoite = 'sem-preco' | 'flat' | 'detox' | 'geral';
@@ -90,7 +93,8 @@ export type MotivoDatas =
   | 'sem-preco'
   | 'criancas'
   | 'mistura'
-  | 'oculto';
+  | 'oculto'
+  | 'limite';
 export type DestinoDatas = 'infinitepay' | 'whatsapp' | 'nenhum';
 
 export interface PedidoDatas {
@@ -304,6 +308,19 @@ export function cotarDatas(pedido: PedidoDatas, opcoes: OpcoesCotacao = {}): Res
 
   const noites = lista.length;
   const mostraPacoteReveillon = lista.some((iso) => Object.prototype.hasOwnProperty.call(PRECO_NOITE_REVEILLON, iso));
+  if (pedido.checkOut > DATA_LIMITE_RESERVA || pedido.checkIn >= DATA_LIMITE_RESERVA) {
+    const adultosLimite = inteiro(pedido.single) + inteiro(pedido.duplo) * 2 + inteiro(pedido.triplo) * 3;
+    return base({
+      noites,
+      mostraPacoteReveillon,
+      adultos: adultosLimite,
+      motivo: 'limite',
+      destino: 'whatsapp',
+      total: null,
+      conta: null,
+      linkWhatsapp: whatsappUrl(mensagemReserva(pedido, adultosLimite, null)),
+    });
+  }
   if (noites < MIN_NOITES) return base({ noites, mostraPacoteReveillon, motivo: 'noites' });
   if (pedido.checkIn < hoje) return base({ noites, mostraPacoteReveillon, motivo: 'passado' });
 

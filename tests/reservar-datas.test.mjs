@@ -10,8 +10,10 @@ import { urlEntraNoSitemap } from '../src/i18n/routes.ts';
 import {
   CANCELAMENTO_GERAL,
   CONTA_INFINITEPAY,
+  DATA_LIMITE_RESERVA,
   DIARIA_GERAL_PP,
   LIMPEZA_ESTADIA,
+  MSG_LIMITE,
   NOTA_CANCELAMENTO_WHATSAPP,
   NOTA_DETOX,
   NOITE_ANO_NOVO_PP,
@@ -112,6 +114,32 @@ test('2 adultos, 2 noites em 01–03/03/2027 = 3.750, sem link enquanto o cancel
   assert.equal(comRegra.textoCancelamento, 'Regra de teste.');
   assert.equal(comRegra.notaCancelamento, null);
   assert.equal(comRegra.linkPagamento, linkPagamento('wecarehosting', 3750));
+});
+
+test('check-out em 01/05/2027 tem preço; 02/05 ou check-in em maio vai para o WhatsApp', () => {
+  assert.equal(DATA_LIMITE_RESERVA, '2027-05-01');
+  assert.equal(MSG_LIMITE, 'Para datas a partir de maio de 2027, fale com a gente no WhatsApp.');
+  const ate = cotarDatas({ checkIn: '2027-04-29', checkOut: '2027-05-01', ...duplo }, { hoje: '2027-01-01' });
+  assert.equal(ate.ok, true);
+  assert.equal(ate.total, 3750);
+  assert.equal(ate.conta !== null, true);
+  const depois = cotarDatas({ checkIn: '2027-04-30', checkOut: '2027-05-02', ...duplo }, { hoje: '2027-01-01' });
+  assert.equal(depois.motivo, 'limite');
+  assert.equal(depois.destino, 'whatsapp');
+  assert.equal(depois.total, null);
+  assert.equal(depois.conta, null);
+  assert.equal(depois.linkPagamento, null);
+  assert.ok(depois.linkWhatsapp?.startsWith('https://wa.me/5511968518330?text='));
+  for (const checkIn of ['2027-05-01', '2027-05-10', '2027-06-01']) {
+    const r = cotarDatas({ checkIn, checkOut: isoMais(checkIn, 2), ...duplo }, { hoje: '2027-01-01' });
+    assert.equal(r.motivo, 'limite', checkIn);
+    assert.equal(r.destino, 'whatsapp', checkIn);
+    assert.equal(r.total, null, checkIn);
+    assert.equal(r.linkPagamento, null, checkIn);
+  }
+  const pagina = readFileSync('src/components/CheckoutDatas.astro', 'utf8');
+  assert.match(pagina, /saidaInput\.max = DATA_LIMITE_RESERVA/);
+  assert.match(pagina, /limite: MSG_LIMITE/);
 });
 
 test('criança em data geral não tem preço e vai para o WhatsApp', () => {
@@ -407,6 +435,7 @@ test('llms.txt publica a diária geral e não o preço da semana do Réveillon',
   assert.match(llms, /This deposit does not apply to the Réveillon or Detox packages/);
   assert.doesNotMatch(llms, /Payment, packages and groups/);
   assert.match(llms, /Outside the Réveillon week and the Detox, the rate is R\$ 850 per person per night, including the bungalow with breakfast, lunch and dinner, plus R\$ 350 cleaning per stay/);
+  assert.match(llms, /The price shown on the site applies to stays until 01\/05\/2027/);
   assert.match(llms, /Réveillon is the 5-night package, paid in full by card, at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-reveillon\//);
   assert.match(llms, /Detox is paid in full by card at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-detox\//);
   assert.match(llms, /English, Spanish, German and Japanese book via WhatsApp \+55 11 96851-8330/);
