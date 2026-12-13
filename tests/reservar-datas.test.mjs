@@ -432,7 +432,7 @@ test('llms.txt publica a diária geral e não o preço da semana do Réveillon',
   assert.doesNotMatch(llms, /full payment by card at https:\/\/villaarapiuns\.com\.br\/pt\/reservar-datas\//);
   assert.match(llms, /a 30% deposit holds the dates; the balance is due in full seven days before check-in/);
   assert.match(llms, /large groups and exclusive use of the Villa/);
-  assert.match(llms, /This deposit does not apply to the Réveillon or Detox packages/);
+  assert.match(llms, /Individual Réveillon and Detox bookings are paid in full online; large groups on these dates also arrange the deposit on WhatsApp\./);
   assert.doesNotMatch(llms, /Payment, packages and groups/);
   assert.match(llms, /Outside the Réveillon week and the Detox, the rate is R\$ 850 per person per night, including the bungalow with breakfast, lunch and dinner, plus R\$ 350 cleaning per stay/);
   assert.match(llms, /The price shown on the site applies to stays until 01\/05\/2027/);
