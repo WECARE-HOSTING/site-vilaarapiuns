@@ -11,10 +11,12 @@ import {
   MSG_DUVIDA,
   PACOTE_REVEILLON_HREF,
   TEXTO_ABRINDO,
+  TEXTO_BASE,
   TEXTO_CARTAO,
   TEXTO_FORA,
   TEXTO_PAGAMENTO,
   TEXTO_REFEICOES_GERAL,
+  TEXTO_TARIFA,
   TOTAL_BANGALOS,
 } from '@/data/tarifa-geral';
 
@@ -26,6 +28,8 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     <h1 class="ck-h1">Reservar datas</h1>
     <p class="ck-promessa">Bangalô no Rio Arapiuns, com café da manhã, almoço e jantar.</p>
     <p class="ck-datas">Qualquer data. Mínimo de 2 noites.</p>
+    <p class="ck-tarifa" data-tarifa-geral>{TEXTO_TARIFA}</p>
+    <p class="ck-base" data-tarifa-base>{TEXTO_BASE}</p>
 
     <div class="ck-linha">
       <label><span>Chegada (check-in)</span><input type="date" name="chegada" required /></label>
@@ -59,13 +63,15 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     <p class="ck-pacote" data-pacote-linha hidden>
       <a data-pacote-reveillon href={PACOTE_REVEILLON_HREF}>{LINK_PACOTE_ROTULO}</a>
     </p>
+    <p class="ck-conta" data-linha-limpeza hidden></p>
     <dl class="ck-total" data-total-bloco hidden>
       <dt>Total</dt>
       <dd data-total-agora>—</dd>
     </dl>
+    <p class="ck-conta" data-conta hidden></p>
+    <p class="ck-cancelamento" data-cancelamento hidden></p>
     <button type="submit" class="ck-btn" data-pagar-total disabled>Pagar total</button>
     <a class="ck-btn" data-whatsapp href={duvida} hidden target="_blank" rel="noopener noreferrer">Reservar pelo WhatsApp</a>
-    <p class="ck-nota" data-limpeza hidden></p>
     <p class="ck-nota">{TEXTO_PAGAMENTO}</p>
     <p class="ck-nota">{TEXTO_CARTAO}</p>
     <p class="ck-nota" data-refeicoes>{TEXTO_REFEICOES_GERAL}</p>
@@ -82,25 +88,31 @@ const duvida = whatsappUrl(MSG_DUVIDA);
 
 <script>
   import { lerUtmSessao } from '@/lib/utm-sessao';
-  import { NOTA_CRIANCAS, TEXTO_CAPACIDADE, TEXTO_REFEICOES } from '@/data/detox-tabela';
+  import { NOTA_CRIANCAS, TEXTO_CANCELAMENTO, TEXTO_CAPACIDADE, TEXTO_REFEICOES } from '@/data/detox-tabela';
   import {
     DIARIA_GERAL_PP,
     LIMPEZA_ESTADIA,
-    MSG_CRIANCAS,
+    MSG_COMBINACAO,
+    MSG_CONSULTA,
     MSG_DATAS,
-    MSG_MISTURA,
     MSG_NOITES,
-    MSG_OCULTO,
-    MSG_SEM_PRECO,
+    MSG_PASSADO,
     MSG_VAZIO,
     OCUPACOES_DETOX,
     TEXTO_ABRINDO,
     TEXTO_LIMPEZA,
     TEXTO_REFEICOES_GERAL,
     cotarDatas,
+    hojeEmSaoPaulo,
+    reais,
   } from '@/data/tarifa-geral';
 
   const f = document.querySelector<HTMLFormElement>('#reservar')!;
+  const hoje = hojeEmSaoPaulo();
+  const chegadaInput = f.elements.namedItem('chegada') as HTMLInputElement;
+  const saidaInput = f.elements.namedItem('saida') as HTMLInputElement;
+  chegadaInput.min = hoje;
+  saidaInput.min = hoje;
   const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
   const brl0 = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
   const val = (nome: string) => Math.max(Math.floor(+((f.elements.namedItem(nome) as HTMLInputElement | null)?.value ?? 0) || 0), 0);
@@ -139,10 +151,13 @@ const duvida = whatsappUrl(MSG_DUVIDA);
       noites: MSG_NOITES,
       vazio: MSG_VAZIO,
       capacidade: TEXTO_CAPACIDADE,
-      'sem-preco': MSG_SEM_PRECO,
-      criancas: MSG_CRIANCAS,
-      mistura: MSG_MISTURA,
-      oculto: MSG_OCULTO,
+      passado: MSG_PASSADO,
+      consulta: MSG_CONSULTA,
+      lotacao: MSG_COMBINACAO,
+      'sem-preco': MSG_COMBINACAO,
+      criancas: MSG_COMBINACAO,
+      mistura: MSG_COMBINACAO,
+      oculto: MSG_COMBINACAO,
       ok: '',
     };
     const aviso = f.querySelector<HTMLElement>('[data-aviso]')!;
@@ -152,13 +167,28 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     const pacote = f.querySelector<HTMLElement>('[data-pacote-linha]')!;
     pacote.hidden = !r.mostraPacoteReveillon;
 
+    const mostraTotal = r.total !== null;
     const bloco = f.querySelector<HTMLElement>('[data-total-bloco]')!;
-    bloco.hidden = r.destino !== 'infinitepay';
-    f.querySelector('[data-total-agora]')!.textContent = r.destino === 'infinitepay' && r.total !== null ? brl(r.total) : '—';
+    bloco.hidden = !mostraTotal;
+    f.querySelector('[data-total-agora]')!.textContent = mostraTotal ? brl(r.total!) : '—';
+
+    const linhaLimpeza = f.querySelector<HTMLElement>('[data-linha-limpeza]')!;
+    const mostraLimpeza = mostraTotal && r.familia === 'geral';
+    linhaLimpeza.hidden = !mostraLimpeza;
+    linhaLimpeza.textContent = mostraLimpeza ? `${TEXTO_LIMPEZA}: ${reais(LIMPEZA_ESTADIA)}` : '';
+
+    const conta = f.querySelector<HTMLElement>('[data-conta]')!;
+    conta.hidden = !r.conta;
+    conta.textContent = r.conta ?? '';
+
+    const cancelamento = f.querySelector<HTMLElement>('[data-cancelamento]')!;
+    const textoRegra = r.familia === 'detox' ? TEXTO_CANCELAMENTO : (r.textoCancelamento || r.notaCancelamento || '');
+    cancelamento.hidden = !textoRegra;
+    cancelamento.textContent = textoRegra;
 
     const pagar = f.querySelector<HTMLButtonElement>('[data-pagar-total]')!;
     const wa = f.querySelector<HTMLAnchorElement>('[data-whatsapp]')!;
-    pagar.hidden = r.destino === 'whatsapp';
+    pagar.hidden = r.destino !== 'infinitepay';
     pagar.disabled = r.destino !== 'infinitepay';
     wa.hidden = r.destino !== 'whatsapp';
     if (r.linkWhatsapp) wa.href = r.linkWhatsapp;
@@ -166,15 +196,13 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     for (const el of f.querySelectorAll<HTMLElement>('[data-taxa]')) {
       const oc = el.closest('label')?.querySelector('input')?.dataset.oc;
       const idx = oc === 'duplo' ? 1 : oc === 'triplo' ? 2 : 0;
-      if (r.destino === 'infinitepay' && r.familia === 'detox') el.textContent = `${brl0(OCUPACOES_DETOX[idx].precoPessoa)}/pessoa/noite`;
-      else if (r.destino === 'infinitepay' && r.familia === 'geral') el.textContent = `${brl0(DIARIA_GERAL_PP)}/pessoa/noite`;
+      if (mostraTotal && r.familia === 'detox') el.textContent = `${brl0(OCUPACOES_DETOX[idx].precoPessoa)}/pessoa/noite`;
+      else if (mostraTotal && r.familia === 'geral') el.textContent = `${brl0(DIARIA_GERAL_PP)}/pessoa/noite`;
       else el.textContent = '';
     }
 
-    const limpeza = f.querySelector<HTMLElement>('[data-limpeza]')!;
-    const mostraLimpeza = r.destino === 'infinitepay' && r.familia === 'geral';
-    limpeza.hidden = !mostraLimpeza;
-    limpeza.textContent = mostraLimpeza ? `${TEXTO_LIMPEZA} ${brl0(LIMPEZA_ESTADIA)}.` : '';
+    f.querySelector<HTMLElement>('[data-tarifa-geral]')!.hidden = r.familia === 'detox';
+    f.querySelector<HTMLElement>('[data-tarifa-base]')!.hidden = r.familia === 'detox';
 
     const refeicoes = f.querySelector<HTMLElement>('[data-refeicoes]')!;
     refeicoes.textContent = r.familia === 'detox' ? TEXTO_REFEICOES : TEXTO_REFEICOES_GERAL;
@@ -231,6 +259,8 @@ const duvida = whatsappUrl(MSG_DUVIDA);
   .ck-btn:hover { background: var(--color-ceu-hover); color: #fff; }
   .ck-btn:disabled { opacity: .45; cursor: not-allowed; }
   .ck-prereserva { margin-top: .6rem; padding: .7rem; text-align: center; font-weight: 700; background: var(--color-espuma); color: var(--color-mar-fundo); }
+  .ck-tarifa, .ck-base, .ck-conta, .ck-cancelamento { margin-top: .7rem; font-size: 1rem; line-height: 1.4; color: var(--color-mar-fundo); }
+  .ck-base { margin-top: .25rem; }
   .ck-nota { margin-top: .5rem; font-size: .75rem; text-align: center; color: var(--color-mar-fundo); }
   .ck-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem .9rem; margin-top: 1.4rem; font-size: .78rem; }
   .ck-links a { color: var(--color-ceu); text-decoration: underline; }

@@ -1,22 +1,20 @@
 /**
  * Calendário geral de reservas, em português, em /pt/reservar-datas/.
  *
- * A semana do Réveillon é noite a noite. `null` não tem preço automático:
- * a estadia inteira vai para o WhatsApp. Trocar um `null` por um número
- * abre aquela noite sozinha. A noite de 31/12 já tem preço; as vizinhas
- * ainda não. Com o mínimo de 2 noites, uma estadia que inclui 31/12
- * também inclui 30/12 ou 01/01 e, hoje, cai no WhatsApp. É o esperado.
+ * A semana 28/12–09/01 de qualquer ano vai para o WhatsApp, menos a
+ * temporada 2026/27: nela o Detox (02–09/01/2027) usa a tabela, a noite
+ * de 31/12/2026 tem preço no helper, e 28–30/12/2026 e 01/01/2027 vão
+ * para o WhatsApp. Trocar um `null` em PRECO_NOITE_REVEILLON por um
+ * número abre aquela noite. Com 2 noites no mínimo, 31/12/2026 ainda
+ * vem junto de 30/12 ou 01/01.
  *
- * Noites de Detox (02 a 09/01) usam a tabela em detox-tabela.ts.
- * A noite de 01/01 está nas duas janelas: aqui ela não tem preço
- * automático. O checkout do Detox em /pt/lp/pagar-detox/ não muda
- * e continua aceitando check-in em 01/01.
- *
- * Fora dessas noites, inclusive no Carnaval: diária por adulto e uma
- * limpeza por estadia, se PRECO_PUBLICO_LIBERADO. Criança fora do
- * Detox ainda não tem regra: a estadia vai para o WhatsApp.
+ * O checkout do Detox em /pt/lp/pagar-detox/ não muda.
+ * Criança fora do Detox não entra na conta: a estadia vai para o WhatsApp.
+ * Enquanto CANCELAMENTO_GERAL for null, a data comum mostra o total e
+ * não gera link de cartão.
  */
-import { DETOX, totalDetox } from '@/data/detox-tabela';
+import { noiteSobConsulta } from '@/data/datas-sob-consulta';
+import { DETOX, TEXTO_CANCELAMENTO, totalDetox } from '@/data/detox-tabela';
 import { REVEILLON, linkPagamento } from '@/data/reveillon-tabela';
 import { SITE, whatsappUrl } from '@/data/site';
 
@@ -29,7 +27,7 @@ export const NOITE_ANO_NOVO_PP = 3000;
 export const NOITE_ANO_NOVO = '2026-12-31';
 
 /**
- * Preço automático por adulto na semana 28/12–01/01.
+ * Valor por adulto na semana 28/12–01/01.
  * A chave é a data em que a noite começa. `null` não vende sozinho.
  */
 export const PRECO_NOITE_REVEILLON: Readonly<Record<string, number | null>> = {
@@ -58,15 +56,23 @@ export const TEXTO_PAGAMENTO = 'A reserva direta no site é com pagamento integr
 export const TEXTO_FORA = 'Voo, transporte até a Villa e passeios não estão incluídos.';
 export const TEXTO_REFEICOES_GERAL = 'Café da manhã, almoço e jantar incluídos.';
 export const TEXTO_ABRINDO = 'Abrindo o pagamento…';
-export const TEXTO_LIMPEZA = 'O total inclui a limpeza da estadia, cobrada uma vez.';
+export const TEXTO_LIMPEZA = 'Limpeza da estadia';
+export const TEXTO_TARIFA = 'R$ 850 por pessoa por noite, com bangalô e café da manhã, almoço e jantar incluídos, mais R$ 350 de limpeza por estadia';
+export const TEXTO_BASE = 'Por pessoa, por noite; até 3 pessoas por bangalô. No single, 1 pessoa paga R$ 850 por noite.';
+
+/** Enquanto for null, a data comum mostra o total e segue no WhatsApp. */
+export const CANCELAMENTO_GERAL: string | null = null;
+export const NOTA_CANCELAMENTO_WHATSAPP = 'As condições de cancelamento são confirmadas pelo WhatsApp antes do pagamento.';
+
+export const MAX_POR_BANGALO = 3;
+export const GRUPO_WHATSAPP = 10;
 
 export const MSG_DATAS = 'Escolha o check-in e o check-out.';
 export const MSG_NOITES = 'A estadia mínima é de 2 noites.';
 export const MSG_VAZIO = 'Escolha ao menos um bangalô.';
-export const MSG_SEM_PRECO = 'Estas noites não têm preço automático neste calendário. Reserve pelo WhatsApp.';
-export const MSG_CRIANCAS = 'O valor para crianças nestas datas ainda não está definido. Reserve pelo WhatsApp.';
-export const MSG_MISTURA = 'Esta estadia junta noites de regras diferentes. Reserve pelo WhatsApp.';
-export const MSG_OCULTO = 'Estas datas ainda não têm preço automático neste calendário. Reserve pelo WhatsApp.';
+export const MSG_PASSADO = 'O check-in precisa ser a partir de hoje.';
+export const MSG_CONSULTA = 'Para estas datas, confirme a disponibilidade pelo WhatsApp.';
+export const MSG_COMBINACAO = 'Para esta combinação, fale com a gente no WhatsApp.';
 export const MSG_DUVIDA = 'Olá! Tenho uma dúvida sobre reservar datas na Villa Arapiuns.';
 
 export type ClasseNoite = 'sem-preco' | 'flat' | 'detox' | 'geral';
@@ -77,6 +83,9 @@ export type MotivoDatas =
   | 'noites'
   | 'vazio'
   | 'capacidade'
+  | 'passado'
+  | 'consulta'
+  | 'lotacao'
   | 'sem-preco'
   | 'criancas'
   | 'mistura'
@@ -96,6 +105,10 @@ export interface PedidoDatas {
 export interface OpcoesCotacao {
   /** Quando omitido, vale PRECO_PUBLICO_LIBERADO. O teste usa isto para o caminho fechado. */
   precoPublicoLiberado?: boolean;
+  /** YYYY-MM-DD em America/Sao_Paulo. Quando omitido, vale o dia de hoje nesse fuso. */
+  hoje?: string;
+  /** Quando omitido, vale CANCELAMENTO_GERAL. Texto liga o cartão na data comum. */
+  cancelamentoGeral?: string | null;
 }
 
 export interface ResultadoDatas {
@@ -111,6 +124,12 @@ export interface ResultadoDatas {
   mostraPacoteReveillon: boolean;
   linkPagamento: string | null;
   linkWhatsapp: string | null;
+  /** Conta em texto, ao lado do total. */
+  conta: string | null;
+  /** Texto de cancelamento acima do botão. Null na data comum enquanto a regra não existe. */
+  textoCancelamento: string | null;
+  /** Nota no lugar da regra, quando a data comum ainda não fecha no cartão. */
+  notaCancelamento: string | null;
 }
 
 const DIA = 864e5;
@@ -140,12 +159,37 @@ export function noitesDaEstadia(checkIn: string, checkOut: string): string[] | n
   return Array.from({ length: n }, (_, i) => isoMais(checkIn, i));
 }
 
+/** 28/12 a 09/01, em qualquer ano. O check-out em 10/01 não entra. */
+export function noiteVirada(iso: string): boolean {
+  const mes = iso.slice(5, 7);
+  const dia = iso.slice(8, 10);
+  return (mes === '12' && dia >= '28') || (mes === '01' && dia <= '09');
+}
+
+const TEMPORADA_DE = '2026-12-28';
+const TEMPORADA_ATE = '2027-01-09';
+
 export function classeNoite(iso: string): ClasseNoite {
+  if (noiteVirada(iso) && (iso < TEMPORADA_DE || iso > TEMPORADA_ATE)) return 'sem-preco';
   if (Object.prototype.hasOwnProperty.call(PRECO_NOITE_REVEILLON, iso)) {
     return PRECO_NOITE_REVEILLON[iso] === null ? 'sem-preco' : 'flat';
   }
   if (iso >= DETOX_NOITE_DE && iso <= DETOX_NOITE_ATE) return 'detox';
   return 'geral';
+}
+
+/** Dia civil em America/Sao_Paulo, YYYY-MM-DD. */
+export function hojeEmSaoPaulo(agora: Date = new Date()): string {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Sao_Paulo',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(agora);
+}
+
+export function reais(n: number): string {
+  return n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
 }
 
 /** Uma noite de 31/12 para N adultos. Não soma a limpeza e não exige 2 noites. */
@@ -166,7 +210,7 @@ function contagem(n: number, um: string, varios: string): string {
   return `${n} ${n === 1 ? um : varios}`;
 }
 
-export function mensagemReserva(pedido: PedidoDatas, adultos: number): string {
+export function mensagemReserva(pedido: PedidoDatas, adultos: number, total: number | null = null): string {
   const single = inteiro(pedido.single);
   const duplo = inteiro(pedido.duplo);
   const triplo = inteiro(pedido.triplo);
@@ -182,7 +226,22 @@ export function mensagemReserva(pedido: PedidoDatas, adultos: number): string {
     `Check-in ${dataBr(pedido.checkIn)}, check-out ${dataBr(pedido.checkOut)}.`,
     bangalos ? `${bangalos}.` : '',
     `${contagem(adultos, 'adulto', 'adultos')}, ${contagem(cri03, 'criança de 0 a 3 anos', 'crianças de 0 a 3 anos')}, ${contagem(cri412, 'criança de 4 a 12 anos', 'crianças de 4 a 12 anos')}.`,
+    total !== null ? `Total ${reais(total)}.` : '',
   ].filter(Boolean).join(' ');
+}
+
+function contaGeral(adultos: number, noites: number, total: number): string {
+  return `${DIARIA_GERAL_PP} × ${adultos} adultos × ${noites} noites + R$ ${LIMPEZA_ESTADIA} de limpeza = ${reais(total)}`;
+}
+
+function contaDetox(pedido: PedidoDatas, noites: number, total: number): string {
+  const linhas = [
+    { qtd: inteiro(pedido.single), pessoas: 1, preco: DETOX.ocupacoes[0].precoPessoa },
+    { qtd: inteiro(pedido.duplo), pessoas: 2, preco: DETOX.ocupacoes[1].precoPessoa },
+    { qtd: inteiro(pedido.triplo), pessoas: 3, preco: DETOX.ocupacoes[2].precoPessoa },
+  ].filter((linha) => linha.qtd > 0);
+  const partes = linhas.map((linha) => `R$ ${linha.preco.toLocaleString('pt-BR')} × ${linha.qtd * linha.pessoas} pessoas × ${noites} noites`);
+  return `${partes.join(' + ')} = ${reais(total)}`;
 }
 
 function base(parcial: Partial<ResultadoDatas>): ResultadoDatas {
@@ -199,6 +258,9 @@ function base(parcial: Partial<ResultadoDatas>): ResultadoDatas {
     mostraPacoteReveillon: false,
     linkPagamento: null,
     linkWhatsapp: null,
+    conta: null,
+    textoCancelamento: null,
+    notaCancelamento: null,
     ...parcial,
   };
 }
@@ -216,17 +278,20 @@ function pago(parcial: ResultadoDatas, total: number): ResultadoDatas {
 }
 
 /**
- * Total da estadia, ou WhatsApp quando a combinação de noites não tem
- * preço automático. Pagamento integral: o link, quando existe, leva o total.
+ * Total da estadia, WhatsApp, ou bloqueio. O link de cartão, quando existe,
+ * leva o total. Data comum sem regra de cancelamento mostra o total e não gera link.
  */
 export function cotarDatas(pedido: PedidoDatas, opcoes: OpcoesCotacao = {}): ResultadoDatas {
   const liberado = opcoes.precoPublicoLiberado ?? PRECO_PUBLICO_LIBERADO;
+  const hoje = opcoes.hoje ?? hojeEmSaoPaulo();
+  const cancelamentoGeral = opcoes.cancelamentoGeral === undefined ? CANCELAMENTO_GERAL : opcoes.cancelamentoGeral;
   const lista = noitesDaEstadia(pedido.checkIn, pedido.checkOut);
   if (!lista) return base({});
 
   const noites = lista.length;
   const mostraPacoteReveillon = lista.some((iso) => Object.prototype.hasOwnProperty.call(PRECO_NOITE_REVEILLON, iso));
   if (noites < MIN_NOITES) return base({ noites, mostraPacoteReveillon, motivo: 'noites' });
+  if (pedido.checkIn < hoje) return base({ noites, mostraPacoteReveillon, motivo: 'passado' });
 
   const single = inteiro(pedido.single);
   const duplo = inteiro(pedido.duplo);
@@ -243,15 +308,22 @@ export function cotarDatas(pedido: PedidoDatas, opcoes: OpcoesCotacao = {}): Res
     return base({ ...gente, motivo: 'capacidade' });
   }
 
-  const classes = new Set(lista.map(classeNoite));
-  const whats = (motivo: MotivoDatas, familia: Familia | null = null): ResultadoDatas => base({
+  const whats = (motivo: MotivoDatas, familia: Familia | null = null, total: number | null = null): ResultadoDatas => base({
     ...gente,
+    ok: motivo === 'ok',
     motivo,
     familia,
+    total,
     destino: 'whatsapp',
-    linkWhatsapp: whatsappUrl(mensagemReserva(pedido, adultos)),
+    conta: total !== null && familia === 'geral' ? contaGeral(adultos, noites, total) : total !== null && familia === 'detox' ? contaDetox(pedido, noites, total) : null,
+    linkWhatsapp: whatsappUrl(mensagemReserva(pedido, adultos, total)),
+    notaCancelamento: total !== null && familia === 'geral' && !cancelamentoGeral ? NOTA_CANCELAMENTO_WHATSAPP : null,
   });
 
+  if (lista.some(noiteSobConsulta)) return whats('consulta');
+  if (pessoas >= GRUPO_WHATSAPP || pessoas > MAX_POR_BANGALO * bangalos) return whats('lotacao');
+
+  const classes = new Set(lista.map(classeNoite));
   if (classes.has('sem-preco')) return whats('sem-preco');
 
   const familias = [...classes].filter((c): c is Familia => c !== 'sem-preco');
@@ -272,7 +344,12 @@ export function cotarDatas(pedido: PedidoDatas, opcoes: OpcoesCotacao = {}): Res
       const motivo: MotivoDatas = tabela.motivo === 'capacidade' ? 'capacidade' : tabela.motivo === 'noites' ? 'noites' : 'datas';
       return base({ ...gente, motivo, familia: 'detox' });
     }
-    return pago(base({ ...gente, familia: 'detox' }), tabela.total);
+    return pago(base({
+      ...gente,
+      familia: 'detox',
+      conta: contaDetox(pedido, noites, tabela.total),
+      textoCancelamento: TEXTO_CANCELAMENTO,
+    }), tabela.total);
   }
 
   if (cri03 > 0 || cri412 > 0) return whats('criancas', familia);
@@ -281,7 +358,13 @@ export function cotarDatas(pedido: PedidoDatas, opcoes: OpcoesCotacao = {}): Res
   const total = familia === 'geral'
     ? DIARIA_GERAL_PP * adultos * noites + LIMPEZA_ESTADIA
     : lista.reduce((soma, iso) => soma + (PRECO_NOITE_REVEILLON[iso] as number) * adultos, 0);
-  return pago(base({ ...gente, familia }), total);
+  if (familia === 'geral' && !cancelamentoGeral) return whats('ok', 'geral', total);
+  return pago(base({
+    ...gente,
+    familia,
+    conta: familia === 'geral' ? contaGeral(adultos, noites, total) : null,
+    textoCancelamento: familia === 'geral' ? cancelamentoGeral : null,
+  }), total);
 }
 
 export const OCUPACOES_DETOX = DETOX.ocupacoes;

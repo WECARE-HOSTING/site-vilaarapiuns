@@ -2,21 +2,26 @@ import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
-import { DETOX } from '../src/data/detox-tabela.ts';
+import { DETOX, TEXTO_CANCELAMENTO } from '../src/data/detox-tabela.ts';
 import { linkPagamento } from '../src/data/reveillon-tabela.ts';
 import { checkoutReservar } from '../src/data/site.ts';
 import { urlEntraNoSitemap } from '../src/i18n/routes.ts';
 import {
+  CANCELAMENTO_GERAL,
   CONTA_INFINITEPAY,
   DIARIA_GERAL_PP,
   LIMPEZA_ESTADIA,
+  NOTA_CANCELAMENTO_WHATSAPP,
   NOITE_ANO_NOVO_PP,
+  TEXTO_BASE,
+  TEXTO_TARIFA,
   PACOTE_REVEILLON_HREF,
   PRECO_PUBLICO_LIBERADO,
   TEXTO_CARTAO,
   TEXTO_FORA,
   TEXTO_PAGAMENTO,
   cotarDatas,
+  hojeEmSaoPaulo,
   isoMais,
   precoNoiteAnoNovo,
 } from '../src/data/tarifa-geral.ts';
@@ -77,20 +82,34 @@ test('Detox 02–04/01, 1 duplo, 2 adultos = 3.840, pagamento integral', () => {
   assert.equal(CONTA_INFINITEPAY, 'wecarehosting');
 });
 
-test('2 adultos, 2 noites em data geral = 3.750, inclusive no Carnaval', () => {
+test('2 adultos, 2 noites em 01–03/03/2027 = 3.750, sem link enquanto o cancelamento é null', () => {
   assert.equal(PRECO_PUBLICO_LIBERADO, true);
   assert.equal(DIARIA_GERAL_PP, 850);
   assert.equal(LIMPEZA_ESTADIA, 350);
-  for (const [checkIn, checkOut] of [['2027-03-10', '2027-03-12'], ['2027-02-06', '2027-02-08']]) {
-    const r = cotarDatas({ checkIn, checkOut, ...duplo });
-    assert.equal(r.ok, true, checkIn);
-    assert.equal(r.familia, 'geral', checkIn);
-    assert.equal(r.total, 850 * 2 * 2 + 350, checkIn);
-    assert.equal(r.total, 3750, checkIn);
-    assert.equal(r.destino, 'infinitepay', checkIn);
-    assert.equal(r.linkPagamento, linkPagamento('wecarehosting', 3750), checkIn);
-    assert.equal(r.mostraPacoteReveillon, false, checkIn);
-  }
+  assert.equal(CANCELAMENTO_GERAL, null);
+  const r = cotarDatas({ checkIn: '2027-03-01', checkOut: '2027-03-03', ...duplo }, { hoje: '2027-01-01' });
+  assert.equal(r.ok, true);
+  assert.equal(r.familia, 'geral');
+  assert.equal(r.total, 3750);
+  assert.equal(r.destino, 'whatsapp');
+  assert.equal(r.linkPagamento, null);
+  assert.equal(r.textoCancelamento, null);
+  assert.equal(r.notaCancelamento, NOTA_CANCELAMENTO_WHATSAPP);
+  assert.match(r.conta, /^850 × 2 adultos × 2 noites \+ R\$ 350 de limpeza = R\$\s*3\.750,00$/);
+  const texto = decodeURIComponent(r.linkWhatsapp.split('text=')[1]);
+  assert.match(texto, /01\/03\/2027/);
+  assert.match(texto, /03\/03\/2027/);
+  assert.match(texto, /2 adultos/);
+  assert.match(texto, /3\.750/);
+
+  const comRegra = cotarDatas(
+    { checkIn: '2027-03-01', checkOut: '2027-03-03', ...duplo },
+    { hoje: '2027-01-01', cancelamentoGeral: 'Regra de teste.' },
+  );
+  assert.equal(comRegra.destino, 'infinitepay');
+  assert.equal(comRegra.textoCancelamento, 'Regra de teste.');
+  assert.equal(comRegra.notaCancelamento, null);
+  assert.equal(comRegra.linkPagamento, linkPagamento('wecarehosting', 3750));
 });
 
 test('criança em data geral não tem preço e vai para o WhatsApp', () => {
@@ -132,9 +151,11 @@ test('acima de 26 hóspedes ou de 13 bangalôs fica bloqueado', () => {
   assert.equal(bangalos.motivo, 'capacidade');
   assert.equal(bangalos.total, null);
 
-  const limite = cotarDatas({ checkIn: '2027-03-10', checkOut: '2027-03-12', single: 0, duplo: 13, triplo: 0, cri03: 0, cri412: 0 });
+  const limite = cotarDatas({ checkIn: '2027-03-01', checkOut: '2027-03-03', single: 0, duplo: 13, triplo: 0, cri03: 0, cri412: 0 }, { hoje: '2027-01-01' });
   assert.equal(limite.pessoas, 26);
-  assert.equal(limite.ok, true);
+  assert.equal(limite.motivo, 'lotacao');
+  assert.equal(limite.total, null);
+  assert.equal(limite.linkPagamento, null);
 });
 
 test('Detox misturado com outra noite vai para o WhatsApp', () => {
@@ -183,6 +204,128 @@ test('na home PT o Reserve pelo link genérico abre o calendário e o pacote de 
   assert.match(cards, /Reserve pelo link/);
 });
 
+test('check-in antes de hoje em São Paulo não tem preço', () => {
+  const passado = cotarDatas(
+    { checkIn: '2026-12-01', checkOut: '2026-12-03', ...duplo },
+    { hoje: '2026-12-13' },
+  );
+  assert.equal(passado.motivo, 'passado');
+  assert.equal(passado.destino, 'nenhum');
+  assert.equal(passado.total, null);
+  assert.equal(passado.linkPagamento, null);
+  const hoje = cotarDatas(
+    { checkIn: '2026-12-13', checkOut: '2026-12-15', ...duplo },
+    { hoje: '2026-12-13' },
+  );
+  assert.notEqual(hoje.motivo, 'passado');
+  assert.equal(hojeEmSaoPaulo(new Date('2026-12-13T15:00:00Z')), '2026-12-13');
+  assert.equal(hojeEmSaoPaulo(new Date('2026-12-13T02:30:00Z')), '2026-12-12');
+});
+
+test('30/12/2027 e o Detox de 2028 não saem a 850', () => {
+  const virada = cotarDatas({ checkIn: '2027-12-30', checkOut: '2028-01-01', ...duplo }, { hoje: '2027-01-01' });
+  assert.equal(virada.destino, 'whatsapp');
+  assert.equal(virada.total, null);
+  assert.equal(virada.linkPagamento, null);
+  assert.equal(String(virada.linkWhatsapp).includes('850'), false);
+
+  const detox = cotarDatas({ checkIn: '2028-01-02', checkOut: '2028-01-04', ...duplo }, { hoje: '2027-01-01' });
+  assert.equal(detox.destino, 'whatsapp');
+  assert.equal(detox.total, null);
+  assert.equal(detox.linkPagamento, null);
+  assert.notEqual(detox.familia, 'detox');
+});
+
+test('18–20/02/2027 está sob consulta e vai para o WhatsApp', () => {
+  const r = cotarDatas({ checkIn: '2027-02-18', checkOut: '2027-02-20', ...duplo }, { hoje: '2027-01-01' });
+  assert.equal(r.motivo, 'consulta');
+  assert.equal(r.destino, 'whatsapp');
+  assert.equal(r.total, null);
+  assert.equal(r.linkPagamento, null);
+});
+
+test('4 pessoas num bangalô e 10 adultos vão para o WhatsApp', () => {
+  const quatro = cotarDatas(
+    { checkIn: '2027-03-01', checkOut: '2027-03-03', single: 0, duplo: 0, triplo: 1, cri03: 0, cri412: 1 },
+    { hoje: '2027-01-01' },
+  );
+  assert.equal(quatro.pessoas, 4);
+  assert.equal(quatro.bangalos, 1);
+  assert.equal(quatro.motivo, 'lotacao');
+  assert.equal(quatro.total, null);
+  assert.equal(quatro.linkPagamento, null);
+
+  const bebes = cotarDatas(
+    { checkIn: '2027-03-01', checkOut: '2027-03-03', single: 0, duplo: 1, triplo: 0, cri03: 2, cri412: 0 },
+    { hoje: '2027-01-01' },
+  );
+  assert.equal(bebes.pessoas, 4);
+  assert.equal(bebes.motivo, 'lotacao');
+
+  const dez = cotarDatas(
+    { checkIn: '2027-03-01', checkOut: '2027-03-03', single: 0, duplo: 5, triplo: 0, cri03: 0, cri412: 0 },
+    { hoje: '2027-01-01' },
+  );
+  assert.equal(dez.adultos, 10);
+  assert.equal(dez.motivo, 'lotacao');
+  assert.equal(dez.total, null);
+  assert.equal(dez.destino, 'whatsapp');
+});
+
+test('estadia de Detox mostra o cancelamento da tabela, sem copiar o texto', () => {
+  const r = cotarDatas({ checkIn: '2027-01-02', checkOut: '2027-01-04', ...duplo }, { hoje: '2027-01-01' });
+  assert.equal(r.textoCancelamento, TEXTO_CANCELAMENTO);
+  assert.match(r.conta, /960 × 2 pessoas × 2 noites/);
+  const checkout = readFileSync('src/components/CheckoutDatas.astro', 'utf8');
+  assert.match(checkout, /TEXTO_CANCELAMENTO/);
+  assert.doesNotMatch(checkout, /reembolso de 100%/);
+});
+
+test('28, 29, 30/12 ou 01/01 não geram preço nem link, mesmo com 31/12 no meio', () => {
+  for (const [checkIn, checkOut] of [
+    ['2026-12-28', '2026-12-30'],
+    ['2026-12-29', '2026-12-31'],
+    ['2026-12-30', '2027-01-01'],
+    ['2026-12-31', '2027-01-02'],
+    ['2027-01-01', '2027-01-03'],
+  ]) {
+    const r = cotarDatas({ checkIn, checkOut, ...duplo }, { hoje: '2026-12-01' });
+    assert.equal(r.total, null, checkIn);
+    assert.equal(r.linkPagamento, null, checkIn);
+    assert.equal(r.destino, 'whatsapp', checkIn);
+  }
+  assert.equal(precoNoiteAnoNovo(2), 6000);
+});
+
+test('a tarifa aparece por extenso e a cópia nova não usa os atalhos proibidos', () => {
+  assert.match(TEXTO_TARIFA, /R\$ 850 por pessoa por noite, com bangalô e café da manhã, almoço e jantar incluídos, mais R\$ 350 de limpeza por estadia/);
+  assert.match(TEXTO_BASE, /Por pessoa, por noite; até 3 pessoas por bangalô/);
+  assert.match(TEXTO_BASE, /No single, 1 pessoa paga R\$ 850 por noite/);
+  const arquivos = [
+    'src/data/tarifa-geral.ts',
+    'src/data/datas-sob-consulta.ts',
+    'src/components/CheckoutDatas.astro',
+    'src/pages/pt/reservar-datas.astro',
+  ];
+  for (const arquivo of arquivos) {
+    const texto = readFileSync(arquivo, 'utf8');
+    assert.doesNotMatch(texto, /todas as refeições/i, arquivo);
+    assert.doesNotMatch(texto, /\bbarco\b/i, arquivo);
+    assert.doesNotMatch(texto, /\blancha\b/i, arquivo);
+    assert.doesNotMatch(texto, /vagas limitadas/i, arquivo);
+    assert.doesNotMatch(texto, /de\/por/i, arquivo);
+    assert.doesNotMatch(texto, /line-through|<del\b|<s\b/i, arquivo);
+    assert.doesNotMatch(texto, /sem preço automático|ainda não tem preço|valor para crianças|não está definido/i, arquivo);
+  }
+  for (const idioma of ['en', 'es', 'de', 'ja']) {
+    const dic = JSON.parse(readFileSync(`src/i18n/${idioma}.json`, 'utf8'));
+    assert.equal(dic.modo.condPousada.includes('4'), false, idioma);
+    assert.doesNotMatch(dic.modo.condPousada, /R\$|850|350/);
+  }
+  const pt = JSON.parse(readFileSync('src/i18n/pt.json', 'utf8'));
+  assert.equal(pt.modo.condPousada, '2 noites · bangalô duplo');
+});
+
 test('llms.txt publica a diária geral e não o preço da semana do Réveillon', () => {
   const llms = readFileSync('public/llms.txt', 'utf8');
   assert.match(llms, /Portuguese direct booking for any date is at https:\/\/villaarapiuns\.com\.br\/pt\/reservar-datas\/ \(minimum 2 nights, full payment by card, deposit only for large groups on WhatsApp\)/);
@@ -190,6 +333,7 @@ test('llms.txt publica a diária geral e não o preço da semana do Réveillon',
   assert.match(llms, /Réveillon is the 5-night package at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-reveillon\//);
   assert.match(llms, /Detox is at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-detox\//);
   assert.match(llms, /English, Spanish, German and Japanese book via WhatsApp \+55 11 96851-8330/);
+  assert.match(llms, /30% deposit holds the dates; the balance is due in full seven days before check-in/);
   assert.doesNotMatch(llms, /No prices are published/);
   assert.doesNotMatch(llms, /The online checkout exists only in Portuguese/);
   assert.doesNotMatch(llms, /3[,.]?000|31\/12|NOITE_ANO_NOVO/);
@@ -297,6 +441,11 @@ test('a página publicada é noindex, sem preço pronto e sem as palavras proibi
 
   const detox = readFileSync('dist/pt/lp/pagar-detox/index.html', 'utf8');
   assert.equal(detox.includes('850'), false);
+  for (const idioma of ['en', 'es', 'de', 'ja']) {
+    const paginaIdioma = readFileSync(`dist/${idioma}/index.html`, 'utf8');
+    assert.equal(paginaIdioma.includes('R$ 850'), false, idioma);
+    assert.equal(paginaIdioma.includes('850 por pessoa'), false, idioma);
+  }
 
   const mapas = readdirSync('dist').filter((nome) => nome.startsWith('sitemap') && nome.endsWith('.xml'));
   const sitemap = mapas.map((nome) => readFileSync(`dist/${nome}`, 'utf8')).join('\n');
