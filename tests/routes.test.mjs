@@ -47,6 +47,7 @@ test('urlEntraNoSitemap: apex fora; /en/ entra; styleguide e noindex fora', () =
   assert.equal(urlEntraNoSitemap('https://villaarapiuns.com.br/pt/'), true);
   assert.equal(urlEntraNoSitemap('https://villaarapiuns.com.br/pt/styleguide/'), false);
   assert.equal(urlEntraNoSitemap('https://villaarapiuns.com.br/en/book/sent/'), false);
+  assert.equal(urlEntraNoSitemap('https://villaarapiuns.com.br/pt/reservar-datas/'), false);
 });
 
 test('reescreveApexDoSitemap: loc e hreflang en saem do apex para /en/', () => {

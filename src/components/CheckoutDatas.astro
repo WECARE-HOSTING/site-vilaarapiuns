@@ -1,0 +1,288 @@
+---
+/**
+ * Checkout de qualquer data. O valor sai de tarifa-geral.ts.
+ * Noites de Detox leem detox-tabela.ts. O link da InfinitePay
+ * só nasce no clique, com o total já calculado. Sem segunda forma e sem código.
+ */
+import { SITE, telefoneLegivel, whatsappUrl } from '@/data/site';
+import {
+  CONTA_INFINITEPAY,
+  LINK_PACOTE_ROTULO,
+  MSG_DUVIDA,
+  PACOTE_REVEILLON_HREF,
+  TEXTO_ABRINDO,
+  TEXTO_BASE,
+  TEXTO_CARTAO,
+  NOTA_DETOX,
+  TEXTO_FORA,
+  TEXTO_PAGAMENTO,
+  TEXTO_REFEICOES_GERAL,
+  TEXTO_TARIFA,
+  TOTAL_BANGALOS,
+} from '@/data/tarifa-geral';
+
+const duvida = whatsappUrl(MSG_DUVIDA);
+---
+<main class="ck">
+  <form id="reservar" class="ck-caixa" data-tag={CONTA_INFINITEPAY} data-pacote="Reserva de datas" data-min="2" data-bangalos={TOTAL_BANGALOS} data-max={SITE.capacity.maxGuests}>
+    <a href="/pt/" class="ck-marca">Villa Arapiuns · Rio Arapiuns, Pará</a>
+    <h1 class="ck-h1">Reservar datas</h1>
+    <p class="ck-promessa">Bangalô no Rio Arapiuns, com café da manhã, almoço e jantar.</p>
+    <p class="ck-datas">Qualquer data. Mínimo de 2 noites.</p>
+    <p class="ck-tarifa" data-tarifa-geral>{TEXTO_TARIFA}</p>
+    <p class="ck-base" data-tarifa-base>{TEXTO_BASE}</p>
+
+    <div class="ck-linha">
+      <label><span>Chegada (check-in)</span><input type="date" name="chegada" required /></label>
+      <label><span>Saída (check-out)</span><input type="date" name="saida" required /></label>
+    </div>
+
+    <p class="ck-rot">Quantos bangalôs?</p>
+    <div class="ck-oc">
+      <label>
+        <span>Single<small data-taxa></small></span>
+        <input type="number" inputmode="numeric" name="single" min="0" max={TOTAL_BANGALOS} value="0" data-oc="single" aria-label="Bangalôs Single" />
+      </label>
+      <label>
+        <span>Duplo<small data-taxa></small></span>
+        <input type="number" inputmode="numeric" name="duplo" min="0" max={TOTAL_BANGALOS} value="1" data-oc="duplo" aria-label="Bangalôs Duplo" />
+      </label>
+      <label>
+        <span>Triplo<small data-taxa></small></span>
+        <input type="number" inputmode="numeric" name="triplo" min="0" max={TOTAL_BANGALOS} value="0" data-oc="triplo" aria-label="Bangalôs Triplo" />
+      </label>
+    </div>
+    <p class="ck-criancas">O número de adultos segue a ocupação: single 1, duplo 2, triplo 3.</p>
+    <div class="ck-linha">
+      <label><span>Crianças 0–3</span><input type="number" inputmode="numeric" name="cri03" min="0" max={SITE.capacity.maxGuests} value="0" /></label>
+      <label><span>Crianças 4–12</span><input type="number" inputmode="numeric" name="cri412" min="0" max={SITE.capacity.maxGuests} value="0" /></label>
+    </div>
+    <p class="ck-criancas" data-criancas></p>
+
+    <p class="ck-resumo" data-resumo>Escolha o check-in e o check-out.</p>
+    <p class="ck-aviso" data-aviso hidden></p>
+    <p class="ck-pacote" data-pacote-linha hidden>
+      <a data-pacote-reveillon href={PACOTE_REVEILLON_HREF}>{LINK_PACOTE_ROTULO}</a>
+    </p>
+    <p class="ck-conta" data-linha-limpeza hidden></p>
+    <dl class="ck-total" data-total-bloco hidden>
+      <dt>Total</dt>
+      <dd data-total-agora>—</dd>
+    </dl>
+    <p class="ck-conta" data-conta hidden></p>
+    <p class="ck-conta" data-detox-nota hidden>{NOTA_DETOX}</p>
+    <p class="ck-cancelamento" data-cancelamento hidden></p>
+    <button type="submit" class="ck-btn" data-pagar-total disabled>Pagar total</button>
+    <a class="ck-btn" data-whatsapp href={duvida} hidden target="_blank" rel="noopener noreferrer">Reservar pelo WhatsApp</a>
+    <p class="ck-nota" data-pagamento hidden>{TEXTO_PAGAMENTO}</p>
+    <p class="ck-nota" data-cartao hidden>{TEXTO_CARTAO}</p>
+    <p class="ck-nota" data-refeicoes>{TEXTO_REFEICOES_GERAL}</p>
+    <p class="ck-nota">{TEXTO_FORA}</p>
+    <p class="ck-prereserva" data-prereserva role="status" hidden>{TEXTO_ABRINDO}</p>
+
+    <nav class="ck-links" aria-label="Saiba mais">
+      <a href="/pt/">A Villa</a>
+      <a href={duvida} target="_blank" rel="noopener noreferrer">Tirar dúvidas · WhatsApp {telefoneLegivel()}</a>
+      <a href={`mailto:${SITE.contact.email}`}>{SITE.contact.email}</a>
+    </nav>
+  </form>
+</main>
+
+<script>
+  import { lerUtmSessao } from '@/lib/utm-sessao';
+  import { NOTA_CRIANCAS, TEXTO_CANCELAMENTO, TEXTO_CAPACIDADE } from '@/data/detox-tabela';
+  import {
+    DIARIA_GERAL_PP,
+    LIMPEZA_ESTADIA,
+    DATA_LIMITE_RESERVA,
+    MSG_COMBINACAO,
+    MSG_CONSULTA,
+    MSG_DATAS,
+    MSG_LIMITE,
+    MSG_NOITES,
+    MSG_PASSADO,
+    MSG_VAZIO,
+    OCUPACOES_DETOX,
+    TEXTO_ABRINDO,
+    TEXTO_LIMPEZA,
+    TEXTO_REFEICOES_GERAL,
+    cotarDatas,
+    hojeEmSaoPaulo,
+    reais,
+  } from '@/data/tarifa-geral';
+
+  const f = document.querySelector<HTMLFormElement>('#reservar')!;
+  const hoje = hojeEmSaoPaulo();
+  const chegadaInput = f.elements.namedItem('chegada') as HTMLInputElement;
+  const saidaInput = f.elements.namedItem('saida') as HTMLInputElement;
+  chegadaInput.min = hoje;
+  saidaInput.min = hoje;
+  saidaInput.max = DATA_LIMITE_RESERVA;
+  const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+  const brl0 = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+  const val = (nome: string) => Math.max(Math.floor(+((f.elements.namedItem(nome) as HTMLInputElement | null)?.value ?? 0) || 0), 0);
+  const dataBr = (iso: string) => {
+    const [ano, mes, dia] = iso.split('-');
+    return dia && mes && ano ? `${dia}/${mes}/${ano}` : iso;
+  };
+
+  function pedido() {
+    const chegada = (f.elements.namedItem('chegada') as HTMLInputElement).value;
+    const saida = (f.elements.namedItem('saida') as HTMLInputElement).value;
+    return {
+      checkIn: chegada,
+      checkOut: saida,
+      single: val('single'),
+      duplo: val('duplo'),
+      triplo: val('triplo'),
+      cri03: val('cri03'),
+      cri412: val('cri412'),
+    };
+  }
+
+  function calc() {
+    const p = pedido();
+    const r = cotarDatas(p);
+    const nomes = [...f.querySelectorAll<HTMLInputElement>('[data-oc]')].flatMap((i) => {
+      const q = Math.max(Math.floor(+i.value || 0), 0);
+      return q ? [`${q} ${i.getAttribute('aria-label')!.replace('Bangalôs ', '')}`] : [];
+    });
+    const criancas = p.cri03 + p.cri412;
+    const rotulo = (n: number, um: string, varios: string) => `${n} ${n === 1 ? um : varios}`;
+    const resumo = f.querySelector('[data-resumo]')!;
+    if (!p.checkIn || !p.checkOut) resumo.textContent = MSG_DATAS;
+    else {
+      const quando = `${dataBr(p.checkIn)}–${dataBr(p.checkOut)} · `;
+      const criancaTxt = criancas ? ` + ${rotulo(criancas, 'criança', 'crianças')}` : '';
+      resumo.textContent = `${quando}${nomes.join(' + ') || 'escolha os bangalôs'}${criancaTxt} · ${rotulo(r.noites || 0, 'noite', 'noites')} · ${rotulo(r.adultos, 'adulto', 'adultos')}`;
+    }
+
+    const mensagens = {
+      datas: MSG_DATAS,
+      noites: MSG_NOITES,
+      vazio: MSG_VAZIO,
+      capacidade: TEXTO_CAPACIDADE,
+      passado: MSG_PASSADO,
+      consulta: MSG_CONSULTA,
+      lotacao: MSG_COMBINACAO,
+      'sem-preco': MSG_COMBINACAO,
+      criancas: MSG_COMBINACAO,
+      mistura: MSG_COMBINACAO,
+      oculto: MSG_COMBINACAO,
+      limite: MSG_LIMITE,
+      ok: '',
+    };
+    const aviso = f.querySelector<HTMLElement>('[data-aviso]')!;
+    const semDatas = !p.checkIn || !p.checkOut;
+    aviso.hidden = semDatas || r.motivo === 'ok';
+    aviso.textContent = semDatas || r.motivo === 'ok' ? '' : mensagens[r.motivo];
+
+    const pacote = f.querySelector<HTMLElement>('[data-pacote-linha]')!;
+    pacote.hidden = !r.mostraPacoteReveillon;
+
+    const mostraTotal = r.total !== null;
+    const bloco = f.querySelector<HTMLElement>('[data-total-bloco]')!;
+    bloco.hidden = !mostraTotal;
+    f.querySelector('[data-total-agora]')!.textContent = mostraTotal ? brl(r.total!) : '—';
+
+    const linhaLimpeza = f.querySelector<HTMLElement>('[data-linha-limpeza]')!;
+    const mostraLimpeza = mostraTotal && r.familia === 'geral';
+    linhaLimpeza.hidden = !mostraLimpeza;
+    linhaLimpeza.textContent = mostraLimpeza ? `${TEXTO_LIMPEZA}: ${reais(LIMPEZA_ESTADIA)}` : '';
+
+    const conta = f.querySelector<HTMLElement>('[data-conta]')!;
+    conta.hidden = !r.conta;
+    conta.textContent = r.conta ?? '';
+
+    const notaDetox = f.querySelector<HTMLElement>('[data-detox-nota]')!;
+    notaDetox.hidden = r.familia !== 'detox';
+
+    const pagamento = f.querySelector<HTMLElement>('[data-pagamento]')!;
+    pagamento.hidden = r.destino !== 'infinitepay';
+    const cartao = f.querySelector<HTMLElement>('[data-cartao]')!;
+    cartao.hidden = r.destino !== 'infinitepay';
+
+    const cancelamento = f.querySelector<HTMLElement>('[data-cancelamento]')!;
+    const textoRegra = r.familia === 'detox' ? TEXTO_CANCELAMENTO : (r.textoCancelamento || r.notaCancelamento || '');
+    cancelamento.hidden = !textoRegra;
+    cancelamento.textContent = textoRegra;
+
+    const pagar = f.querySelector<HTMLButtonElement>('[data-pagar-total]')!;
+    const wa = f.querySelector<HTMLAnchorElement>('[data-whatsapp]')!;
+    pagar.hidden = r.destino !== 'infinitepay';
+    pagar.disabled = r.destino !== 'infinitepay';
+    wa.hidden = r.destino !== 'whatsapp';
+    if (r.linkWhatsapp) wa.href = r.linkWhatsapp;
+
+    for (const el of f.querySelectorAll<HTMLElement>('[data-taxa]')) {
+      const oc = el.closest('label')?.querySelector('input')?.dataset.oc;
+      const idx = oc === 'duplo' ? 1 : oc === 'triplo' ? 2 : 0;
+      if (mostraTotal && r.familia === 'detox') el.textContent = `${brl0(OCUPACOES_DETOX[idx].precoPessoa)}/pessoa/noite`;
+      else if (mostraTotal && r.familia === 'geral') el.textContent = `${brl0(DIARIA_GERAL_PP)}/pessoa/noite`;
+      else el.textContent = '';
+    }
+
+    f.querySelector<HTMLElement>('[data-tarifa-geral]')!.hidden = r.familia === 'detox';
+    f.querySelector<HTMLElement>('[data-tarifa-base]')!.hidden = r.familia === 'detox';
+
+    const refeicoes = f.querySelector<HTMLElement>('[data-refeicoes]')!;
+    refeicoes.textContent = TEXTO_REFEICOES_GERAL;
+
+    const nota = f.querySelector<HTMLElement>('[data-criancas]')!;
+    nota.textContent = r.familia === 'detox' ? NOTA_CRIANCAS : '';
+
+    return r;
+  }
+
+  f.addEventListener('input', () => { calc(); });
+
+  const pre = f.querySelector<HTMLElement>('[data-prereserva]')!;
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const r = calc();
+    if (r.destino !== 'infinitepay' || r.total === null || !r.linkPagamento) return;
+    pre.hidden = false;
+    pre.textContent = TEXTO_ABRINDO;
+    const u = lerUtmSessao(location.search, sessionStorage);
+    (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.('event', 'click_reservar', {
+      pacote: 'Reserva de datas', modo: 'total', forma_pagamento: 'cartao', destino: 'infinitepay', pagina: location.pathname,
+      codigo: 'nenhum',
+      utm_source: u.utm_source, utm_campaign: u.utm_campaign, utm_content: u.utm_content, transport_type: 'beacon',
+    });
+    window.open(r.linkPagamento, '_blank', 'noopener');
+  });
+
+  calc();
+</script>
+
+<style>
+  .ck { min-height: 100svh; background: var(--color-areia-clara); display: flex; justify-content: center; padding: 1rem .9rem 2rem; }
+  .ck-caixa { width: 100%; max-width: 30rem; }
+  .ck-marca { font-family: var(--font-label); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--color-areia-funda); }
+  .ck-h1 { font-size: 1.9rem; line-height: 1.05; margin-top: .35rem; }
+  .ck-promessa { margin-top: .35rem; font-size: .95rem; color: var(--color-mar-fundo); }
+  .ck-datas { margin-top: .5rem; font-size: .85rem; color: var(--color-mar-fundo); }
+  .ck-criancas { margin-top: .4rem; font-size: .78rem; line-height: 1.35; color: var(--color-mar); }
+  .ck-linha, .ck-oc { display: grid; gap: .5rem; margin-top: .6rem; }
+  .ck-linha { grid-template-columns: 1fr 1fr; }
+  .ck-oc { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: .3rem; }
+  .ck label > span { display: block; font-family: var(--font-label); font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--color-areia-funda); }
+  .ck label small { display: block; text-transform: none; letter-spacing: 0; color: var(--color-mar); font-family: var(--font-sans); font-size: .72rem; min-height: 1em; }
+  .ck input { width: 100%; padding: .6rem; font-size: 1.05rem; border: 1px solid var(--color-areia-sol); background: #fff; color: var(--color-mar-fundo); }
+  .ck-total { display: grid; grid-template-columns: 1fr auto; gap: .15rem .5rem; margin-top: .3rem; font-size: .9rem; align-items: baseline; }
+  .ck-resumo { margin-top: .8rem; padding-top: .6rem; border-top: 1px solid var(--color-areia-sol); font-size: .78rem; color: var(--color-mar); }
+  .ck-aviso { margin-top: .6rem; font-weight: 700; color: var(--color-mar-fundo); }
+  .ck-pacote { margin-top: .6rem; text-align: center; }
+  .ck-pacote a { color: var(--color-ceu); font-weight: 700; text-decoration: underline; }
+  .ck-rot { margin-top: .7rem; font-weight: 700; font-size: .85rem; color: var(--color-mar-fundo); }
+  .ck-total dd { text-align: right; font-weight: 700; }
+  .ck-btn { display: block; width: 100%; margin-top: .7rem; padding: 1rem; background: var(--color-ceu); color: #fff; font-weight: 800; font-size: 1.1rem; border-radius: .25rem; text-align: center; text-decoration: none; }
+  .ck-btn:hover { background: var(--color-ceu-hover); color: #fff; }
+  .ck-btn:disabled { opacity: .45; cursor: not-allowed; }
+  .ck-prereserva { margin-top: .6rem; padding: .7rem; text-align: center; font-weight: 700; background: var(--color-espuma); color: var(--color-mar-fundo); }
+  .ck-tarifa, .ck-base, .ck-conta, .ck-cancelamento { margin-top: .7rem; font-size: 1rem; line-height: 1.4; color: var(--color-mar-fundo); }
+  .ck-base { margin-top: .25rem; }
+  .ck-nota { margin-top: .5rem; font-size: .75rem; text-align: center; color: var(--color-mar-fundo); }
+  .ck-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem .9rem; margin-top: 1.4rem; font-size: .78rem; }
+  .ck-links a { color: var(--color-ceu); text-decoration: underline; }
+</style>

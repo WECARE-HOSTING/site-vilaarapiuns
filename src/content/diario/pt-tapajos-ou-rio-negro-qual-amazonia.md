@@ -5,7 +5,7 @@ slug: tapajos-ou-rio-negro-qual-amazonia
 titulo: "Tapajós ou Rio Negro: qual Amazônia você deve escolher?"
 tituloCurto: "Tapajós ou Rio Negro"
 descricao: "Quase todos os lodges de Amazônia no Brasil ficam no Rio Negro, perto de Manaus. O Tapajós é a outra opção, e os dois te dão viagens genuinamente diferentes. Uma comparação honesta."
-resposta: "O Rio Negro, acessado a partir de Manaus, é água preta: rios escuros tingidos por tanino, o arquipélago inundado de Anavilhanas e a maior concentração de lodges de selva do Brasil. O Tapajós e seu afluente, o Arapiuns, acessados a partir de Santarém, são água clara: água transparente sobre areia branca, praias fluviais largas e bem menos visitantes. Escolha o Rio Negro pela variedade de lodges e pela infraestrutura de passeios de vida selvagem; escolha o Tapajós pelas praias, pelo banho e pelo turismo de base comunitária."
+resposta: "O Rio Negro, acessado a partir de Manaus, é água preta: rios escuros tingidos por tanino, o arquipélago inundado de Anavilhanas e a maior concentração de lodges de selva do Brasil. O Tapajós e seu afluente, o Arapiuns, acessados a partir de Santarém, são água clara: água transparente, praias fluviais largas e bem menos visitantes. Escolha o Rio Negro pela variedade de lodges e pela infraestrutura de passeios de vida selvagem; escolha o Tapajós pelas praias, pelo banho e pelo turismo de base comunitária."
 data: 2026-08-29
 imagem: hero3
 imagemAlt: "Três pessoas andando de costas para a câmera por uma trilha arenosa na floresta, vegetação verde densa fechando dos dois lados"
@@ -17,7 +17,7 @@ duvidas:
   - q: "O Tapajós é realmente parte da Amazônia?"
     a: "Sim. É um dos principais afluentes do Amazonas, e encontra o rio principal em Santarém. A floresta, as reservas e as comunidades ribeirinhas estão todas lá — é simplesmente um tipo de água diferente dos rios de água preta ao redor de Manaus."
   - q: "Dá para nadar nos dois?"
-    a: "Dá para nadar nos dois, e as pessoas nadam. A diferença é que no Tapajós e no Arapiuns você consegue ver o fundo, e a praia é de areia branca, não uma margem escura."
+    a: "Dá para nadar nos dois, e as pessoas nadam. A diferença é que no Tapajós e no Arapiuns você consegue ver o fundo, e a praia é clara, não uma margem escura."
   - q: "Qual tem menos mosquitos?"
     a: "Tanto a água preta quanto a água clara têm bem menos mosquitos do que a várzea barrenta de água branca — por isso os lodges do Rio Negro também anunciam isso. No Tapajós, as praias de água clara ficam expostas ao sol e ao vento, o que as deixa ainda mais tranquilas."
   - q: "O Tapajós é mais barato?"
@@ -52,11 +52,11 @@ Quase tudo o mais sobre as duas viagens decorre desse mesmo fato.
 
 **Mamirauá,** mais distante, onde o Uakari Lodge opera turismo de base comunitária desde 1998 e é a referência com que todo mundo do setor se compara.
 
-**O lado honesto:** em geral, você não vai deitar numa praia de areia branca e nadar em água transparente, porque não é isso que as margens de água preta oferecem. E você vai ser um entre muitos visitantes — os bons lodges têm movimento.
+**O lado honesto:** em geral, você não vai deitar numa praia e nadar em água transparente, porque não é isso que as margens de água preta oferecem. E você vai ser um entre muitos visitantes — os bons lodges têm movimento.
 
 ## O que o Tapajós e o Arapiuns te dão
 
-**Praias.** De verdade: areia branca, largas, que surgem conforme o rio baixa entre agosto e janeiro. Bancos de areia no meio do canal, aonde você caminha. Essa é a diferença que as pessoas sentem primeiro.
+**Praias.** De verdade: praias largas, que surgem conforme o rio baixa entre agosto e janeiro. Bancos de areia no meio do canal, aonde você caminha. Essa é a diferença que as pessoas sentem primeiro.
 
 **Água que dá para ver através.** Nadar como atividade padrão, não como um mergulho ocasional.
 
@@ -72,7 +72,7 @@ Quase tudo o mais sobre as duas viagens decorre desse mesmo fato.
 
 Escolha o **Rio Negro** se você quer uma viagem de lodge bem mapeada e focada em vida selvagem, várias opções dentro do seu orçamento, muitas avaliações para ler antes e acesso simples via Manaus.
 
-Escolha o **Tapajós/Arapiuns** se você quer nadar em água clara na areia branca, se é da multidão que você está fugindo, se você quer que o turismo seja conduzido por quem mora ali, ou se você está levando um grupo e quer o lugar inteiro só para vocês.
+Escolha o **Tapajós/Arapiuns** se você quer nadar em água clara na praia, se é da multidão que você está fugindo, se você quer que o turismo seja conduzido por quem mora ali, ou se você está levando um grupo e quer o lugar inteiro só para vocês.
 
 E existe uma terceira resposta que ninguém oferece: **os dois**. Há voos diretos entre Manaus e Santarém, cerca de uma hora e dez minutos. Uma semana dividida entre água preta e água clara mostra mais do que a Amazônia realmente é do que duas semanas em qualquer um dos dois sozinho.
 
