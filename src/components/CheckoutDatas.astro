@@ -15,44 +15,69 @@ import {
   TEXTO_CARTAO,
   NOTA_DETOX,
   TEXTO_FORA,
+  TEXTO_JA_TENHO,
   TEXTO_PAGAMENTO,
+  TEXTO_PDF,
+  TEXTO_PROPOSTA_AVISO,
   TEXTO_REFEICOES_GERAL,
   TEXTO_TARIFA,
+  TEXTO_TRASLADO,
   TOTAL_BANGALOS,
 } from '@/data/tarifa-geral';
 
 const duvida = whatsappUrl(MSG_DUVIDA);
 ---
 <main class="ck">
-  <form id="reservar" class="ck-caixa" data-tag={CONTA_INFINITEPAY} data-pacote="Reserva de datas" data-min="2" data-bangalos={TOTAL_BANGALOS} data-max={SITE.capacity.maxGuests}>
+  <form id="reservar" class="ck-caixa" data-tag={CONTA_INFINITEPAY} data-pacote="Reserva de datas" data-min="3" data-bangalos={TOTAL_BANGALOS} data-max={SITE.capacity.maxGuests}>
     <a href="/pt/" class="ck-marca">Villa Arapiuns · Rio Arapiuns, Pará</a>
     <h1 class="ck-h1">Reservar datas</h1>
     <p class="ck-promessa">Bangalô no Rio Arapiuns, com café da manhã, almoço e jantar.</p>
-    <p class="ck-datas">Qualquer data. Mínimo de 2 noites.</p>
+    <p class="ck-datas">Pacotes oficiais de 3 e 5 noites. Cotação automática em 2027; datas de 2028 seguem no WhatsApp.</p>
     <p class="ck-tarifa" data-tarifa-geral>{TEXTO_TARIFA}</p>
     <p class="ck-base" data-tarifa-base>{TEXTO_BASE}</p>
+
+    <div class="ck-atalhos" data-atalhos>
+      <button type="button" class="ck-atalho" data-noites="3">3 noites</button>
+      <button type="button" class="ck-atalho" data-noites="5">5 noites</button>
+    </div>
 
     <div class="ck-linha">
       <label><span>Chegada (check-in)</span><input type="date" name="chegada" required /></label>
       <label><span>Saída (check-out)</span><input type="date" name="saida" required /></label>
     </div>
 
-    <p class="ck-rot">Quantos bangalôs?</p>
-    <div class="ck-oc">
-      <label>
-        <span>Single<small data-taxa></small></span>
-        <input type="number" inputmode="numeric" name="single" min="0" max={TOTAL_BANGALOS} value="0" data-oc="single" aria-label="Bangalôs Single" />
+    <div data-bloco-geral>
+      <div class="ck-linha">
+        <label><span>Hóspedes</span><input type="number" inputmode="numeric" name="hospedes" min="1" max={SITE.capacity.maxGuests} value="2" /></label>
+        <label><span>Bangalôs</span><input type="number" inputmode="numeric" name="bangalos" min="1" max={TOTAL_BANGALOS} value="1" /></label>
+      </div>
+      <p class="ck-criancas">Ocupação dupla: o número de bangalôs nunca fica abaixo da metade dos hóspedes, arredondada para cima. Sem beliche.</p>
+      <label class="ck-check">
+        <input type="checkbox" name="jaTenhoComoChegar" />
+        <span>{TEXTO_JA_TENHO}</span>
       </label>
-      <label>
-        <span>Duplo<small data-taxa></small></span>
-        <input type="number" inputmode="numeric" name="duplo" min="0" max={TOTAL_BANGALOS} value="1" data-oc="duplo" aria-label="Bangalôs Duplo" />
-      </label>
-      <label>
-        <span>Triplo<small data-taxa></small></span>
-        <input type="number" inputmode="numeric" name="triplo" min="0" max={TOTAL_BANGALOS} value="0" data-oc="triplo" aria-label="Bangalôs Triplo" />
-      </label>
+      <p class="ck-criancas">{TEXTO_TRASLADO}.</p>
     </div>
-    <p class="ck-criancas">O número de adultos segue a ocupação: single 1, duplo 2, triplo 3.</p>
+
+    <div data-bloco-detox hidden>
+      <p class="ck-rot">Quantos bangalôs?</p>
+      <div class="ck-oc">
+        <label>
+          <span>Single<small data-taxa></small></span>
+          <input type="number" inputmode="numeric" name="single" min="0" max={TOTAL_BANGALOS} value="0" data-oc="single" aria-label="Bangalôs Single" />
+        </label>
+        <label>
+          <span>Duplo<small data-taxa></small></span>
+          <input type="number" inputmode="numeric" name="duplo" min="0" max={TOTAL_BANGALOS} value="1" data-oc="duplo" aria-label="Bangalôs Duplo" />
+        </label>
+        <label>
+          <span>Triplo<small data-taxa></small></span>
+          <input type="number" inputmode="numeric" name="triplo" min="0" max={TOTAL_BANGALOS} value="0" data-oc="triplo" aria-label="Bangalôs Triplo" />
+        </label>
+      </div>
+      <p class="ck-criancas">O número de adultos segue a ocupação: single 1, duplo 2, triplo 3.</p>
+    </div>
+
     <div class="ck-linha">
       <label><span>Crianças 0–3</span><input type="number" inputmode="numeric" name="cri03" min="0" max={SITE.capacity.maxGuests} value="0" /></label>
       <label><span>Crianças 4–12</span><input type="number" inputmode="numeric" name="cri412" min="0" max={SITE.capacity.maxGuests} value="0" /></label>
@@ -64,16 +89,24 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     <p class="ck-pacote" data-pacote-linha hidden>
       <a data-pacote-reveillon href={PACOTE_REVEILLON_HREF}>{LINK_PACOTE_ROTULO}</a>
     </p>
-    <p class="ck-conta" data-linha-limpeza hidden></p>
     <dl class="ck-total" data-total-bloco hidden>
       <dt>Total</dt>
       <dd data-total-agora>—</dd>
     </dl>
+    <p class="ck-conta" data-faixa hidden></p>
+    <p class="ck-conta" data-hospedagem hidden></p>
+    <p class="ck-conta" data-traslado hidden></p>
+    <p class="ck-conta" data-ppn hidden></p>
     <p class="ck-conta" data-conta hidden></p>
     <p class="ck-conta" data-detox-nota hidden>{NOTA_DETOX}</p>
     <p class="ck-cancelamento" data-cancelamento hidden></p>
     <button type="submit" class="ck-btn" data-pagar-total disabled>Pagar total</button>
     <a class="ck-btn" data-whatsapp href={duvida} hidden target="_blank" rel="noopener noreferrer">Reservar pelo WhatsApp</a>
+    <button type="button" class="ck-btn ck-btn-sec" data-pdf hidden>{TEXTO_PDF}</button>
+    <div class="ck-proposta-campos" data-proposta-campos hidden>
+      <label><span>Nome (opcional)</span><input type="text" name="propostaNome" autocomplete="name" /></label>
+      <label><span>E-mail (opcional)</span><input type="email" name="propostaEmail" autocomplete="email" /></label>
+    </div>
     <p class="ck-nota" data-pagamento hidden>{TEXTO_PAGAMENTO}</p>
     <p class="ck-nota" data-cartao hidden>{TEXTO_CARTAO}</p>
     <p class="ck-nota" data-refeicoes>{TEXTO_REFEICOES_GERAL}</p>
@@ -86,28 +119,48 @@ const duvida = whatsappUrl(MSG_DUVIDA);
       <a href={`mailto:${SITE.contact.email}`}>{SITE.contact.email}</a>
     </nav>
   </form>
+
+  <article class="ck-proposta" data-proposta hidden>
+    <h1>Proposta · Villa Arapiuns</h1>
+    <p data-proposta-nome></p>
+    <p data-proposta-email></p>
+    <p data-proposta-datas></p>
+    <p data-proposta-pessoas></p>
+    <p data-proposta-faixa></p>
+    <p data-proposta-hospedagem></p>
+    <p data-proposta-traslado></p>
+    <p data-proposta-total></p>
+    <p data-proposta-ppn></p>
+    <p>{TEXTO_PROPOSTA_AVISO}</p>
+    <p>WhatsApp +55 11 96851-8330</p>
+  </article>
 </main>
 
 <script>
   import { lerUtmSessao } from '@/lib/utm-sessao';
   import { NOTA_CRIANCAS, TEXTO_CANCELAMENTO, TEXTO_CAPACIDADE } from '@/data/detox-tabela';
+  import { bangalosDaEstadia } from '@/data/matriz-precos';
   import {
-    DIARIA_GERAL_PP,
-    LIMPEZA_ESTADIA,
-    DATA_LIMITE_RESERVA,
+    DATA_LIMITE_CALENDARIO,
     MSG_COMBINACAO,
     MSG_CONSULTA,
     MSG_DATAS,
     MSG_LIMITE,
     MSG_NOITES,
+    MSG_NOITES_DETOX,
     MSG_PASSADO,
     MSG_VAZIO,
+    MSG_VAZIO_DETOX,
     OCUPACOES_DETOX,
     TEXTO_ABRINDO,
-    TEXTO_LIMPEZA,
+    TEXTO_HOSPEDAGEM,
     TEXTO_REFEICOES_GERAL,
+    TEXTO_TRASLADO,
+    classeNoite,
     cotarDatas,
     hojeEmSaoPaulo,
+    isoMais,
+    noitesDaEstadia,
     reais,
   } from '@/data/tarifa-geral';
 
@@ -117,7 +170,8 @@ const duvida = whatsappUrl(MSG_DUVIDA);
   const saidaInput = f.elements.namedItem('saida') as HTMLInputElement;
   chegadaInput.min = hoje;
   saidaInput.min = hoje;
-  saidaInput.max = DATA_LIMITE_RESERVA;
+  chegadaInput.max = DATA_LIMITE_CALENDARIO;
+  saidaInput.max = isoMais(DATA_LIMITE_CALENDARIO, 1);
   const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
   const brl0 = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
   const val = (nome: string) => Math.max(Math.floor(+((f.elements.namedItem(nome) as HTMLInputElement | null)?.value ?? 0) || 0), 0);
@@ -126,41 +180,93 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     return dia && mes && ano ? `${dia}/${mes}/${ano}` : iso;
   };
 
+  function noitesDetox(checkIn: string, checkOut: string): boolean {
+    const lista = noitesDaEstadia(checkIn, checkOut);
+    return Boolean(lista?.length && lista.every((iso) => classeNoite(iso) === 'detox'));
+  }
+
+  function sincronizaBangalos() {
+    const hospedes = Math.max(val('hospedes'), 1);
+    const campo = f.elements.namedItem('bangalos') as HTMLInputElement;
+    const minimo = bangalosDaEstadia(hospedes);
+    campo.min = String(minimo);
+    if (val('bangalos') < minimo) campo.value = String(minimo);
+  }
+
   function pedido() {
     const chegada = (f.elements.namedItem('chegada') as HTMLInputElement).value;
     const saida = (f.elements.namedItem('saida') as HTMLInputElement).value;
+    const detox = noitesDetox(chegada, saida);
+    const jaTenho = (f.elements.namedItem('jaTenhoComoChegar') as HTMLInputElement).checked;
+    if (detox) {
+      return {
+        checkIn: chegada,
+        checkOut: saida,
+        single: val('single'),
+        duplo: val('duplo'),
+        triplo: val('triplo'),
+        cri03: val('cri03'),
+        cri412: val('cri412'),
+      };
+    }
+    sincronizaBangalos();
     return {
       checkIn: chegada,
       checkOut: saida,
-      single: val('single'),
-      duplo: val('duplo'),
-      triplo: val('triplo'),
+      hospedes: val('hospedes'),
+      bangalos: val('bangalos'),
+      comTraslado: !jaTenho,
       cri03: val('cri03'),
       cri412: val('cri412'),
     };
   }
 
+  function preencheProposta(p: ReturnType<typeof pedido>, r: ReturnType<typeof cotarDatas>) {
+    const nome = ((f.elements.namedItem('propostaNome') as HTMLInputElement | null)?.value ?? '').trim();
+    const email = ((f.elements.namedItem('propostaEmail') as HTMLInputElement | null)?.value ?? '').trim();
+    const artigo = document.querySelector<HTMLElement>('[data-proposta]')!;
+    artigo.querySelector('[data-proposta-nome]')!.textContent = nome ? `Nome: ${nome}` : '';
+    artigo.querySelector('[data-proposta-email]')!.textContent = email ? `E-mail: ${email}` : '';
+    artigo.querySelector('[data-proposta-datas]')!.textContent = `Datas: ${dataBr(p.checkIn)} a ${dataBr(p.checkOut)} · ${r.noites} noites`;
+    artigo.querySelector('[data-proposta-pessoas]')!.textContent = `Hóspedes: ${r.pessoas} · Bangalôs: ${r.bangalos}`;
+    artigo.querySelector('[data-proposta-faixa]')!.textContent = r.faixaRotulo ? `Faixa: ${r.faixaRotulo}` : '';
+    artigo.querySelector('[data-proposta-hospedagem]')!.textContent = r.hospedagem !== null ? `${TEXTO_HOSPEDAGEM}: ${reais(r.hospedagem)}` : '';
+    artigo.querySelector('[data-proposta-traslado]')!.textContent = r.comTraslado && r.traslado ? `${TEXTO_TRASLADO}: ${reais(r.traslado)}` : (r.familia === 'geral' ? 'Traslado: o hóspede já tem como chegar.' : '');
+    artigo.querySelector('[data-proposta-total]')!.textContent = r.total !== null ? `Total: ${reais(r.total)}` : '';
+    artigo.querySelector('[data-proposta-ppn]')!.textContent = r.porPessoaNoite !== null ? `Valor por pessoa/noite: ${reais(r.porPessoaNoite)}` : '';
+  }
+
   function calc() {
     const p = pedido();
+    const detoxUi = noitesDetox(p.checkIn, p.checkOut);
+    f.querySelector<HTMLElement>('[data-bloco-geral]')!.hidden = detoxUi;
+    f.querySelector<HTMLElement>('[data-bloco-detox]')!.hidden = !detoxUi;
+    f.querySelector<HTMLElement>('[data-atalhos]')!.hidden = detoxUi;
+
     const r = cotarDatas(p);
-    const nomes = [...f.querySelectorAll<HTMLInputElement>('[data-oc]')].flatMap((i) => {
-      const q = Math.max(Math.floor(+i.value || 0), 0);
-      return q ? [`${q} ${i.getAttribute('aria-label')!.replace('Bangalôs ', '')}`] : [];
-    });
-    const criancas = p.cri03 + p.cri412;
+    const criancas = (p.cri03 ?? 0) + (p.cri412 ?? 0);
     const rotulo = (n: number, um: string, varios: string) => `${n} ${n === 1 ? um : varios}`;
     const resumo = f.querySelector('[data-resumo]')!;
     if (!p.checkIn || !p.checkOut) resumo.textContent = MSG_DATAS;
-    else {
+    else if (detoxUi) {
+      const nomes = [...f.querySelectorAll<HTMLInputElement>('[data-oc]')].flatMap((i) => {
+        const q = Math.max(Math.floor(+i.value || 0), 0);
+        return q ? [`${q} ${i.getAttribute('aria-label')!.replace('Bangalôs ', '')}`] : [];
+      });
       const quando = `${dataBr(p.checkIn)}–${dataBr(p.checkOut)} · `;
       const criancaTxt = criancas ? ` + ${rotulo(criancas, 'criança', 'crianças')}` : '';
       resumo.textContent = `${quando}${nomes.join(' + ') || 'escolha os bangalôs'}${criancaTxt} · ${rotulo(r.noites || 0, 'noite', 'noites')} · ${rotulo(r.adultos, 'adulto', 'adultos')}`;
+    } else {
+      const quando = `${dataBr(p.checkIn)}–${dataBr(p.checkOut)} · `;
+      const criancaTxt = criancas ? ` + ${rotulo(criancas, 'criança', 'crianças')}` : '';
+      const trasladoTxt = r.total !== null ? (r.comTraslado ? ' · com traslado' : ' · já tenho como chegar') : '';
+      resumo.textContent = `${quando}${rotulo(r.pessoas, 'hóspede', 'hóspedes')}${criancaTxt} · ${rotulo(r.bangalos, 'bangalô', 'bangalôs')} · ${rotulo(r.noites || 0, 'noite', 'noites')}${trasladoTxt}`;
     }
 
-    const mensagens = {
+    const mensagens: Record<string, string> = {
       datas: MSG_DATAS,
-      noites: MSG_NOITES,
-      vazio: MSG_VAZIO,
+      noites: detoxUi ? MSG_NOITES_DETOX : MSG_NOITES,
+      vazio: detoxUi ? MSG_VAZIO_DETOX : MSG_VAZIO,
       capacidade: TEXTO_CAPACIDADE,
       passado: MSG_PASSADO,
       consulta: MSG_CONSULTA,
@@ -175,7 +281,7 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     const aviso = f.querySelector<HTMLElement>('[data-aviso]')!;
     const semDatas = !p.checkIn || !p.checkOut;
     aviso.hidden = semDatas || r.motivo === 'ok';
-    aviso.textContent = semDatas || r.motivo === 'ok' ? '' : mensagens[r.motivo];
+    aviso.textContent = semDatas || r.motivo === 'ok' ? '' : (mensagens[r.motivo] ?? MSG_COMBINACAO);
 
     const pacote = f.querySelector<HTMLElement>('[data-pacote-linha]')!;
     pacote.hidden = !r.mostraPacoteReveillon;
@@ -185,14 +291,28 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     bloco.hidden = !mostraTotal;
     f.querySelector('[data-total-agora]')!.textContent = mostraTotal ? brl(r.total!) : '—';
 
-    const linhaLimpeza = f.querySelector<HTMLElement>('[data-linha-limpeza]')!;
-    const mostraLimpeza = mostraTotal && r.familia === 'geral';
-    linhaLimpeza.hidden = !mostraLimpeza;
-    linhaLimpeza.textContent = mostraLimpeza ? `${TEXTO_LIMPEZA}: ${reais(LIMPEZA_ESTADIA)}` : '';
+    const faixaEl = f.querySelector<HTMLElement>('[data-faixa]')!;
+    faixaEl.hidden = !(mostraTotal && r.faixaRotulo);
+    faixaEl.textContent = r.faixaRotulo ? `Faixa: ${r.faixaRotulo}` : '';
+
+    const hospEl = f.querySelector<HTMLElement>('[data-hospedagem]')!;
+    hospEl.hidden = !(mostraTotal && r.hospedagem !== null);
+    hospEl.textContent = r.hospedagem !== null ? `${TEXTO_HOSPEDAGEM}: ${reais(r.hospedagem)}` : '';
+
+    const trasEl = f.querySelector<HTMLElement>('[data-traslado]')!;
+    const mostraTraslado = mostraTotal && r.familia === 'geral';
+    trasEl.hidden = !mostraTraslado;
+    trasEl.textContent = mostraTraslado
+      ? (r.comTraslado ? `${TEXTO_TRASLADO}: ${reais(r.traslado ?? 0)}` : 'Já tenho como chegar: a cotação sai sem o traslado.')
+      : '';
+
+    const ppnEl = f.querySelector<HTMLElement>('[data-ppn]')!;
+    ppnEl.hidden = !(mostraTotal && r.porPessoaNoite !== null);
+    ppnEl.textContent = r.porPessoaNoite !== null ? `Valor por pessoa/noite: ${reais(r.porPessoaNoite)}` : '';
 
     const conta = f.querySelector<HTMLElement>('[data-conta]')!;
-    conta.hidden = !r.conta;
-    conta.textContent = r.conta ?? '';
+    conta.hidden = !r.conta || r.familia === 'geral';
+    conta.textContent = r.familia === 'geral' ? '' : (r.conta ?? '');
 
     const notaDetox = f.querySelector<HTMLElement>('[data-detox-nota]')!;
     notaDetox.hidden = r.familia !== 'detox';
@@ -214,11 +334,17 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     wa.hidden = r.destino !== 'whatsapp';
     if (r.linkWhatsapp) wa.href = r.linkWhatsapp;
 
+    const pdf = f.querySelector<HTMLButtonElement>('[data-pdf]')!;
+    const campos = f.querySelector<HTMLElement>('[data-proposta-campos]')!;
+    const mostraPdf = mostraTotal && r.familia === 'geral';
+    pdf.hidden = !mostraPdf;
+    campos.hidden = !mostraPdf;
+    if (mostraPdf) preencheProposta(p, r);
+
     for (const el of f.querySelectorAll<HTMLElement>('[data-taxa]')) {
       const oc = el.closest('label')?.querySelector('input')?.dataset.oc;
       const idx = oc === 'duplo' ? 1 : oc === 'triplo' ? 2 : 0;
       if (mostraTotal && r.familia === 'detox') el.textContent = `${brl0(OCUPACOES_DETOX[idx].precoPessoa)}/pessoa/noite`;
-      else if (mostraTotal && r.familia === 'geral') el.textContent = `${brl0(DIARIA_GERAL_PP)}/pessoa/noite`;
       else el.textContent = '';
     }
 
@@ -235,6 +361,23 @@ const duvida = whatsappUrl(MSG_DUVIDA);
   }
 
   f.addEventListener('input', () => { calc(); });
+
+  for (const botao of f.querySelectorAll<HTMLButtonElement>('[data-noites]')) {
+    botao.addEventListener('click', () => {
+      const n = Number(botao.dataset.noites);
+      if (!chegadaInput.value) return;
+      saidaInput.value = isoMais(chegadaInput.value, n);
+      calc();
+    });
+  }
+
+  f.querySelector<HTMLButtonElement>('[data-pdf]')!.addEventListener('click', () => {
+    const r = calc();
+    if (r.total === null || r.familia !== 'geral') return;
+    const artigo = document.querySelector<HTMLElement>('[data-proposta]')!;
+    artigo.hidden = false;
+    window.print();
+  });
 
   const pre = f.querySelector<HTMLElement>('[data-prereserva]')!;
   f.addEventListener('submit', (e) => {
@@ -269,6 +412,11 @@ const duvida = whatsappUrl(MSG_DUVIDA);
   .ck label > span { display: block; font-family: var(--font-label); font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--color-areia-funda); }
   .ck label small { display: block; text-transform: none; letter-spacing: 0; color: var(--color-mar); font-family: var(--font-sans); font-size: .72rem; min-height: 1em; }
   .ck input { width: 100%; padding: .6rem; font-size: 1.05rem; border: 1px solid var(--color-areia-sol); background: #fff; color: var(--color-mar-fundo); }
+  .ck-check { display: flex; align-items: center; gap: .5rem; margin-top: .7rem; }
+  .ck-check input { width: auto; }
+  .ck-check span { text-transform: none; letter-spacing: 0; font-family: var(--font-sans); font-size: .95rem; color: var(--color-mar-fundo); }
+  .ck-atalhos { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .7rem; }
+  .ck-atalho { padding: .7rem; border: 1px solid var(--color-ceu); background: #fff; color: var(--color-ceu); font-weight: 800; }
   .ck-total { display: grid; grid-template-columns: 1fr auto; gap: .15rem .5rem; margin-top: .3rem; font-size: .9rem; align-items: baseline; }
   .ck-resumo { margin-top: .8rem; padding-top: .6rem; border-top: 1px solid var(--color-areia-sol); font-size: .78rem; color: var(--color-mar); }
   .ck-aviso { margin-top: .6rem; font-weight: 700; color: var(--color-mar-fundo); }
@@ -276,13 +424,22 @@ const duvida = whatsappUrl(MSG_DUVIDA);
   .ck-pacote a { color: var(--color-ceu); font-weight: 700; text-decoration: underline; }
   .ck-rot { margin-top: .7rem; font-weight: 700; font-size: .85rem; color: var(--color-mar-fundo); }
   .ck-total dd { text-align: right; font-weight: 700; }
-  .ck-btn { display: block; width: 100%; margin-top: .7rem; padding: 1rem; background: var(--color-ceu); color: #fff; font-weight: 800; font-size: 1.1rem; border-radius: .25rem; text-align: center; text-decoration: none; }
+  .ck-btn { display: block; width: 100%; margin-top: .7rem; padding: 1rem; background: var(--color-ceu); color: #fff; font-weight: 800; font-size: 1.1rem; border-radius: .25rem; text-align: center; text-decoration: none; border: 0; }
   .ck-btn:hover { background: var(--color-ceu-hover); color: #fff; }
   .ck-btn:disabled { opacity: .45; cursor: not-allowed; }
+  .ck-btn-sec { background: #fff; color: var(--color-ceu); border: 1px solid var(--color-ceu); }
   .ck-prereserva { margin-top: .6rem; padding: .7rem; text-align: center; font-weight: 700; background: var(--color-espuma); color: var(--color-mar-fundo); }
   .ck-tarifa, .ck-base, .ck-conta, .ck-cancelamento { margin-top: .7rem; font-size: 1rem; line-height: 1.4; color: var(--color-mar-fundo); }
   .ck-base { margin-top: .25rem; }
   .ck-nota { margin-top: .5rem; font-size: .75rem; text-align: center; color: var(--color-mar-fundo); }
   .ck-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem .9rem; margin-top: 1.4rem; font-size: .78rem; }
   .ck-links a { color: var(--color-ceu); text-decoration: underline; }
+  .ck-proposta { display: none; }
+  .ck-proposta-campos { display: grid; gap: .5rem; margin-top: .7rem; }
+  @media print {
+    .ck-caixa, .ck-links, nav, header, footer { display: none !important; }
+    .ck { background: #fff; padding: 0; }
+    .ck-proposta { display: block !important; padding: 1.5rem; color: #111; }
+    .ck-proposta p:empty { display: none; }
+  }
 </style>
