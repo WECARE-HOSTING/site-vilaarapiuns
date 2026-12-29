@@ -2,7 +2,7 @@
  * Matriz oficial de preços e calendário de modulação 2027.
  * Congelados em 29/12/2026. Pacotes comerciais: 3 e 5 noites, 1 a 26 hóspedes.
  *
- * Traslado fluvial Alter do Chão ↔ Villa: operado por parceiro local independente.
+ * Traslado fluvial Alter do Chão ↔ Villa: operado por operador fluvial local independente.
  * Nunca descrever esse trecho como serviço próprio da Villa.
  */
 
@@ -85,7 +85,7 @@ export const JANELAS_LUA_CHEIA_2027 = [
   { checkIn: '2027-12-12', checkOut: '2027-12-15' },
 ] as const;
 
-const FERIADOS_BAIXA_2027 = new Set(['2027-04-21', '2027-05-01', '2027-05-27']);
+const FERIADOS_BAIXA_2027 = new Set(['2027-04-21', '2027-05-01', '2027-05-27', '2027-05-28', '2027-05-29']);
 
 const PESO_FAIXA: Record<FaixaTemporada, number> = {
   'super-alta': 4,

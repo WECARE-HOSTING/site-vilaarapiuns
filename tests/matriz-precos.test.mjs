@@ -120,6 +120,9 @@ test('faixas do calendário 2027 e precedência', () => {
   assert.equal(faixaDaNoite('2027-05-01'), 'alta');
   assert.equal(faixaDaNoite('2027-05-10'), 'baixa');
   assert.equal(faixaDaNoite('2027-05-27'), 'alta');
+  assert.equal(faixaDaNoite('2027-05-28'), 'alta');
+  assert.equal(faixaDaNoite('2027-05-29'), 'alta');
+  assert.equal(faixaDaEstadia('2027-05-28', '2027-05-31'), 'alta');
   assert.equal(faixaDaNoite('2027-07-10'), 'alta');
   assert.equal(faixaDaNoite('2027-07-18'), 'lua-cheia-alta');
   assert.equal(faixaDaNoite('2027-09-15'), 'super-alta');

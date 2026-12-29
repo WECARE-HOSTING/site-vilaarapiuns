@@ -15,7 +15,8 @@ import {
   TEXTO_CARTAO,
   NOTA_DETOX,
   TEXTO_FORA,
-  TEXTO_JA_TENHO,
+  TEXTO_COM_TRASLADO,
+  TEXTO_SEM_TRASLADO,
   TEXTO_PAGAMENTO,
   TEXTO_PDF,
   TEXTO_PROPOSTA_AVISO,
@@ -32,7 +33,7 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     <a href="/pt/" class="ck-marca">Villa Arapiuns · Rio Arapiuns, Pará</a>
     <h1 class="ck-h1">Reservar datas</h1>
     <p class="ck-promessa">Bangalô no Rio Arapiuns, com café da manhã, almoço e jantar.</p>
-    <p class="ck-datas">Pacotes oficiais de 3 e 5 noites. Cotação automática em 2027; datas de 2028 seguem no WhatsApp.</p>
+    <p class="ck-datas">3 e 5 noites são as durações de referência. A cotação automática vale a partir de 3 noites. Estadias de 1 ou 2 noites seguem sob consulta no WhatsApp.</p>
     <p class="ck-tarifa" data-tarifa-geral>{TEXTO_TARIFA}</p>
     <p class="ck-base" data-tarifa-base>{TEXTO_BASE}</p>
 
@@ -52,10 +53,17 @@ const duvida = whatsappUrl(MSG_DUVIDA);
         <label><span>Bangalôs</span><input type="number" inputmode="numeric" name="bangalos" min="1" max={TOTAL_BANGALOS} value="1" /></label>
       </div>
       <p class="ck-criancas">Ocupação dupla: o número de bangalôs nunca fica abaixo da metade dos hóspedes, arredondada para cima. Sem beliche.</p>
-      <label class="ck-check">
-        <input type="checkbox" name="jaTenhoComoChegar" />
-        <span>{TEXTO_JA_TENHO}</span>
-      </label>
+      <fieldset class="ck-traslado">
+        <legend>Traslado</legend>
+        <label class="ck-check">
+          <input type="radio" name="traslado" value="com" checked />
+          <span>{TEXTO_COM_TRASLADO}</span>
+        </label>
+        <label class="ck-check">
+          <input type="radio" name="traslado" value="sem" />
+          <span>{TEXTO_SEM_TRASLADO}</span>
+        </label>
+      </fieldset>
       <p class="ck-criancas">{TEXTO_TRASLADO}.</p>
     </div>
 
@@ -197,7 +205,8 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     const chegada = (f.elements.namedItem('chegada') as HTMLInputElement).value;
     const saida = (f.elements.namedItem('saida') as HTMLInputElement).value;
     const detox = noitesDetox(chegada, saida);
-    const jaTenho = (f.elements.namedItem('jaTenhoComoChegar') as HTMLInputElement).checked;
+    const trasladoEscolhido = f.querySelector<HTMLInputElement>('input[name="traslado"]:checked');
+    const jaTenho = trasladoEscolhido?.value === 'sem';
     if (detox) {
       return {
         checkIn: chegada,
@@ -303,7 +312,7 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     const mostraTraslado = mostraTotal && r.familia === 'geral';
     trasEl.hidden = !mostraTraslado;
     trasEl.textContent = mostraTraslado
-      ? (r.comTraslado ? `${TEXTO_TRASLADO}: ${reais(r.traslado ?? 0)}` : 'Já tenho como chegar: a cotação sai sem o traslado.')
+      ? (r.comTraslado ? `${TEXTO_TRASLADO}: ${reais(r.traslado ?? 0)}` : 'Sem traslado — já tenho como chegar: a cotação sai sem o traslado.')
       : '';
 
     const ppnEl = f.querySelector<HTMLElement>('[data-ppn]')!;
@@ -378,6 +387,10 @@ const duvida = whatsappUrl(MSG_DUVIDA);
     artigo.hidden = false;
     window.print();
   });
+  window.addEventListener('afterprint', () => {
+    const artigo = document.querySelector<HTMLElement>('[data-proposta]');
+    if (artigo) artigo.hidden = true;
+  });
 
   const pre = f.querySelector<HTMLElement>('[data-prereserva]')!;
   f.addEventListener('submit', (e) => {
@@ -412,6 +425,8 @@ const duvida = whatsappUrl(MSG_DUVIDA);
   .ck label > span { display: block; font-family: var(--font-label); font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--color-areia-funda); }
   .ck label small { display: block; text-transform: none; letter-spacing: 0; color: var(--color-mar); font-family: var(--font-sans); font-size: .72rem; min-height: 1em; }
   .ck input { width: 100%; padding: .6rem; font-size: 1.05rem; border: 1px solid var(--color-areia-sol); background: #fff; color: var(--color-mar-fundo); }
+  .ck-traslado { margin: .7rem 0 0; padding: 0; border: 0; }
+  .ck-traslado legend { font-family: var(--font-label); font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; color: var(--color-areia-funda); }
   .ck-check { display: flex; align-items: center; gap: .5rem; margin-top: .7rem; }
   .ck-check input { width: auto; }
   .ck-check span { text-transform: none; letter-spacing: 0; font-family: var(--font-sans); font-size: .95rem; color: var(--color-mar-fundo); }

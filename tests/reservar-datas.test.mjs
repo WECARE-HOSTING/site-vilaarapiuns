@@ -100,7 +100,7 @@ test('2 hóspedes, 3 noites em 10–13/03/2027 = 13.357,14 na baixa, sem link en
   assert.equal(r.textoCancelamento, null);
   assert.equal(r.notaCancelamento, NOTA_CANCELAMENTO_WHATSAPP);
   assert.match(r.conta, /café da manhã, almoço e jantar/);
-  assert.match(r.conta, /parceiro local independente/);
+  assert.match(r.conta, /operador fluvial local independente/);
   const texto = decodeURIComponent(r.linkWhatsapp.split('text=')[1]);
   assert.match(texto, /10\/03\/2027/);
   assert.match(texto, /13\/03\/2027/);
@@ -154,7 +154,10 @@ test('maio de 2027 tem cotação automática; 2028 vai para o WhatsApp sem total
   const pagina = readFileSync('src/components/CheckoutDatas.astro', 'utf8');
   assert.match(pagina, /saidaInput\.max = isoMais\(DATA_LIMITE_CALENDARIO, 1\)/);
   assert.match(pagina, /limite: MSG_LIMITE/);
-  assert.match(pagina, /TEXTO_JA_TENHO/);
+  assert.match(pagina, /TEXTO_COM_TRASLADO/);
+  assert.match(pagina, /TEXTO_SEM_TRASLADO/);
+  assert.match(pagina, /name="traslado"/);
+  assert.match(pagina, /afterprint/);
   assert.match(pagina, /TEXTO_PDF/);
   assert.match(pagina, /data-pdf/);
   assert.match(pagina, /data-noites="3"/);
@@ -185,6 +188,30 @@ test('com o preço público fechado, data geral não mostra valor', () => {
   assert.equal(r.motivo, 'oculto');
   assert.equal(r.total, null);
   assert.equal(r.linkPagamento, null);
+});
+
+test('cotarDatas cobre 1, 26 e 27 hóspedes e a opção sem traslado', () => {
+  const um = cotarDatas({ checkIn: '2027-07-10', checkOut: '2027-07-13', hospedes: 1, bangalos: 1, comTraslado: true }, { hoje: '2027-01-01' });
+  assert.equal(um.pessoas, 1);
+  assert.equal(um.ok, true);
+  assert.equal(um.total, 14050);
+  assert.equal(um.comTraslado, true);
+
+  const umSem = cotarDatas({ checkIn: '2027-07-10', checkOut: '2027-07-13', hospedes: 1, bangalos: 1, comTraslado: false }, { hoje: '2027-01-01' });
+  assert.equal(umSem.total, 10300);
+  assert.equal(umSem.comTraslado, false);
+  assert.equal(umSem.traslado, 0);
+
+  const vinteSeis = cotarDatas({ checkIn: '2027-07-10', checkOut: '2027-07-13', hospedes: 26, bangalos: 13, comTraslado: false }, { hoje: '2027-01-01' });
+  assert.equal(vinteSeis.pessoas, 26);
+  assert.equal(vinteSeis.ok, true);
+  assert.equal(vinteSeis.total, 78700);
+  assert.equal(vinteSeis.comTraslado, false);
+
+  const vinteSete = cotarDatas({ checkIn: '2027-07-10', checkOut: '2027-07-13', hospedes: 27, bangalos: 14 }, { hoje: '2027-01-01' });
+  assert.equal(vinteSete.pessoas, 27);
+  assert.equal(vinteSete.motivo, 'capacidade');
+  assert.equal(vinteSete.total, null);
 });
 
 test('acima de 26 hóspedes ou de 13 bangalôs fica bloqueado', () => {
@@ -271,14 +298,12 @@ test('check-in antes de hoje em São Paulo não tem preço', () => {
   assert.equal(hojeEmSaoPaulo(new Date('2026-12-13T02:30:00Z')), '2026-12-12');
 });
 
-test('Réveillon 2027/28 usa a super alta; Detox de 2028 segue no WhatsApp', () => {
+test('Réveillon 2027/28 fica sob consulta no WhatsApp, sem total; Detox de 2028 segue no WhatsApp', () => {
   const virada = cotarDatas({ checkIn: '2027-12-28', checkOut: '2028-01-02', ...dois }, { hoje: '2027-01-01' });
-  assert.equal(virada.ok, true);
-  assert.equal(virada.familia, 'geral');
-  assert.equal(virada.faixa, 'super-alta');
-  assert.equal(virada.noites, 5);
-  assert.equal(virada.total, 25817.5);
   assert.equal(virada.destino, 'whatsapp');
+  assert.equal(virada.motivo, 'consulta');
+  assert.equal(virada.noites, 5);
+  assert.equal(virada.total, null);
   assert.equal(virada.linkPagamento, null);
   assert.equal(String(virada.linkWhatsapp).includes('850'), false);
 
@@ -383,9 +408,10 @@ test('28, 29, 30/12 ou 01/01 não geram preço nem link, mesmo com 31/12 no meio
 });
 
 test('a tarifa aparece por extenso e a cópia nova não usa os atalhos proibidos', () => {
-  assert.match(TEXTO_TARIFA, /Pacotes oficiais de 3 e 5 noites/);
+  assert.match(TEXTO_TARIFA, /3 e 5 noites são as durações de referência/);
+  assert.match(TEXTO_TARIFA, /cotação automática vale a partir de 3 noites/);
   assert.match(TEXTO_TARIFA, /café da manhã, almoço e jantar/);
-  assert.match(TEXTO_TARIFA, /parceiro local independente/);
+  assert.match(TEXTO_TARIFA, /operador fluvial local independente/);
   assert.match(TEXTO_BASE, /13 bangalôs e até 26 hóspedes/);
   const arquivos = [
     'src/data/tarifa-geral.ts',
@@ -433,10 +459,31 @@ test('areia branca não aparece em src nem em public', () => {
   }
 });
 
+test('copy pública e llms.txt não usam parceiro, partner, white sand, Extractive Reserve, RESEX, barco nem lancha', () => {
+  const arquivos = [
+    'src/data/tarifa-geral.ts',
+    'src/data/matriz-precos.ts',
+    'src/components/CheckoutDatas.astro',
+    'src/pages/pt/reservar-datas.astro',
+    'public/llms.txt',
+  ];
+  for (const arquivo of arquivos) {
+    const texto = readFileSync(arquivo, 'utf8');
+    assert.doesNotMatch(texto, /parceiro/i, arquivo);
+    assert.doesNotMatch(texto, /\bpartner\b/i, arquivo);
+    assert.doesNotMatch(texto, /white sand/i, arquivo);
+    assert.doesNotMatch(texto, /Extractive Reserve/i, arquivo);
+    assert.doesNotMatch(texto, /\bRESEX\b/i, arquivo);
+    assert.doesNotMatch(texto, /\bbarco\b/i, arquivo);
+    assert.doesNotMatch(texto, /\blancha\b/i, arquivo);
+  }
+});
+
 test('llms.txt publica os pacotes oficiais de 2027 e não o preço da semana do Réveillon', () => {
   const llms = readFileSync('public/llms.txt', 'utf8');
   assert.match(llms, /Portuguese direct booking for any date is at https:\/\/villaarapiuns\.com\.br\/pt\/reservar-datas\//);
-  assert.match(llms, /Official commercial packages are 3 nights and 5 nights, for 1 to 26 guests/);
+  assert.match(llms, /3 nights and 5 nights are the reference stay lengths, for 1 to 26 guests/);
+  assert.match(llms, /Automatic quotes apply from 3 nights/);
   assert.match(llms, /Super high, High, Full moon, and Low/);
   assert.match(llms, /On ordinary dates the page shows the amount and the stay is closed only on WhatsApp/);
   assert.match(llms, /Card payment applies only to the Réveillon 2026\/27 and Detox packages/);
@@ -446,8 +493,10 @@ test('llms.txt publica os pacotes oficiais de 2027 e não o preço da semana do 
   assert.match(llms, /Individual Réveillon and Detox bookings are paid in full online; large groups on these dates also arrange the deposit on WhatsApp\./);
   assert.doesNotMatch(llms, /Payment, packages and groups/);
   assert.match(llms, /breakfast, lunch and dinner/);
-  assert.match(llms, /independent local partner/);
-  assert.match(llms, /Já tenho como chegar/);
+  assert.match(llms, /independent local river operator/);
+  assert.match(llms, /Sem traslado — já tenho como chegar/);
+  assert.match(llms, /does not serve alcoholic beverages/);
+  assert.match(llms, /Freshwater beach with clear water/);
   assert.doesNotMatch(llms, /R\$ 850/);
   assert.doesNotMatch(llms, /01\/05\/2027/);
   assert.match(llms, /Réveillon 2026\/27 is the 5-night package, paid in full by card, at https:\/\/villaarapiuns\.com\.br\/pt\/lp\/pagar-reveillon\//);
@@ -507,7 +556,7 @@ test('palavras proibidas não entram nos arquivos novos', () => {
   assert.match(checkout, /TEXTO_PAGAMENTO/);
   assert.equal(TEXTO_CARTAO, 'Cartão de crédito em até 12x, pela InfinitePay.');
   assert.equal(TEXTO_PAGAMENTO, 'A reserva direta no site é com pagamento integral no cartão. Sinal só para grupos grandes, pelo WhatsApp +55 11 96851-8330.');
-  assert.equal(TEXTO_FORA, 'Voo e passeios não estão incluídos. O traslado fluvial, quando entra na cotação, é operado por parceiro local independente.');
+  assert.equal(TEXTO_FORA, 'Voo e passeios não estão incluídos. O traslado fluvial, quando entra na cotação, é operado por operador fluvial local independente.');
 });
 
 test('850 não aparece nas páginas de Detox', () => {
@@ -530,9 +579,10 @@ test('a página publicada é noindex, sem preço pronto e sem as palavras proibi
   assert.match(html, /data-tag="wecarehosting"/);
   assert.match(html, /Cartão de crédito em até 12x, pela InfinitePay\./);
   assert.match(html, /A reserva direta no site é com pagamento integral no cartão\. Sinal só para grupos grandes, pelo WhatsApp \+55 11 96851-8330\./);
-  assert.match(html, /Voo e passeios não estão incluídos\. O traslado fluvial, quando entra na cotação, é operado por parceiro local independente\./);
+  assert.match(html, /Voo e passeios não estão incluídos\. O traslado fluvial, quando entra na cotação, é operado por operador fluvial local independente\./);
   assert.match(html, /Café da manhã, almoço e jantar incluídos\./);
-  assert.match(html, /Já tenho como chegar/);
+  assert.match(html, /Com traslado Alter do Chão ↔ Villa/);
+  assert.match(html, /Sem traslado — já tenho como chegar/);
   assert.match(html, /Baixar \/ imprimir proposta em PDF/);
   assert.match(html, /3 noites/);
   assert.match(html, /5 noites/);
