@@ -17,7 +17,8 @@ test('pagar-detox: checkout da tabela, noindex, sem promo e sem Pix', { skip: !e
   assert.ok(html.includes('data-preco="960"'));
   assert.ok(html.includes('data-preco="800"'));
   assert.equal(html.includes('850'), false);
-  assert.ok(html.includes('Café da manhã, almoço e jantar incluídos. Yoga e meditação guiadas.'));
+  assert.ok(html.includes('Café da manhã, almoço e jantar incluídos.'));
+  assert.equal(html.includes('Yoga e meditação guiadas'), false);
   assert.ok(html.includes('Não é tratamento nem programa de saúde.'));
   assert.ok(html.includes('Voo, transporte até a Villa e passeios não estão incluídos.'));
   assert.ok(html.includes('Cartão de crédito em até 12x, pela InfinitePay.'));

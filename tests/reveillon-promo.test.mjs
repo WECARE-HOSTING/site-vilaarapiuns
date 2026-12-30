@@ -387,7 +387,7 @@ test('build de produção não leva bypass nem link pronto com valor', { skip: !
   assert.match(detox, /data-preco="800"/);
   assert.doesNotMatch(detox, /data-preco="850"/);
   assert.match(detox, /Café da manhã, almoço e jantar incluídos/);
-  assert.match(detox, /Yoga e meditação guiadas/);
+  assert.doesNotMatch(detox, /Yoga e meditação guiadas/);
   assert.doesNotMatch(detox, /Todas as refeições/);
   assert.doesNotMatch(detox, /data-promo="1"/);
   assert.match(detox, /50% da diária por pessoa da ocupação escolhida/);

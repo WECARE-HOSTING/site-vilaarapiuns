@@ -31,7 +31,7 @@ export const DETOX = {
 
 export const TEXTO_PROMESSA = 'Um retiro para começar o ano devagar: o rio, a floresta e o silêncio.';
 export const TEXTO_CARTAO = 'Cartão de crédito em até 12x, pela InfinitePay.';
-export const TEXTO_REFEICOES = 'Café da manhã, almoço e jantar incluídos. Yoga e meditação guiadas.';
+export const TEXTO_REFEICOES = 'Café da manhã, almoço e jantar incluídos.';
 export const TEXTO_NAO_E_SAUDE = 'Não é tratamento nem programa de saúde.';
 export const TEXTO_FORA = 'Voo, transporte até a Villa e passeios não estão incluídos.';
 export const TEXTO_CANCELAMENTO = 'Cancelamento: reembolso de 100% até 30 dias antes do check-in. De 29 a 15 dias antes, reembolso de 50%. Com 14 dias ou menos, ou no-show, sem reembolso.';
