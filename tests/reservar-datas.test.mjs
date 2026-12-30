@@ -366,7 +366,8 @@ test('Detox com criança de 4 a 12 separa a linha e o total fecha', () => {
   assert.match(readFileSync('src/components/CheckoutDatas.astro', 'utf8'), /pagamento\.hidden = r\.destino !== 'infinitepay'/);
   assert.match(readFileSync('src/components/CheckoutDatas.astro', 'utf8'), /cartao\.hidden = r\.destino !== 'infinitepay'/);
   assert.doesNotMatch(readFileSync('src/components/CheckoutDatas.astro', 'utf8'), /Yoga e meditação guiadas|criança\(s\)/);
-  assert.match(readFileSync('src/data/detox-tabela.ts', 'utf8'), /Yoga e meditação guiadas/);
+  assert.doesNotMatch(readFileSync('src/data/detox-tabela.ts', 'utf8'), /Yoga e meditação guiadas/);
+  assert.match(readFileSync('src/data/detox-tabela.ts', 'utf8'), /Café da manhã, almoço e jantar incluídos/);
   const duas = cotarDatas({
     checkIn: '2027-01-02',
     checkOut: '2027-01-04',
