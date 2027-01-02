@@ -6,7 +6,7 @@ titulo: "Rio Arapiuns: o guia de quem mora nele"
 tituloCurto: "Guia do Rio Arapiuns"
 tituloSeo: "Rio Arapiuns | Guia de praias, época e como chegar | Villa Arapiuns"
 descricao: "Praias de rio, a época do rio baixo e como chegar de Alter do Chão (1h30). O guia do Rio Arapiuns escrito por quem mora nele, na Amazônia."
-resposta: "O Rio Arapiuns é um afluente de água clara do Tapajós, no oeste do Pará, a 1h30 de Alter do Chão. Corre inteiro dentro da Reserva Extrativista Tapajós-Arapiuns, e é onde estão as praias e a água transparente que a Amazônia raramente mostra. De agosto a janeiro o rio baixa e as praias emergem; de fevereiro a junho ele enche e a paisagem vira floresta alagada."
+resposta: "O Rio Arapiuns é um afluente de água clara do Tapajós, no oeste do Pará, a 1h30 de Alter do Chão. Corre inteiro entre as comunidades ribeirinhas do Arapiuns, e é onde estão as praias e a água transparente que a Amazônia raramente mostra. De agosto a janeiro o rio baixa e as praias emergem; de fevereiro a junho ele enche e a paisagem vira floresta alagada."
 data: 2026-08-26
 revisado: 2026-10-28
 imagem: banco-areia
@@ -15,20 +15,20 @@ legenda: "Banco de areia no Arapiuns · estação seca"
 destino: lodge
 duvidas:
   - q: "Onde fica o Rio Arapiuns?"
-    a: "No oeste do Pará, município de Santarém. Ele desce do norte e encontra o Tapajós perto de Alter do Chão, que é o ponto de partida de quem visita — 1h30."
+    a: "No oeste do Pará, município de Santarém. Ele desce do norte e encontra o Tapajós na região de Alter do Chão, ponto de partida de quem visita o Arapiuns."
   - q: "O Arapiuns é rio de água preta ou de água clara?"
-    a: "Água clara. É por isso que o fundo aparece e a areia é branca: o Arapiuns não carrega o sedimento do Amazonas nem o tanino escuro do Rio Negro."
+    a: "Água clara. É por isso que o fundo aparece e a areia é fina: o Arapiuns não carrega o sedimento do Amazonas nem o tanino escuro do Rio Negro."
   - q: "Dá para visitar o Arapiuns em um dia saindo de Alter do Chão?"
     a: "Dá, e muita gente faz — mas são 3 horas só de ida e volta. Para conhecer as praias, as comunidades e o igapó sem correr, o mínimo honesto é uma noite; três ou quatro é quando a viagem começa a valer o deslocamento."
-  - q: "Precisa de autorização para entrar na reserva?"
-    a: "O visitante não precisa tirar autorização por conta própria. A RESEX é uma reserva de uso sustentável, habitada pelas comunidades ribeirinhas, e o turismo acontece com elas — quem organiza a visita responde pela logística."
+  - q: "Precisa de autorização para visitar as comunidades?"
+    a: "O visitante não precisa tirar autorização por conta própria. O território é habitado pelas comunidades ribeirinhas, e o turismo acontece com elas — quem organiza a visita responde pela logística."
 ---
 
 Quase todo mundo que chega em Alter do Chão ouve falar do Arapiuns no segundo dia. É sempre a mesma frase: "tem um rio ali do lado com praias melhores ainda". A frase é verdadeira e explica pouco. Este texto é a versão longa.
 
 ## O que é o Arapiuns
 
-O Arapiuns é um rio de água clara que nasce no norte do Pará e desemboca no Tapajós, na altura de Alter do Chão. Da foz até as comunidades de dentro, ele corre por uma faixa de terra protegida: a **Reserva Extrativista Tapajós-Arapiuns**, criada como reserva de uso sustentável — ou seja, habitada. Quem mora ali tem direito de uso do território, e é isso que faz o turismo do Arapiuns ser diferente do turismo de um parque nacional. Não se visita um lugar vazio; visita-se um lugar onde vivem pessoas que decidem como ele é usado.
+O Arapiuns é um rio de água clara que nasce no norte do Pará e desemboca no Tapajós, na altura de Alter do Chão. Da foz até as comunidades de dentro, ele corre por uma faixa de terra protegida: as **comunidades ribeirinhas do Arapiuns**, um território habitado. Quem mora ali tem direito de uso do território, e é isso que faz o turismo do Arapiuns ser diferente do turismo de um parque nacional. Não se visita um lugar vazio; visita-se um lugar onde vivem pessoas que decidem como ele é usado.
 
 A diferença que se vê primeiro é a água. O Amazonas é barrento porque carrega sedimento dos Andes. O Rio Negro é escuro porque carrega tanino da vegetação em decomposição. O Arapiuns não é nenhum dos dois: é **água clara**, com fundo de areia. Você vê os próprios pés na altura da cintura.
 
@@ -56,7 +56,7 @@ Nomes que você vai ouvir, e o que são de verdade:
 
 **Comunidade Coroca.** Onde se vê o trabalho com tartarugas e o artesanato local.
 
-**Ponta Grande e Ponta do Toronó.** Praias. Ponta Grande é onde o pôr do sol acontece.
+**Ponta Grande e Ponta do Toronó.** Praias. Ponta Grande é um bom lugar para ficar no fim de tarde.
 
 **Canal do Jari.** O braço estreito, mata dos dois lados.
 
@@ -78,12 +78,12 @@ Leve calçado que pode molhar: em vários pontos se desembarca com o pé na águ
 
 ## Como chegar
 
-Resumido, porque tem texto próprio: voo até **Santarém (STM)** — direto de Manaus, Belém e Brasília; com conexão a partir de São Paulo —, traslado de cerca de 40 minutos até **Alter do Chão**, e de lá **1h30** rio acima.
+Resumido, porque tem texto próprio: voo até **Santarém (STM)** — direto de Manaus, Belém e Brasília; com conexão a partir de São Paulo —, traslado de uns 40 minutos até **Alter do Chão**, e de lá **1h30** rio acima.
 
 A viagem é longa e é assim de propósito. O trecho pelo rio é o que separa o Arapiuns do fluxo de Alter do Chão, e é também a parte em que a cabeça desacelera. Quem chega reclamando do deslocamento normalmente reclama menos na volta.
 
 ## Onde se hospedar
 
-A oferta no Arapiuns é curta, e isso é parte do que o preserva. Existem **hospedarias comunitárias** nas comunidades — simples, baratas, geridas pelos próprios moradores, e a melhor forma de dormir dentro da vida do rio. E existe a **Villa Arapiuns**: treze bangalôs de arquitetura tapajônica, pé na areia, para até 26 hóspedes, com café da manhã, almoço e jantar, energia solar e operação conduzida pela comunidade. É onde estamos escrevendo isto.
+A oferta no Arapiuns é curta, e isso é parte do que o preserva. Existem **hospedarias comunitárias** nas comunidades — simples, baratas, geridas pelos próprios moradores, e a melhor forma de dormir dentro da vida do rio. E existe a **Villa Arapiuns**: treze bangalôs de arquitetura tapajônica, à beira do rio, para até 26 hóspedes, com café da manhã, almoço e jantar, energia solar e operação conduzida pela comunidade. É onde estamos escrevendo isto.
 
 A partir de 15 pessoas a Villa opera em exclusividade — o que serve a retiros, grupos de amigos e equipes de empresa que querem o lugar inteiro.

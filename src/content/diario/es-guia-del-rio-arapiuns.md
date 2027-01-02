@@ -4,8 +4,8 @@ grupo: arapiuns-guia
 slug: guia-del-rio-arapiuns
 titulo: "Río Arapiuns: la guía de quien vive en él"
 tituloCurto: "Guía del Río Arapiuns"
-descricao: "Qué es el Río Arapiuns, dónde quedan las playas de arena blanca, cuándo baja el río, cómo se llega desde Alter do Chão y dónde hospedarse. Guía escrita desde dentro de la RESEX Tapajós-Arapiuns."
-resposta: "El Río Arapiuns es un afluente de agua clara del Tapajós, en el oeste de Pará, a 1h30 desde Alter do Chão. Corre enteramente dentro de la Reserva Extractivista Tapajós-Arapiuns, y es donde están las playas de arena blanca y agua transparente que la Amazonía rara vez muestra. De agosto a enero el río baja y las playas emergen; de febrero a junio se llena y el paisaje se convierte en bosque inundado."
+descricao: "Qué es el Río Arapiuns, dónde quedan las playas de arena clara, cuándo baja el río, cómo se llega desde Alter do Chão y dónde hospedarse. Guía escrita desde las comunidades ribereñas del Arapiuns."
+resposta: "El Río Arapiuns es un afluente de agua clara del Tapajós, en el oeste de Pará, a 1h30 desde Alter do Chão. Corre enteramente entre las comunidades ribereñas del Arapiuns, y es donde están las playas de arena clara y agua transparente que la Amazonía rara vez muestra. De agosto a enero el río baja y las playas emergen; de febrero a junio se llena y el paisaje se convierte en bosque inundado."
 data: 2026-08-26
 revisado: 2026-10-28
 imagem: banco-areia
@@ -14,20 +14,20 @@ legenda: "Banco de arena en el Arapiuns · temporada seca"
 destino: lodge
 duvidas:
   - q: "¿Dónde queda el Río Arapiuns?"
-    a: "En el oeste de Pará, municipio de Santarém. Baja desde el norte y se encuentra con el Tapajós cerca de Alter do Chão, que es el punto de partida de quien visita — 1h30."
+    a: "En el oeste de Pará, municipio de Santarém. Baja desde el norte y se encuentra con el Tapajós en la región de Alter do Chão, punto de partida de quien visita el Arapiuns."
   - q: "¿El Arapiuns es un río de agua negra o de agua clara?"
-    a: "Agua clara. Por eso el fondo se ve y la arena es blanca: el Arapiuns no carga el sedimento del Amazonas ni el tanino oscuro del Río Negro."
+    a: "Agua clara. Por eso el fondo se ve y la arena es fina: el Arapiuns no carga el sedimento del Amazonas ni el tanino oscuro del Río Negro."
   - q: "¿Se puede visitar el Arapiuns en un día saliendo de Alter do Chão?"
     a: "Se puede, y mucha gente lo hace — pero son 3 horas solo de ida y vuelta. Para conocer las playas, las comunidades y el igapó sin correr, lo mínimo honesto es una noche; tres o cuatro es cuando el viaje empieza a justificar el desplazamiento."
-  - q: "¿Se necesita autorización para entrar en la reserva?"
-    a: "El visitante no necesita tramitar autorización por su cuenta. La RESEX es una reserva de uso sostenible, habitada por las comunidades ribereñas, y el turismo ocurre con ellas — quien organiza la visita responde por la logística."
+  - q: "¿Se necesita autorización para visitar las comunidades?"
+    a: "El visitante no necesita tramitar autorización por su cuenta. El territorio está habitado por las comunidades ribereñas, y el turismo ocurre con ellas — quien organiza la visita responde por la logística."
 ---
 
 Casi todo el que llega a Alter do Chão oye hablar del Arapiuns al segundo día. Es siempre la misma frase: "hay un río ahí al lado con playas todavía mejores". La frase es verdadera y explica poco. Este texto es la versión larga.
 
 ## Qué es el Arapiuns
 
-El Arapiuns es un río de agua clara que nace en el norte de Pará y desemboca en el Tapajós, a la altura de Alter do Chão. Desde la desembocadura hasta las comunidades del interior, corre por una franja de tierra protegida: la **Reserva Extractivista Tapajós-Arapiuns**, creada como reserva de uso sostenible — es decir, habitada. Quien vive allí tiene derecho de uso del territorio, y eso es lo que hace que el turismo del Arapiuns sea distinto del turismo de un parque nacional. No se visita un lugar vacío; se visita un lugar donde viven personas que deciden cómo se usa.
+El Arapiuns es un río de agua clara que nace en el norte de Pará y desemboca en el Tapajós, a la altura de Alter do Chão. Desde la desembocadura hasta las comunidades del interior, corre por una franja de tierra protegida: las **comunidades ribereñas del Arapiuns**, un territorio habitado. Quien vive allí tiene derecho de uso del territorio, y eso es lo que hace que el turismo del Arapiuns sea distinto del turismo de un parque nacional. No se visita un lugar vacío; se visita un lugar donde viven personas que deciden cómo se usa.
 
 La primera diferencia que se ve es el agua. El Amazonas es turbio porque carga sedimento de los Andes. El Río Negro es oscuro porque carga tanino de la vegetación en descomposición. El Arapiuns no es ninguno de los dos: es **agua clara**, con fondo de arena. Usted ve sus propios pies a la altura de la cintura.
 
@@ -55,7 +55,7 @@ Nombres que usted va a oír, y lo que son en realidad:
 
 **Comunidad Coroca.** Donde se ve el trabajo con tortugas y la artesanía local.
 
-**Ponta Grande y Ponta do Toronó.** Playas. Ponta Grande es donde ocurre la puesta de sol.
+**Ponta Grande y Ponta do Toronó.** Playas. Ponta Grande es un buen lugar para estar al final de la tarde.
 
 **Canal do Jari.** El brazo estrecho, selva a los dos lados.
 
@@ -69,9 +69,9 @@ Esta merece párrafo propio porque no es un paseo, es una comida. Pescado del r�
 
 ## Mosquitos, sol y qué llevar
 
-La pregunta más frecuente merece una respuesta directa: **la playa de arena blanca del Arapiuns no tiene mosquitos**. Agua clara con fondo de arena y orilla abierta no es criadero — el mosquito de la Amazonía que ronda el imaginario vive en los igarapés oscuros de selva cerrada y en las áreas de várzea fangosa. Esto no es una promesa de que no exista ningún insecto en la selva: en un sendero de selva, al final de la tarde, el repelente es sensato. Pero el escenario que la persona teme — no poder cenar al aire libre — no es el escenario de aquí.
+La pregunta más frecuente merece una respuesta directa: **la playa de arena clara del Arapiuns no tiene mosquitos**. Agua clara con fondo de arena y orilla abierta no es criadero — el mosquito de la Amazonía que ronda el imaginario vive en los igarapés oscuros de selva cerrada y en las áreas de várzea fangosa. Esto no es una promesa de que no exista ningún insecto en la selva: en un sendero de selva, al final de la tarde, el repelente es sensato. Pero el escenario que la persona teme — no poder cenar al aire libre — no es el escenario de aquí.
 
-Lo que castiga de verdad es el **sol**. Se está cerca de la línea del Ecuador, reflejado en arena clara y agua. Sombrero, camisa de manga y protector no son exageración.
+Lo que castiga de verdad es el **sol**. Se está junto a la línea del Ecuador, reflejado en arena clara y agua. Sombrero, camisa de manga y protector no son exageración.
 
 Lleve calzado que pueda mojarse: en varios puntos se desembarca con el pie en el agua.
 

@@ -261,15 +261,15 @@ export function telefoneLegivel(): string {
 
 /**
  * AS DUAS MODALIDADES. É a estrutura central do produto e o site não a
- * expressava — pior, afirmava "barco incluso" em toda página, o que só é
+ * expressava — pior, afirmava "traslado incluso" em toda página, o que só é
  * verdade no pacote. O plano tarifário é explícito: na pousada, "não incluso:
- * transfer de barco e passeios".
+ * transfer fluvial e passeios".
  */
 export const MODALIDADES = [
   {
     key: 'pousada',
     inclui: ['hospedagem', 'alimentacaoCompleta'],
-    naoInclui: ['barco', 'passeios'],
+    naoInclui: ['traslado', 'passeios'],
     passeiosAvulsos: ['lagoAzul', 'farinhada', 'massagem'],
   },
   {

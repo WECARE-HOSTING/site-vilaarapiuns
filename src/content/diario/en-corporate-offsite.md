@@ -35,7 +35,7 @@ This page answers all three — including the parts that may take us off your li
 
 ## What the place is
 
-Thirteen bungalows on the bank of the Rio Arapiuns, in Pará, inside the Tapajós-Arapiuns Extractive Reserve — an hour and a half from Alter do Chão. Up to twenty-six people. Raised timber, palm-thatched roofs, solar power, and a team who live here.
+Thirteen bungalows on the bank of the Rio Arapiuns, in Pará, among the riverside communities of the Arapiuns — an hour and a half from Alter do Chão. Up to twenty-six people. Raised timber, palm-thatched roofs, solar power, and a team who live here.
 
 On exclusive use, nobody outside your team is on site on those dates. That is the difference between an offsite and an incentive trip sharing breakfast with strangers.
 

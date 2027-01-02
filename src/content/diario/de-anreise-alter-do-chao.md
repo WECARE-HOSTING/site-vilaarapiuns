@@ -43,13 +43,13 @@ Ein praktischer Hinweis: Planen Sie die Landung in Santarém **vor dem frühen N
 
 Etwa **33 km**, rund **40 Minuten** mit dem Auto. Taxis und Transfers warten am Flughafen; wenn Sie abgeholt werden, organisiert Ihr Gastgeber diese Etappe.
 
-Alter do Chão ist ein Dorf an einer Süßwasserlagune, in deren Mitte die Sandbank Ilha do Amor liegt. Die britische Presse nannte es einmal die Karibik des Amazonas, und der Name blieb hängen. Es ist wirklich schön — und in den trockenen Monaten wirklich voll.
+Alter do Chão ist ein Dorf an einer Süßwasserlagune, in deren Mitte die Sandbank Ilha do Amor liegt. Es ist wirklich schön — und in den trockenen Monaten wirklich voll.
 
 Wenn Alter do Chão selbst Ihr Ziel ist, sind Sie angekommen. Wenn es der Arapiuns ist, sind Sie am Hafen.
 
 ## Etappe 3 — Von Alter do Chão zum Arapiuns
 
-Von Alter do Chão sind es **etwa 1,5 Stunden** flussaufwärts zur Villa Arapiuns. Sie verlassen den Tapajós, biegen in den Arapiuns ein, und das Wasser verändert unterwegs seinen Charakter: klarer, ruhiger, mit weißen Sandbänken auf beiden Seiten.
+Von Alter do Chão sind es **etwa 1,5 Stunden** flussaufwärts zur Villa Arapiuns. Sie verlassen den Tapajós, biegen in den Arapiuns ein, und das Wasser verändert unterwegs seinen Charakter: klarer, ruhiger, mit Sandbänken auf beiden Seiten.
 
 Zwei Dinge werden hier oft falsch eingeschätzt.
 
@@ -69,11 +69,11 @@ Das ist das Argument für einen längeren Aufenthalt, und wir sagen es lieber of
 
 ## Was Sie mitbringen sollten
 
-Sonne ist die eigentliche Gefahr, nicht die Tierwelt: Sie sind nah am Äquator, auf weißem Sand, neben reflektierendem Wasser. Hut, lange Ärmel, Sonnencreme mit hohem Lichtschutzfaktor.
+Sonne ist die eigentliche Gefahr, nicht die Tierwelt: Sie sind nah am Äquator, auf hellem Sand, neben reflektierendem Wasser. Hut, lange Ärmel, Sonnencreme mit hohem Lichtschutzfaktor.
 
 Insektenschutz für Waldspaziergänge in der Dämmerung — am Strand selbst gibt es allerdings so gut wie keine Mücken, was viele so überrascht, dass wir eigens darüber geschrieben haben.
 
-Bargeld in Reais. Manche Aktivitäten in der Gemeinde werden direkt an die Familien bezahlt, die sie anbieten, und mitten im Reservat gibt es kein Kartenlesegerät.
+Bargeld in Reais. Manche Aktivitäten in der Gemeinde werden direkt an die Familien bezahlt, die sie anbieten, und mitten am Fluss gibt es kein Kartenlesegerät.
 
 Eine trockene Tasche. Siehe Etappe 3.
 

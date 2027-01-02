@@ -4,8 +4,8 @@ grupo: tbc
 slug: community-based-tourism
 titulo: "What community-based tourism is — and how it works in practice"
 tituloCurto: "Community-Based Tourism"
-descricao: "Community-based tourism isn't tourism with a community visit tacked on. It's tourism where the people who live there decide, run it, and get paid. How that works inside an extractive reserve on the Rio Arapiuns."
-resposta: "Community-based tourism is the model where the people who live in a territory run the operation and keep the revenue, instead of being scenery or labor for an outside business. On the Rio Arapiuns, this happens inside the Tapajós-Arapiuns Extractive Reserve, where communities hold the right to use the territory: the guides, the kitchen, and the workshops belong to the people who live there, and the activities are paid directly to the families who run them."
+descricao: "Community-based tourism isn't tourism with a community visit tacked on. It's tourism where the people who live there decide, run it, and get paid. How that works with the communities on the Rio Arapiuns."
+resposta: "Community-based tourism is the model where the people who live in a territory run the operation and keep the revenue, instead of being scenery or labor for an outside business. On the Rio Arapiuns, this happens among the riverside communities of the Arapiuns, where communities hold the right to use the territory: the guides, the kitchen, and the workshops belong to the people who live there, and the activities are paid directly to the families who run them."
 data: 2026-08-30
 imagem: farinhada
 imagemAlt: "Two women bent over a wooden board full of cassava mash, under a palm-thatched shelter, with other people around them"
@@ -14,12 +14,12 @@ destino: experiences
 duvidas:
   - q: "What's the difference between community-based tourism and ecotourism?"
     a: "Ecotourism is about the environmental impact of the trip. Community-based tourism is about who's in charge and who gets paid. A lodge can be environmentally spotless and still treat the neighboring community as scenery."
-  - q: "What is an extractive reserve?"
-    a: "A sustainable-use conservation unit, created to be inhabited: the traditional populations who already lived there gain recognized rights to use the territory, under management rules agreed on collectively. The Tapajós-Arapiuns RESEX is one of them."
+  - q: "What changes when communities hold the use of the territory?"
+    a: "A sustainable-use conservation unit, created to be inhabited: the traditional populations who already lived there gain recognized rights to use the territory, under management rules agreed on collectively. The Arapiuns communities live in that territory."
   - q: "How do you know if a place is really community-based?"
     a: "Ask three things: who runs the activities, where the money from them goes, and who decides what's on offer. If all three answers point outside the territory, it's tourism in the community, not tourism of the community."
   - q: "Do I need to bring cash?"
-    a: "Yes, for the activities run by the communities: they're paid directly to the families, and there's no card machine in the middle of a reserve. Agree on the amounts before you set out."
+    a: "Yes, for the activities run by the communities: they're paid directly to the families, and there's no card machine in the middle of the river. Agree on the amounts before you set out."
   - q: "Does Villa Arapiuns offer ayahuasca or plant medicine work?"
     a: "No. We don't offer it, we don't broker it, and it's not what we do. The Villa is a place for immersion in nature and riverside culture — when we talk about retreat, we mean well-being, silence, and reconnection."
 ---
@@ -34,11 +34,11 @@ Community-based tourism flips three things: **who runs it**, **who gets paid**, 
 
 It's not a question of goodwill — it's a question of structure. You can be environmentally exemplary and socially extractive at the same time: solar power, zero waste, and the neighboring community reduced to scenery by the end of the day. The question community-based tourism asks isn't what the trip's footprint is. It's whose business this is.
 
-## What the extractive reserve changes
+## What the community territory changes
 
-The Arapiuns runs inside the **Tapajós-Arapiuns Extractive Reserve**, and that's not a bureaucratic detail — it's the legal foundation for everything else.
+The Arapiuns runs inside the **riverside communities of the Arapiuns**, and that's not a bureaucratic detail — it's the legal foundation for everything else.
 
-An extractive reserve is a **sustainable-use** conservation unit, and the decisive word is *use*. Unlike a national park, it was created to be inhabited: the traditional populations who already lived there have recognized rights to use the territory, under management rules they agreed on among themselves.
+The community territory is inhabited, and the decisive word is *use*. Unlike a national park, it is inhabited: the traditional populations who already lived there have recognized rights to use the territory, under management rules they agreed on among themselves.
 
 Two practical consequences.
 

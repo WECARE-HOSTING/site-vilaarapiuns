@@ -6,7 +6,7 @@ tituloSeo: "Como chegar a Alter do Chão e ao Rio Arapiuns"
 titulo: "Como chegar a Alter do Chão — e ao Arapiuns, mais adiante"
 tituloCurto: "Como chegar a Alter do Chão"
 descricao: "Como chegar a Alter do Chão: voo até Santarém (STM) e 40 minutos até a vila; a Villa Arapiuns fica a 1h30 de Alter do Chão. Horários e conexões."
-resposta: "Chega-se a Alter do Chão voando até Santarém (STM), no Pará, e depois rodando cerca de 40 minutos. Há voo direto para Santarém saindo de Manaus, Belém e Brasília; de São Paulo há conexão, geralmente por Brasília, e o trajeto mais rápido leva cerca de quatro horas e quinze minutos. Da Villa Arapiuns são mais 1h30, saindo de Alter do Chão."
+resposta: "Chega-se a Alter do Chão voando até Santarém (STM), no Pará, e depois rodando uns 40 minutos. Há voo direto para Santarém saindo de Manaus, Belém e Brasília; de São Paulo há conexão, geralmente por Brasília, e o trajeto mais rápido leva umas quatro horas e quinze minutos. Da Villa Arapiuns são mais 1h30, saindo de Alter do Chão."
 data: 2026-08-26
 imagem: chegada-barco
 imagemAlt: "Quatro pessoas atravessando a água rasa do rio carregando bagagem, com água aberta até o horizonte"
@@ -14,11 +14,11 @@ legenda: "Chegando ao Arapiuns · os últimos cem metros são a pé"
 destino: gettingHere
 duvidas:
   - q: "Tem voo direto de São Paulo para Santarém?"
-    a: "Não. De São Paulo há conexão — geralmente por Brasília, às vezes por Manaus ou Belém. O melhor trajeto soma cerca de 4h15 ao todo; os mais comuns levam bem mais que isso."
+    a: "Não. De São Paulo há conexão — geralmente por Brasília, às vezes por Manaus ou Belém. O melhor trajeto soma uns 4h15 ao todo; os mais comuns levam bem mais que isso."
   - q: "Em qual aeroporto eu desembarco para ir a Alter do Chão?"
-    a: "Santarém — Aeroporto Maestro Wilson Fonseca, código STM. Fica a cerca de 33 km de Alter do Chão, uns 40 minutos de carro."
+    a: "Santarém — Aeroporto Maestro Wilson Fonseca, código STM. Fica a uns 33 km de Alter do Chão, uns 40 minutos de carro."
   - q: "Quanto tempo leva de Alter do Chão até o Arapiuns?"
-    a: "Cerca de uma hora e meia, rio acima, de Alter do Chão até a Villa Arapiuns."
+    a: "Uma hora e meia, rio acima, de Alter do Chão até a Villa Arapiuns."
   - q: "Dá para fazer Alter do Chão numa viagem de duas noites?"
     a: "Dá, mas a maior parte do tempo vai ser deslocamento. De São Paulo até o Arapiuns é um dia inteiro em cada trecho, e é por isso que pedimos no mínimo três a quatro noites — qualquer coisa mais curta e a viagem come o passeio."
   - q: "Preciso de vacina de febre amarela?"
@@ -31,9 +31,9 @@ Ninguém chega ao Rio Arapiuns por acaso. A viagem tem quatro etapas, e cada uma
 
 Santarém fica onde o Tapajós encontra o Amazonas, e o código do aeroporto é **STM** — Maestro Wilson Fonseca. É o único caminho de entrada que faz sentido.
 
-**Voos diretos** saem de **Manaus** (cerca de 1h10–1h45), **Belém** (cerca de 1h25, com frequência diária) e **Brasília** (cerca de 2h35, LATAM).
+**Voos diretos** saem de **Manaus** (aproximadamente 1h10–1h45), **Belém** (aproximadamente 1h25, com frequência diária) e **Brasília** (aproximadamente 2h35, LATAM).
 
-**De São Paulo (GRU)** não há voo direto. A conexão é geralmente por Brasília. O melhor trajeto soma cerca de **4h15** ao todo; os comuns esticam bem além disso, e um itinerário mal escolhido pode chegar a dez horas. A passagem de ida e volta tem girado em torno de **R$ 1.200–2.000**, com as janelas mais baratas bem antes da data — historicamente, comprar com cerca de seis semanas de antecedência é o ponto ideal.
+**De São Paulo (GRU)** não há voo direto. A conexão é geralmente por Brasília. O melhor trajeto soma uns **4h15** ao todo; os comuns esticam bem além disso, e um itinerário mal escolhido pode chegar a dez horas. A passagem de ida e volta tem girado em torno de **R$ 1.200–2.000**, com as janelas mais baratas bem antes da data — historicamente, comprar com umas seis semanas de antecedência é o ponto ideal.
 
 **Vindo de fora do país**, o formato mais comum é um voo internacional até São Paulo, Brasília ou Belém, uma pernoite ali, e o voo da manhã seguinte até Santarém. Tentar emendar tudo direto depois de uma chegada transatlântica durante a noite é possível — e costuma ser um sofrimento.
 
@@ -41,15 +41,15 @@ Uma nota prática: procure pousar em Santarém **antes do meio da tarde**. A úl
 
 ## Etapa 2 — De Santarém a Alter do Chão
 
-Cerca de **33 km**, uns **40 minutos** de estrada. Táxi e transfer esperam no aeroporto; se alguém for te buscar, é esse trecho que o anfitrião organiza.
+Uns **33 km**, uns **40 minutos** de estrada. Táxi e transfer esperam no aeroporto; se alguém for te buscar, é esse trecho que o anfitrião organiza.
 
-Alter do Chão é uma vila numa lagoa de água doce, com o banco de areia chamado Ilha do Amor bem no meio dela. A imprensa britânica em algum momento chamou o lugar de Caribe da Amazônia, e o apelido pegou. É bonito de verdade e, nos meses secos, movimentado de verdade.
+Alter do Chão é uma vila numa lagoa de água doce, com o banco de areia chamado Ilha do Amor bem no meio dela. É bonito de verdade e, nos meses secos, movimentado de verdade.
 
 Se o destino é o próprio Alter do Chão, a viagem acabou. Se é o Arapiuns, falta a última etapa, combinada com o anfitrião antes da viagem.
 
 ## Etapa 3 — De Alter do Chão até o Arapiuns
 
-De Alter do Chão são **cerca de 1h30**, rio acima, até a Villa Arapiuns. Você sai do Tapajós, entra no Arapiuns, e a água muda de cara pelo caminho: mais clara, mais quieta, com praias surgindo dos dois lados.
+De Alter do Chão são **aproximadamente 1h30**, rio acima, até a Villa Arapiuns. Você sai do Tapajós, entra no Arapiuns, e a água muda de cara pelo caminho: mais clara, mais quieta, com praias surgindo dos dois lados.
 
 Duas coisas costumam pegar as pessoas de surpresa aqui.
 
@@ -73,7 +73,7 @@ O sol é o risco de verdade, não a fauna: você está perto da Linha do Equador
 
 Repelente para as trilhas de mata no fim da tarde — embora a praia em si não tenha mosquito, o que surpreende gente o bastante pra termos escrito sobre isso à parte.
 
-Dinheiro em espécie, em reais. Algumas atividades das comunidades são pagas direto às famílias que as conduzem, e não tem máquina de cartão no meio de uma reserva.
+Dinheiro em espécie, em reais. Algumas atividades das comunidades são pagas direto às famílias que as conduzem, e não tem máquina de cartão no meio do rio.
 
 Uma bolsa seca. Veja a etapa 3.
 

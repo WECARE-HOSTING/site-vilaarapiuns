@@ -6,7 +6,7 @@ titulo: "Host your retreat on the Rio Arapiuns"
 tituloCurto: "Amazon retreat venue on the Arapiuns River"
 tituloSeo: "Amazon Retreat Venue | Arapiuns River, Alter do Chão | Villa Arapiuns"
 descricao: "Retreat venue in the Amazon, 1h30 from Alter do Chão: 13 bungalows for 26 guests, a yoga shala, river beach and Starlink Wi-Fi."
-resposta: "Villa Arapiuns takes over as a single-group venue from fifteen guests: thirteen bungalows for up to twenty-six people, a covered palm pavilion, a yoga shala, a hammock grove and a private white-sand beach on the Rio Arapiuns, an hour and a half from Alter do Chão. Solar power and a local team. Rates depend on group size and nights, and the flood months from February to June are the quietest and most available."
+resposta: "Villa Arapiuns takes over as a single-group venue from fifteen guests: thirteen bungalows for up to twenty-six people, a covered palm pavilion, a yoga shala, a hammock grove and a private river beach on the Rio Arapiuns, an hour and a half from Alter do Chão. Solar power and a local team. Rates depend on group size and nights, and the flood months from February to June are the quietest and most available."
 data: 2026-08-31
 revisado: 2026-10-19
 imagem: shala-cheia
@@ -36,7 +36,7 @@ This page is for you rather than for a holidaymaker, so it is written as plainly
 
 ## What the place is
 
-Thirteen bungalows on the bank of the Rio Arapiuns, in Pará, Brazil — an hour and a half from Alter do Chão, inside the Tapajós-Arapiuns Extractive Reserve. Up to twenty-six guests. Tapajônica architecture: raised timber, palm roofing, mahogany doors with radial marquetry, hand-woven textiles.
+Thirteen bungalows on the bank of the Rio Arapiuns, in Pará, Brazil — an hour and a half from Alter do Chão, among the riverside communities of the Arapiuns. Up to twenty-six guests. Tapajônica architecture: raised timber, palm roofing, mahogany doors with radial marquetry, hand-woven textiles.
 
 **From fifteen guests the property runs in exclusivity.** For those dates, nobody outside your group is on site.
 
@@ -48,7 +48,7 @@ Thirteen bungalows on the bank of the Rio Arapiuns, in Pará, Brazil — an hour
 
 **The hammock grove.** Hammocks strung between trees — the space people go to when they need to not be in a session.
 
-**The beach.** White sand, freshwater, clear water, directly in front. It is the space most groups underestimate and end up using most: dusk sessions, closings, swimming between blocks.
+**The beach.** Sand, freshwater, clear water, directly in front. It is the space most groups underestimate and end up using most: dusk sessions, closings, swimming between blocks.
 
 **The dining hall.** Everyone eating together, which for a retreat is a working space as much as the pavilion is.
 

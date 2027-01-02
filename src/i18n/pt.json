@@ -93,7 +93,7 @@
   "home": {
     "hookA": "Imagina acordar no dia 1",
     "hookB": "com o rio na porta do bangalô.",
-    "intro": "Recebemos casais, famílias e grupos de até 26 pessoas, e a partir de 15 a Villa fecha só para o seu grupo. Os bangalôs são de madeira, em arquitetura tapajônica, com os pés na areia.",
+    "intro": "Recebemos casais, famílias e grupos de até 26 pessoas, e a partir de 15 a Villa fecha só para o seu grupo. Os bangalôs são de madeira, em arquitetura tapajônica, à beira do rio.",
     "travessiaT": "A travessia",
     "travessiaI": "Chegar faz parte. São três etapas, e a última é nossa.",
     "etapa1T": "Voo até Santarém",
@@ -141,7 +141,7 @@
       {
         "id": "praia",
         "assunto": "A praia da Villa",
-        "medida": "pé na areia",
+        "medida": "à beira do rio",
         "alt": "Faixa de areia clara ao sol com espreguiçadeiras de madeira alinhadas à sombra das árvores, água do rio à frente"
       },
       {
@@ -271,7 +271,7 @@
       },
       {
         "id": "porsol",
-        "assunto": "O pôr do sol",
+        "assunto": "O fim de tarde",
         "medida": "17:30",
         "alt": "Fileira de pessoas sentadas na areia de costas, vendo o sol baixar sobre a água larga do rio"
       },
@@ -354,7 +354,7 @@
       },
       {
         "id": "porDoSol",
-        "alt": "Pôr do sol sobre o rio visto de sob a folhagem, com o céu laranja e a água escura em ondas curtas"
+        "alt": "Fim de tarde sobre o rio visto de sob a folhagem, com o céu laranja e a água escura em ondas curtas"
       }
     ],
     "campoLancha": "a 1h30 de {place}",
@@ -480,7 +480,7 @@
     "figFarinhadaAlt": "Moradores da comunidade e hóspedes em volta de um cocho, peneirando a massa de mandioca na casa de farinha",
     "figTecelagem": "Tecelagem · oficina com as artesãs",
     "figTecelagemAlt": "Artesã da comunidade sorrindo enquanto mostra o trançado de palha a duas hóspedes sentadas ao lado dela",
-    "figPorSol": "Pôr do sol · a hora em que todo mundo para",
+    "figPorSol": "Fim de tarde · a hora em que todo mundo para",
     "figPorSolAlt": "Fileira de pessoas sentadas na beira da praia, de costas, vendo o sol baixar sobre o rio e abrir um rastro dourado na água",
     "linkPacotes": "Ver os dois pacotes com roteiro fechado",
     "aguaLista": [
@@ -619,7 +619,7 @@
     "intro": "Hospedagem, atividades e roteiro fechado, saindo de Alter do Chão. O que está incluído em cada caso, a gente explica no WhatsApp.",
     "p1T": "Clássico Arapiuns",
     "p1Sub": "1 noite · 2 dias · 7 experiências",
-    "p1D": "A floresta em um único respiro: o pôr do sol e a noite na Villa.",
+    "p1D": "A floresta em um único respiro: o fim de tarde e a noite na Villa.",
     "p2T": "Imersão Completa",
     "p2Sub": "2 noites · 3 dias · 10 experiências",
     "p2D": "Tudo do Clássico, mais a Samaúma, a Coroca e a Piracaia sob as estrelas.",
@@ -636,7 +636,7 @@
     "itemLagoAzul": "Lago Azul",
     "itemMassagem": "Massagem e banho de cheiro",
     "itemFarinhadaRedario": "Farinhada, tecelagem e redário",
-    "itemPorDoSolPontaGrande": "Pôr do sol na Ponta Grande",
+    "itemPorDoSolPontaGrande": "Fim de tarde na Ponta Grande",
     "itemFogueiraJantar": "Fogueira e jantar na pousada",
     "itemPontaToronoo": "Ponta do Toronó",
     "itemCanalJari": "Canal do Jari",
@@ -645,7 +645,7 @@
     "itemComunidadeCoroca": "Comunidade Coroca: tartarugas e artesanato",
     "itemPiracaiaNoite": "Piracaia — uma noite de sabores sob as estrelas",
     "fotoMataAlagada": "A mata alagada",
-    "fotoPorDoSolPraia": "Pôr do sol na praia",
+    "fotoPorDoSolPraia": "Fim de tarde na praia",
     "fotoFarinhada": "Farinhada",
     "fotoTecelagem": "Tecelagem",
     "fotoMassagem": "Massagem e banho de cheiro",
@@ -735,7 +735,7 @@
     "retiroT": "Retiros",
     "retiroD": "O pavilhão de palha comporta o grupo inteiro sentado em roda, e a prática começa antes do café. Depois do dia ficam o redário entre as árvores, a praia e o rio, e nenhum horário de terceiro para respeitar. Retiros de yoga, de meditação e de formação já aconteceram aqui com a Villa fechada.",
     "figRetiro": "A roda no pavilhão · a Villa fechada para um grupo",
-    "figRetiroAlt": "Roda de cerca de vinte pessoas sentadas em tapetes no piso de madeira do pavilhão de palha, voltadas para um facilitador em pé, com a mata visível pelos vãos abertos",
+    "figRetiroAlt": "Roda de umas vinte pessoas sentadas em tapetes no piso de madeira do pavilhão de palha, voltadas para um facilitador em pé, com a mata visível pelos vãos abertos",
     "corpT": "Empresas",
     "corpD": "Espaço coberto para o time reunido, mesa comprida para trabalhar e o dia inteiro de atividade fora dela: trilha, canoa, farinhada com as comunidades. A equipe chega junta e não divide a Villa com outro grupo.",
     "corpConexao": "Sobre sinal, o combinado é claro. Há Starlink no local com energia solar estável, e ele sustenta o time inteiro em reunião on-line ao mesmo tempo. O que esta viagem entrega não é escritório com vista: é o time no mesmo lugar, sem tela no meio — que costuma ser exatamente o motivo de trazer gente para cá.",
@@ -747,7 +747,7 @@
     "figAvesAlt": "Quatro pessoas dentro de uma canoa de madeira no igapó, entre troncos submersos e cipós, sobre água escura e parada",
     "pescaT": "Pesca de mergulho noturna",
     "pescaD": "Sai depois do jantar, na canoa dos moradores. A técnica é deles: lanterna na água, mergulho de apneia, zagaia. Quem ensina é quem pesca ali todo dia, e o que vem do rio naquela noite vai para a mesa.",
-    "pescaNota": "Atividade paga diretamente à comunidade e conduzida por quem tem o direito de pescar dentro da Reserva Extrativista Tapajós-Arapiuns. Não é pesca esportiva.",
+    "pescaNota": "Atividade paga diretamente à comunidade e conduzida por quem tem o direito de pescar entre as comunidades ribeirinhas do Arapiuns. Não é pesca esportiva.",
     "figPesca": "A mesa da noite · peixe assado à luz de vela",
     "figPescaAlt": "Peixes grandes abertos e assados na brasa sobre folhas de bananeira, com rodelas de limão, postos numa esteira na areia à luz de velas",
     "respT": "Amazônia com responsabilidade",
@@ -765,9 +765,9 @@
         "medida": "equipe local"
       },
       {
-        "titulo": "Dentro de uma reserva extrativista",
-        "detalhe": "O Arapiuns corre dentro da RESEX Tapajós-Arapiuns, e o que se pesca ali segue o acordo de pesca da reserva.",
-        "medida": "RESEX Tapajós-Arapiuns"
+        "titulo": "Entre as comunidades do rio",
+        "detalhe": "O Arapiuns corre entre as comunidades ribeirinhas do Arapiuns, e o que se pesca ali segue o acordo de pesca.",
+        "medida": "comunidades do Arapiuns"
       },
       {
         "titulo": "A energia é solar",
@@ -813,7 +813,7 @@
     "v3D": "Alter do Chão recebe dezenas de milhares de pessoas na virada. Perto o bastante para chegar; longe o bastante para dormir ouvindo o rio.",
     "figLuau": "O luau · velas e fogo na areia",
     "figLuauAlt": "Praia à noite com fogueira acesa, fileira de velas na areia e varal de luzes entre as palmeiras, com um pequeno grupo reunido à beira do rio",
-    "figSol": "O pôr do sol sobre o Arapiuns",
+    "figSol": "O fim de tarde sobre o Arapiuns",
     "figSolAlt": "Sol se pondo atrás de nuvens baixas sobre a água do rio, emoldurado por galhos em silhueta",
     "comoT": "Como funciona",
     "c1T": "Chegada por Alter do Chão",
@@ -1012,8 +1012,8 @@
           },
           {
             "id": "porDoSolRio",
-            "leg": "Pôr do sol no rio",
-            "alt": "Pôr do sol alaranjado sobre o rio largo, com o sol tocando o horizonte e a copa escura de uma árvore emoldurando o alto do quadro"
+            "leg": "Fim de tarde no rio",
+            "alt": "Fim de tarde alaranjado sobre o rio largo, com o sol tocando o horizonte e a copa escura de uma árvore emoldurando o alto do quadro"
           },
           {
             "id": "praiaEspreguicadeira",
@@ -1092,7 +1092,7 @@
         "fotos": [
           {
             "id": "porDoSolGrupo",
-            "leg": "A hora do pôr do sol",
+            "leg": "A hora do fim de tarde",
             "alt": "Fileira de pessoas sentadas na beira da praia, de costas, vendo o sol baixar sobre o rio"
           },
           {

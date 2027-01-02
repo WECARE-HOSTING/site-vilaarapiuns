@@ -5,7 +5,7 @@ slug: mejor-epoca-para-visitar-alter-do-chao
 titulo: "Mejor época para visitar Alter do Chão: un calendario de playas mes a mes"
 tituloCurto: "Mejor época para visitar"
 descricao: "Cuándo aparecen y desaparecen las playas del Tapajós y del Arapiuns, mes a mes, y qué meses convienen para playas, bosque inundado, festivales o un río casi vacío."
-resposta: "Para las playas, venga entre agosto y enero, cuando los ríos bajan y emergen los bancos de arena blanca — octubre y noviembre son el punto máximo, con el agua en su nivel más bajo y la arena en su punto más ancho. De febrero a junio los ríos suben, las playas quedan bajo el agua, y el bosque se inunda en el igapó, que se puede recorrer en canoa. Julio es el giro, con las playas regresando."
+resposta: "Para las playas, venga entre agosto y enero, cuando los ríos bajan y emergen los bancos de arena clara — octubre y noviembre son el punto máximo, con el agua en su nivel más bajo y la arena en su punto más ancho. De febrero a junio los ríos suben, las playas quedan bajo el agua, y el bosque se inunda en el igapó, que se puede recorrer en canoa. Julio es el giro, con las playas regresando."
 data: 2026-08-28
 revisado: 2026-10-28
 imagem: banco-areia-gente

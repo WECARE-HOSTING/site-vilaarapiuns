@@ -5,7 +5,7 @@ slug: muecken-alter-do-chao
 titulo: "Gibt es Mücken in Alter do Chão? Die ehrliche Antwort"
 tituloCurto: "Mücken in Alter do Chão"
 descricao: "Warum es an den Klarwasserstränden des Tapajós und des Arapiuns fast keine Mücken gibt, wo Sie ihnen tatsächlich begegnen und was das für eine Amazonas-Reise bedeutet."
-resposta: "Deutlich weniger, als Sie erwarten. Die weißen Sandstrände von Alter do Chão und am Rio Arapiuns liegen an Klarwasserflüssen mit sandigem Grund und offenen, vom Wellengang bespülten Ufern — ein schlechter Nährboden für Mücken. Die Insekten, die man mit dem Amazonas verbindet, brüten in stillem, beschattetem Schwarzwasser und in schlammigen Überschwemmungsgebieten, nicht an diesen Stränden. Ihnen begegnen Sie auf einem Waldpfad in der Abenddämmerung, nicht beim Abendessen auf dem Sand."
+resposta: "Deutlich weniger, als Sie erwarten. Die Sandstrände am Fluss von Alter do Chão und am Rio Arapiuns liegen an Klarwasserflüssen mit sandigem Grund und offenen, vom Wellengang bespülten Ufern — ein schlechter Nährboden für Mücken. Die Insekten, die man mit dem Amazonas verbindet, brüten in stillem, beschattetem Schwarzwasser und in schlammigen Überschwemmungsgebieten, nicht an diesen Stränden. Ihnen begegnen Sie auf einem Waldpfad in der Abenddämmerung, nicht beim Abendessen auf dem Sand."
 data: 2026-08-27
 revisado: 2026-10-28
 imagem: agua-transparente

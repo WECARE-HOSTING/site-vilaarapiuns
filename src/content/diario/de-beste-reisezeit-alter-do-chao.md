@@ -5,7 +5,7 @@ slug: beste-reisezeit-alter-do-chao
 titulo: "Beste Reisezeit für Alter do Chão: der Monatskalender für die Strände"
 tituloCurto: "Beste Reisezeit"
 descricao: "Wann die Strände von Tapajós und Arapiuns Monat für Monat erscheinen und verschwinden – und welche Monate sich für Strände, überfluteten Wald, Feste oder einen menschenleeren Fluss eignen."
-resposta: "Für Strände kommen Sie zwischen August und Januar, wenn die Flüsse fallen und die weißen Sandbänke auftauchen — Oktober und November sind der Höhepunkt, mit dem niedrigsten Wasserstand und den breitesten Sandflächen. Von Februar bis Juni steigen die Flüsse, die Strände verschwinden unter Wasser, und der Wald flutet zum Igapó, durch den Sie paddeln können. Der Juli ist die Wende, mit zurückkehrenden Stränden."
+resposta: "Für Strände kommen Sie zwischen August und Januar, wenn die Flüsse fallen und die Sandbänke auftauchen — Oktober und November sind der Höhepunkt, mit dem niedrigsten Wasserstand und den breitesten Sandflächen. Von Februar bis Juni steigen die Flüsse, die Strände verschwinden unter Wasser, und der Wald flutet zum Igapó, durch den Sie paddeln können. Der Juli ist die Wende, mit zurückkehrenden Stränden."
 data: 2026-08-28
 revisado: 2026-10-28
 imagem: banco-areia-gente
