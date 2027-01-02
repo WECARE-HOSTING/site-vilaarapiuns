@@ -735,7 +735,7 @@
     "retiroT": "Retiros",
     "retiroD": "O pavilhão de palha comporta o grupo inteiro sentado em roda, e a prática começa antes do café. Depois do dia ficam o redário entre as árvores, a praia e o rio, e nenhum horário de terceiro para respeitar. Retiros de yoga, de meditação e de formação já aconteceram aqui com a Villa fechada.",
     "figRetiro": "A roda no pavilhão · a Villa fechada para um grupo",
-    "figRetiroAlt": "Roda de cerca de vinte pessoas sentadas em tapetes no piso de madeira do pavilhão de palha, voltadas para um facilitador em pé, com a mata visível pelos vãos abertos",
+    "figRetiroAlt": "Roda de umas vinte pessoas sentadas em tapetes no piso de madeira do pavilhão de palha, voltadas para um facilitador em pé, com a mata visível pelos vãos abertos",
     "corpT": "Empresas",
     "corpD": "Espaço coberto para o time reunido, mesa comprida para trabalhar e o dia inteiro de atividade fora dela: trilha, canoa, farinhada com as comunidades. A equipe chega junta e não divide a Villa com outro grupo.",
     "corpConexao": "Sobre sinal, o combinado é claro. Há Starlink no local com energia solar estável, e ele sustenta o time inteiro em reunião on-line ao mesmo tempo. O que esta viagem entrega não é escritório com vista: é o time no mesmo lugar, sem tela no meio — que costuma ser exatamente o motivo de trazer gente para cá.",
@@ -747,7 +747,7 @@
     "figAvesAlt": "Quatro pessoas dentro de uma canoa de madeira no igapó, entre troncos submersos e cipós, sobre água escura e parada",
     "pescaT": "Pesca de mergulho noturna",
     "pescaD": "Sai depois do jantar, na canoa dos moradores. A técnica é deles: lanterna na água, mergulho de apneia, zagaia. Quem ensina é quem pesca ali todo dia, e o que vem do rio naquela noite vai para a mesa.",
-    "pescaNota": "Atividade paga diretamente à comunidade e conduzida por quem tem o direito de pescar dentro da Reserva Extrativista Tapajós-Arapiuns. Não é pesca esportiva.",
+    "pescaNota": "Atividade paga diretamente à comunidade e conduzida por quem tem o direito de pescar entre as comunidades ribeirinhas do Arapiuns. Não é pesca esportiva.",
     "figPesca": "A mesa da noite · peixe assado à luz de vela",
     "figPescaAlt": "Peixes grandes abertos e assados na brasa sobre folhas de bananeira, com rodelas de limão, postos numa esteira na areia à luz de velas",
     "respT": "Amazônia com responsabilidade",
@@ -765,9 +765,9 @@
         "medida": "equipe local"
       },
       {
-        "titulo": "Dentro de uma reserva extrativista",
-        "detalhe": "O Arapiuns corre dentro da RESEX Tapajós-Arapiuns, e o que se pesca ali segue o acordo de pesca da reserva.",
-        "medida": "RESEX Tapajós-Arapiuns"
+        "titulo": "Entre as comunidades do rio",
+        "detalhe": "O Arapiuns corre entre as comunidades ribeirinhas do Arapiuns, e o que se pesca ali segue o acordo de pesca.",
+        "medida": "comunidades do Arapiuns"
       },
       {
         "titulo": "A energia é solar",

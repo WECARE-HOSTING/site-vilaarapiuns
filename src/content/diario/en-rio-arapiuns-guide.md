@@ -4,9 +4,9 @@ grupo: arapiuns-guia
 slug: rio-arapiuns-guide
 titulo: "Rio Arapiuns: the guide from someone who lives on it"
 tituloCurto: "Rio Arapiuns Guide"
-tituloSeo: "Arapiuns River Guide | River Beaches near Alter do Chão | Villa Arapiuns"
+tituloSeo: "Arapiuns River Guide | River Beaches, 1h30 from Alter do Chão | Villa Arapiuns"
 descricao: "When to go, how to get there from Alter do Chão and where to stay on the Arapiuns River, the Amazon's clear-water river with river beaches. A local guide from Villa Arapiuns."
-resposta: "The Rio Arapiuns is a clearwater tributary of the Tapajós, in western Pará, 1.5 hours from Alter do Chão. It runs entirely inside the Tapajós-Arapiuns Extractive Reserve, and it's where you find the river beaches and clear water the Amazon rarely shows. From August to January the river drops and the beaches emerge; from February to June it floods and the landscape becomes flooded forest."
+resposta: "The Rio Arapiuns is a clearwater tributary of the Tapajós, in western Pará, 1.5 hours from Alter do Chão. It runs entirely among the riverside communities of the Arapiuns, and it's where you find the river beaches and clear water the Amazon rarely shows. From August to January the river drops and the beaches emerge; from February to June it floods and the landscape becomes flooded forest."
 data: 2026-08-26
 revisado: 2026-10-28
 imagem: banco-areia
@@ -15,20 +15,20 @@ legenda: "Sandbank on the Arapiuns · dry season"
 destino: lodge
 duvidas:
   - q: "Where is the Rio Arapiuns?"
-    a: "In western Pará, in the municipality of Santarém. It flows down from the north and meets the Tapajós near Alter do Chão, which is where visitors start from — 1.5 hours."
+    a: "In western Pará, in the municipality of Santarém. It flows down from the north and meets the Tapajós in the Alter do Chão area, the starting point for visitors to the Arapiuns."
   - q: "Is the Arapiuns a blackwater or clearwater river?"
-    a: "Clearwater. That's why you can see the riverbed and the sand is white: the Arapiuns carries neither the sediment of the Amazon River nor the dark tannin of the Rio Negro."
+    a: "Clearwater. That's why you can see the riverbed and the sand is fine: the Arapiuns carries neither the sediment of the Amazon River nor the dark tannin of the Rio Negro."
   - q: "Can you visit the Arapiuns in a day trip from Alter do Chão?"
     a: "You can, and a lot of people do — but that's 3 hours of travel just for the round trip. To see the beaches, the communities, and the igapó without rushing, one night is the honest minimum; three or four nights is when the trip starts to be worth the travel time."
-  - q: "Do you need authorization to enter the reserve?"
-    a: "Visitors don't need to get authorization on their own. The RESEX is a sustainable-use reserve, home to riverside communities, and tourism happens with them — whoever organizes the visit handles the logistics."
+  - q: "Do you need authorization to visit the communities?"
+    a: "Visitors don't need to get authorization on their own. The territory is home to riverside communities, and tourism happens with them — whoever organizes the visit handles the logistics."
 ---
 
 Almost everyone who arrives in Alter do Chão hears about the Arapiuns by the second day. It's always the same line: "there's a river nearby with even better beaches." The line is true and explains little. This is the long version.
 
 ## What the Arapiuns is
 
-The Arapiuns is a clearwater river that rises in northern Pará and flows into the Tapajós near Alter do Chão. From its mouth to the communities further in, it runs through a stretch of protected land: the **Tapajós-Arapiuns Extractive Reserve**, created as a sustainable-use reserve — meaning, inhabited. The people who live there have the right to use the territory, and that's what makes tourism on the Arapiuns different from tourism in a national park. You don't visit an empty place; you visit a place where people live who decide how it's used.
+The Arapiuns is a clearwater river that rises in northern Pará and flows into the Tapajós in the Alter do Chão area. From its mouth to the communities further in, it runs through a stretch of protected land: the **riverside communities of the Arapiuns**, an inhabited territory. The people who live there have the right to use the territory, and that's what makes tourism on the Arapiuns different from tourism in a national park. You don't visit an empty place; you visit a place where people live who decide how it's used.
 
 The first difference you see is the water. The Amazon River is muddy because it carries sediment from the Andes. The Rio Negro is dark because it carries tannin from decomposing vegetation. The Arapiuns is neither: it's **clear water**, with a sandy bottom. You can see your own feet at waist depth.
 
@@ -56,7 +56,7 @@ Names you'll hear, and what they actually are:
 
 **Comunidade Coroca.** Where you see the turtle conservation work and local crafts.
 
-**Ponta Grande and Ponta do Toronó.** Beaches. Ponta Grande is where the late afternoon happens.
+**Ponta Grande and Ponta do Toronó.** Beaches. Ponta Grande is a good place to be in the late afternoon.
 
 **Canal do Jari.** The narrow channel, forest on both sides.
 

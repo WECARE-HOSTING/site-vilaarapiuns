@@ -17,7 +17,7 @@ duvidas:
   - q: "¿A qué aeropuerto se vuela para llegar a Alter do Chão?"
     a: "A Santarém — Aeropuerto Maestro Wilson Fonseca, código STM. Está a unos 33 km de Alter do Chão, aproximadamente 40 minutos en auto."
   - q: "¿Cuánto se tarda de Alter do Chão al Arapiuns?"
-    a: "Cerca de una hora y media desde Alter do Chão hasta Villa Arapiuns, río arriba."
+    a: "Una hora y media desde Alter do Chão hasta Villa Arapiuns, río arriba."
   - q: "¿Puedo hacer Alter do Chão en un viaje de dos noches?"
     a: "Se puede, pero pasará la mayor parte del tiempo viajando. Llegar de São Paulo al Arapiuns toma un día completo en cada dirección. Por eso pedimos un mínimo de tres a cuatro noches — con menos, el viaje se come la estadía."
   - q: "¿Necesito la vacuna contra la fiebre amarilla?"
@@ -30,7 +30,7 @@ Nadie llega al Rio Arapiuns por accidente. El viaje tiene cuatro etapas y cada u
 
 Santarém está en el punto donde el Tapajós se encuentra con el Amazonas, y el código de su aeropuerto es **STM** — Maestro Wilson Fonseca. Es la única forma razonable de llegar.
 
-**Hay vuelos directos** desde **Manaus** (cerca de 1h10–1h45), **Belém** (cerca de 1h25, con servicio diario frecuente) y **Brasília** (cerca de 2h35, LATAM).
+**Hay vuelos directos** desde **Manaus** (aproximadamente 1h10–1h45), **Belém** (aproximadamente 1h25, con servicio diario frecuente) y **Brasília** (aproximadamente 2h35, LATAM).
 
 **Desde São Paulo (GRU)** no hay vuelo directo. Hay que hacer conexión, casi siempre por Brasília. Las mejores rutas llegan a unas **4h15 en total**; las rutinarias se extienden bastante más allá de eso, y un itinerario mal elegido puede dejarlo en diez horas. Las tarifas de ida y vuelta han rondado los **R$ 1.200–2.000**, con las ventanas más baratas bastante antes de la fecha de salida — reservar con unas seis semanas de anticipación ha sido históricamente el punto óptimo.
 
@@ -42,13 +42,13 @@ Una nota práctica: procure aterrizar en Santarém **antes de media tarde**. La 
 
 Unos **33 km**, aproximadamente **40 minutos** por carretera. Hay taxis y traslados esperando en el aeropuerto; si alguien lo recibe, este es el tramo que organiza su anfitrión.
 
-Alter do Chão es un pueblo a orillas de una laguna de agua dulce, con el banco de arena llamado Ilha do Amor en medio de ella. La prensa británica lo llamó en algún momento una laguna de agua dulce del Amazonas, y el nombre quedó. Es realmente bonito y, en los meses secos, realmente concurrido.
+Alter do Chão es un pueblo a orillas de una laguna de agua dulce, con el banco de arena llamado Ilha do Amor en medio de ella. Es realmente bonito y, en los meses secos, realmente concurrido.
 
 Si su destino es el propio Alter do Chão, ya llegó. Si es el Arapiuns, está en el puerto.
 
 ## Etapa 3 — De Alter do Chão al Arapiuns
 
-Desde Alter do Chão son **cerca de 1h30**, río arriba, hasta Villa Arapiuns. Se deja el Tapajós, se entra en el Arapiuns, y el agua va cambiando de carácter en el camino: más clara, más tranquila, con bancos de arena clara apareciendo a ambos lados.
+Desde Alter do Chão son **aproximadamente 1h30**, río arriba, hasta Villa Arapiuns. Se deja el Tapajós, se entra en el Arapiuns, y el agua va cambiando de carácter en el camino: más clara, más tranquila, con bancos de arena clara apareciendo a ambos lados.
 
 Hay dos cosas que la gente suele calcular mal aquí.
 
@@ -72,7 +72,7 @@ El sol es el verdadero riesgo, no la fauna: está cerca del Ecuador, sobre arena
 
 Repelente para las caminatas por el bosque al final de la tarde — aunque la playa en sí no tiene mosquitos, algo que sorprende tanto a la gente que le dedicamos un texto aparte.
 
-Efectivo en reales. Algunas actividades comunitarias se pagan directamente a las familias que las organizan, y no hay máquina de tarjeta en medio de una reserva.
+Efectivo en reales. Algunas actividades comunitarias se pagan directamente a las familias que las organizan, y no hay máquina de tarjeta en medio del río.
 
 Una bolsa impermeable. Vea la etapa 3.
 

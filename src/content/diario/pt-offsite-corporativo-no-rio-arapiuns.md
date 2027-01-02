@@ -35,7 +35,7 @@ Esta página responde as três — inclusive nas partes que podem nos tirar da s
 
 ## O que é o lugar
 
-Treze bangalôs na margem do Rio Arapiuns, no Pará, dentro da Reserva Extrativista Tapajós-Arapiuns — a uma hora e meia de Alter do Chão. Até vinte e seis pessoas. Madeira elevada, telhado de palha, energia solar, equipe que mora aqui.
+Treze bangalôs na margem do Rio Arapiuns, no Pará, entre as comunidades ribeirinhas do Arapiuns — a uma hora e meia de Alter do Chão. Até vinte e seis pessoas. Madeira elevada, telhado de palha, energia solar, equipe que mora aqui.
 
 Em uso exclusivo, ninguém fora do seu time fica no local nessas datas. É a diferença entre um offsite e uma viagem de incentivo dividindo o café da manhã com hóspedes desconhecidos.
 

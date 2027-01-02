@@ -5,7 +5,7 @@ slug: retreat-am-rio-arapiuns
 titulo: "Ihr Retreat am Rio Arapiuns"
 tituloCurto: "Ihr Retreat"
 descricao: "Ein Retreat-Ort für die gesamte Anlage im brasilianischen Amazonasgebiet: dreizehn Bangalôs, ein überdachter Pavillon, eine Shala de Yoga und ein privater Süßwasserstrand, für Gruppen ab fünfzehn Gästen."
-resposta: "Ab fünfzehn Gästen übernimmt Villa Arapiuns als Ort für eine einzige Gruppe: dreizehn Bangalôs für bis zu sechsundzwanzig Personen, ein überdachter Palmpavillon, eine Shala de Yoga, ein Hängemattenhain und ein privater Sandstrand am Fluss am Rio Arapiuns, anderthalb Stunden von Alter do Chão entfernt. Solarenergie und ein lokales Team. Die Preise richten sich nach Gruppengröße und Nächten, und die Hochwassermonate von Februar bis Juni sind am ruhigsten und am besten verfügbar."
+resposta: "Ab fünfzehn Gästen übernimmt Villa Arapiuns als Ort für eine einzige Gruppe: dreizehn Bangalôs für bis zu sechsundzwanzig Personen, ein überdachter Palmpavillon, eine Shala de Yoga, ein Hängemattenhain und ein privater Sandstrand am Rio Arapiuns, anderthalb Stunden von Alter do Chão entfernt. Solarenergie und ein lokales Team. Die Preise richten sich nach Gruppengröße und Nächten, und die Hochwassermonate von Februar bis Juni sind am ruhigsten und am besten verfügbar."
 data: 2026-08-31
 imagem: shala-cheia
 imagemAlt: "Etwa ein Dutzend Menschen stehen auf Matten entlang einer Holzterrasse unter einem langen, mit Palmblättern gedeckten Dach, die Hände vor der Brust zusammengelegt, darüber Solarpaneele auf dem Dachfirst"
@@ -34,7 +34,7 @@ Diese Seite richtet sich an Sie und nicht an Urlauber, deshalb ist sie so schlic
 
 ## Was dieser Ort ist
 
-Dreizehn Bangalôs am Ufer des Rio Arapiuns, in Pará, Brasilien — anderthalb Stunden von Alter do Chão, innerhalb des Tapajós-Arapiuns-Extraktivreservats. Bis zu sechsundzwanzig Gäste. Tapajônische Architektur: erhöhte Holzkonstruktion, Palmdächer, Mahagonitüren mit radialer Intarsienarbeit, handgewebte Textilien.
+Dreizehn Bangalôs am Ufer des Rio Arapiuns, in Pará, Brasilien — anderthalb Stunden von Alter do Chão, bei den Flussgemeinden des Arapiuns. Bis zu sechsundzwanzig Gäste. Tapajônische Architektur: erhöhte Holzkonstruktion, Palmdächer, Mahagonitüren mit radialer Intarsienarbeit, handgewebte Textilien.
 
 **Ab fünfzehn Gästen läuft die Anlage exklusiv.** Für diese Termine ist niemand außerhalb Ihrer Gruppe vor Ort.
 

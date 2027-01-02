@@ -4,8 +4,8 @@ grupo: tbc
 slug: turismo-comunitario
 titulo: "Qué es el turismo de base comunitaria — y cómo funciona en la práctica"
 tituloCurto: "Turismo de base comunitaria"
-descricao: "El turismo de base comunitaria no es turismo con visita a la comunidad. Es turismo en el que quien vive allí decide, conduce y recibe. Cómo funciona esto dentro de una reserva extractivista en el río Arapiuns."
-resposta: "El turismo de base comunitaria es el modelo en que los habitantes del territorio conducen la operación y se quedan con los ingresos, en vez de ser paisaje o mano de obra de un negocio externo. En el río Arapiuns esto ocurre dentro de la Reserva Extractivista Tapajós-Arapiuns, donde las comunidades tienen el derecho de uso del territorio: los guías, la cocina y los talleres son de quienes viven allí, y las actividades se pagan directamente a las familias que las conducen."
+descricao: "El turismo de base comunitaria no es turismo con visita a la comunidad. Es turismo en el que quien vive allí decide, conduce y recibe. Cómo funciona esto en el territorio de las comunidades en el río Arapiuns."
+resposta: "El turismo de base comunitaria es el modelo en que los habitantes del territorio conducen la operación y se quedan con los ingresos, en vez de ser paisaje o mano de obra de un negocio externo. En el río Arapiuns esto ocurre entre las comunidades ribereñas del Arapiuns, donde las comunidades tienen el derecho de uso del territorio: los guías, la cocina y los talleres son de quienes viven allí, y las actividades se pagan directamente a las familias que las conducen."
 data: 2026-08-30
 revisado: 2026-10-28
 imagem: farinhada
@@ -15,12 +15,12 @@ destino: experiences
 duvidas:
   - q: "¿Cuál es la diferencia entre el turismo de base comunitaria y el ecoturismo?"
     a: "El ecoturismo tiene que ver con el impacto ambiental del viaje. El turismo de base comunitaria tiene que ver con quién manda y quién recibe. Una posada puede ser impecable desde el punto de vista ambiental y aun así tratar a la comunidad vecina como escenario."
-  - q: "¿Qué es una reserva extractivista?"
-    a: "Una unidad de conservación de uso sostenible, creada para ser habitada: las poblaciones tradicionales que ya vivían allí pasan a tener derecho reconocido de uso del territorio, con reglas de manejo acordadas colectivamente. La RESEX Tapajós-Arapiuns es una de ellas."
+  - q: "¿Qué cambia cuando las comunidades tienen el uso del territorio?"
+    a: "Una unidad de conservación de uso sostenible, creada para ser habitada: las poblaciones tradicionales que ya vivían allí pasan a tener derecho reconocido de uso del territorio, con reglas de manejo acordadas colectivamente. Las comunidades del Arapiuns viven en ese territorio."
   - q: "¿Cómo sé si un lugar es de base comunitaria de verdad?"
     a: "Pregunte tres cosas: quién conduce las actividades, a quién va el dinero de ellas, y quién decide qué entra en la oferta. Si las tres respuestas apuntan hacia fuera del territorio, es turismo en la comunidad, no turismo de la comunidad."
   - q: "¿Necesito llevar dinero en efectivo?"
-    a: "Sí, para las actividades conducidas por las comunidades: se pagan directamente a las familias, y no hay terminal de pago en medio de una reserva. Acuerde los valores antes de salir."
+    a: "Sí, para las actividades conducidas por las comunidades: se pagan directamente a las familias, y no hay terminal de pago en medio del río. Acuerde los valores antes de salir."
   - q: "¿Villa Arapiuns ofrece ayahuasca o trabajo con plantas de poder?"
     a: "No. No lo ofrecemos, no lo intermediamos y no es eso lo que hacemos. Villa Arapiuns es un lugar de inmersión en la naturaleza y en la cultura ribereña — cuando hablamos de retiro, hablamos de bienestar, silencio y reconexión."
 ---
@@ -35,11 +35,11 @@ Turismo de base comunitaria invierte tres cosas: **quién conduce**, **quién re
 
 No es una cuestión de simpatía — es una cuestión de estructura. Se puede ser ambientalmente ejemplar y socialmente extractivo al mismo tiempo: energía solar, residuo cero, y la comunidad vecina reducida a paisaje al final del día. La pregunta del turismo de base comunitaria no es cuál es la huella del viaje. Es de quién es el negocio.
 
-## Lo que la reserva extractivista cambia
+## Lo que cambia el derecho de uso de las comunidades
 
-El Arapiuns corre dentro de la **Reserva Extractivista Tapajós-Arapiuns**, y esto no es un detalle burocrático — es el cimiento jurídico de todo lo demás.
+El Arapiuns corre entre las **comunidades ribereñas del Arapiuns**, y esto no es un detalle burocrático — es el cimiento jurídico de todo lo demás.
 
-Reserva extractivista es una unidad de conservación de **uso sostenible**, y la palabra decisiva es *uso*. A diferencia de un parque nacional, fue creada para ser habitada: las poblaciones tradicionales que ya vivían allí tienen derecho reconocido de uso del territorio, con reglas de manejo acordadas entre ellas.
+El territorio de las comunidades está habitado, y la palabra decisiva es *uso*. A diferencia de un parque nacional, está habitado: las poblaciones tradicionales que ya vivían allí tienen derecho reconocido de uso del territorio, con reglas de manejo acordadas entre ellas.
 
 Dos consecuencias prácticas.
 

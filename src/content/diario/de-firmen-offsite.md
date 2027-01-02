@@ -35,7 +35,7 @@ Diese Seite beantwortet alle drei — auch in den Teilen, die uns von Ihrer List
 
 ## Was der Ort ist
 
-Dreizehn Bangalôs am Ufer des Rio Arapiuns im Bundesstaat Pará, innerhalb des Extraktivreservats Tapajós-Arapiuns — anderthalb Stunden von Alter do Chão. Bis zu sechsundzwanzig Personen. Aufgeständertes Holz, Palmdächer, Solarenergie und ein Team, das hier lebt.
+Dreizehn Bangalôs am Ufer des Rio Arapiuns im Bundesstaat Pará, bei den Flussgemeinden des Arapiuns — anderthalb Stunden von Alter do Chão. Bis zu sechsundzwanzig Personen. Aufgeständertes Holz, Palmdächer, Solarenergie und ein Team, das hier lebt.
 
 Bei Exklusivnutzung ist an diesen Terminen niemand außerhalb Ihres Teams vor Ort. Das ist der Unterschied zwischen einem Offsite und einer Incentive-Reise, bei der man das Frühstück mit Fremden teilt.
 

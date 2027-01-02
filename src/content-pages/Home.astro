@@ -101,7 +101,7 @@ const momentos = [
 const travessia = [
   { n: '01', titulo: t('home.etapa1T'), detalhe: t('home.etapa1D'), medida: 'Santarém · PA' },
   { n: '02', titulo: t('home.etapa2T'), detalhe: t('home.etapa2D'), medida: 'Alter do Chão' },
-  { n: '03', titulo: t('home.etapa3T'), detalhe: t('home.etapa3D'), medida: t('home.tiraMedidaBarco').replace('{min}', String(SITE.location.boatMinutes)), incluso: false }, // 11/10/2026: o site não afirma barco incluso
+  { n: '03', titulo: t('home.etapa3T'), detalhe: t('home.etapa3D'), medida: t('home.tiraMedidaBarco').replace('{min}', String(SITE.location.boatMinutes)), incluso: false }, // 11/10/2026: o site não afirma traslado incluso
 ];
 /* A ordem é deliberada, e o critério é quanto cada foto aguenta tipo branco
    por cima — não qual é a mais bonita solta.
@@ -154,7 +154,7 @@ const heroPaisagem = useList(locale)<{ alt: string }>('home.heroPaisagem')
    TERCEIRA RODADA (20/08/2026). A seção "A casa" tinha UMA foto, `gal5.jpg`,
    legendada "Bangalô · porta de mogno, marchetaria radial". A foto é um hóspede
    sentado numa canoa em campo de vitórias-régias: não há porta, não há mogno,
-   não há bangalô. O cliente viu e disse "tem uma foto de um cara no barco e tá
+   não há bangalô. O cliente viu e disse "tem uma foto de um cara na travessia e tá
    dizendo bangalô — tem que trocar essa foto, ou melhor, deixar um carrossel de
    fotos somente das acomodações, umas 10".
 

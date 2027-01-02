@@ -747,7 +747,7 @@
     "figAvesAlt": "Vier Menschen in einem Holzkanu im überfluteten Wald, zwischen versunkenen Stämmen und Lianen, auf dunklem stillem Wasser",
     "pescaT": "Nächtliches Tauchfischen",
     "pescaD": "Es geht nach dem Abendessen los, im Kanu der Bewohner. Die Technik ist ihre: Lampe im Wasser, Apnoetauchen, Handharpune. Wer es zeigt, fischt dort jeden Tag — und was der Fluss in dieser Nacht gibt, kommt auf den Tisch.",
-    "pescaNota": "Direkt an die Gemeinde bezahlt und geführt von Menschen mit dem Recht, innerhalb des Extraktivreservats Tapajós-Arapiuns zu fischen. Kein Sportfischen.",
+    "pescaNota": "Direkt an die Gemeinde bezahlt und geführt von Menschen mit dem Recht, bei den Flussgemeinden des Arapiuns zu fischen. Kein Sportfischen.",
     "figPesca": "Der Tisch der Nacht · gegrillter Fisch bei Kerzenlicht",
     "figPescaAlt": "Große, aufgeschnittene Fische, über Glut auf Bananenblättern gegrillt, mit Limettenscheiben, auf einer Matte im Sand bei Kerzenlicht",
     "respT": "Amazonien, verantwortlich",
@@ -765,9 +765,9 @@
         "medida": "lokale Mannschaft"
       },
       {
-        "titulo": "Innerhalb eines Extraktivreservats",
-        "detalhe": "Der Arapiuns verläuft im Extraktivreservat Tapajós-Arapiuns, und was dort gefischt wird, folgt dem Fischereiabkommen des Reservats.",
-        "medida": "Reservat Tapajós-Arapiuns"
+        "titulo": "Innerhalb eines Gemeindegebiets",
+        "detalhe": "Der Arapiuns verläuft im Gemeindegebiet Tapajós-Arapiuns, und was dort gefischt wird, folgt dem Fischereiabkommen.",
+        "medida": "Gemeinden des Arapiuns"
       },
       {
         "titulo": "Der Strom ist Solarstrom",
@@ -1134,7 +1134,7 @@
     "intro": "Auf dieser Seite haben wir noch keine Bewertungen veröffentlicht.",
     "corpo": "Wir zeigen lieber weder Note noch Erfahrungsbericht, wenn wir die Quelle nicht belegen können. Sobald es diese Seite gibt, wird sie überprüfbare Bewertungen enthalten, mit Herkunft und Datum. Bis dahin ist der direkteste Weg, mit denen zu sprechen, die Sie empfangen: Fragen Sie über WhatsApp, und wir erklären Ihnen, wie es funktioniert — ohne Verkaufsskript.",
     "ctaVerPousada": "Die Lodge ansehen",
-    "figPraia": "Der Strand der Villa · Später Nachmittag",
+    "figPraia": "Der Strand der Villa · später Nachmittag",
     "reviewsCount": "Bewertungen"
   },
   "reservar": {

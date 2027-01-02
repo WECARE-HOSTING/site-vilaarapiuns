@@ -34,7 +34,7 @@ Esta página é para você, não para quem está de férias, então ela é escri
 
 ## O que é o lugar
 
-Treze bangalôs na margem do Rio Arapiuns, no Pará — a uma hora e meia de Alter do Chão, dentro da Reserva Extrativista Tapajós-Arapiuns. Até vinte e seis pessoas. Arquitetura tapajônica: madeira elevada, telhado de palha, portas de mogno com marchetaria radial, tecidos artesanais.
+Treze bangalôs na margem do Rio Arapiuns, no Pará — a uma hora e meia de Alter do Chão, entre as comunidades ribeirinhas do Arapiuns. Até vinte e seis pessoas. Arquitetura tapajônica: madeira elevada, telhado de palha, portas de mogno com marchetaria radial, tecidos artesanais.
 
 **A partir de quinze pessoas, a propriedade funciona em exclusividade.** Nessas datas, ninguém fora do seu grupo fica no local.
 

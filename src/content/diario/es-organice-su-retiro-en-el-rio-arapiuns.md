@@ -34,7 +34,7 @@ Esta página está escrita para usted, no para un turista de vacaciones, así qu
 
 ## Qué es este lugar
 
-Trece bangalôs a orillas del Río Arapiuns, en Pará, Brasil — a una hora y media, río arriba desde Alter do Chão, dentro de la Reserva Extractivista Tapajós-Arapiuns. Hasta veintiséis huéspedes. Arquitetura tapajônica: madera elevada sobre palafitas, techo de palma, puertas de caoba con marquetería radial, textiles tejidos a mano.
+Trece bangalôs a orillas del Río Arapiuns, en Pará, Brasil — a una hora y media, río arriba desde Alter do Chão, entre las comunidades ribereñas del Arapiuns. Hasta veintiséis huéspedes. Arquitetura tapajônica: madera elevada sobre palafitas, techo de palma, puertas de caoba con marquetería radial, textiles tejidos a mano.
 
 **A partir de quince huéspedes, la propiedad funciona en exclusividad.** Para esas fechas, nadie fuera de su grupo está en el lugar.
 

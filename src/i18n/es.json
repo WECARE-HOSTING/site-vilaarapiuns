@@ -300,7 +300,7 @@
       {
         "id": "tucuxi",
         "legenda": "El delfín tucuxi",
-        "alt": "Delfín tucuxi saltando en la superficie del río, cerca de la Villa"
+        "alt": "Delfín tucuxi saltando en la superficie del río, junto a la Villa"
       },
       {
         "id": "urucum",
@@ -747,7 +747,7 @@
     "figAvesAlt": "Cuatro personas dentro de una canoa de madera en el igapó, entre troncos sumergidos y lianas, sobre agua oscura y quieta",
     "pescaT": "Pesca a pulmón nocturna",
     "pescaD": "Sale después de la cena, en la canoa de los habitantes. La técnica es suya: linterna en el agua, buceo a pulmón, arpón de mano. Quien enseña es quien pesca allí todos los días, y lo que da el río esa noche va a la mesa.",
-    "pescaNota": "Actividad pagada directamente a la comunidad y conducida por quienes tienen derecho a pescar dentro de la Reserva Extractivista Tapajós-Arapiuns. No es pesca deportiva.",
+    "pescaNota": "Actividad pagada directamente a la comunidad y conducida por quienes tienen derecho a pescar entre las comunidades ribereñas del Arapiuns. No es pesca deportiva.",
     "figPesca": "La mesa de la noche · pescado asado a la luz de las velas",
     "figPescaAlt": "Pescados grandes abiertos y asados a la brasa sobre hojas de plátano, con rodajas de limón, servidos en una estera en la arena a la luz de las velas",
     "respT": "Amazonía con responsabilidad",
@@ -765,9 +765,9 @@
         "medida": "equipo local"
       },
       {
-        "titulo": "Dentro de una reserva extractivista",
-        "detalhe": "El Arapiuns corre dentro de la Reserva Extractivista Tapajós-Arapiuns, y lo que se pesca allí sigue el acuerdo de pesca de la reserva.",
-        "medida": "Reserva Tapajós-Arapiuns"
+        "titulo": "Entre las comunidades del río",
+        "detalhe": "El Arapiuns corre entre las comunidades ribereñas del Arapiuns, y lo que se pesca allí sigue el acuerdo de pesca.",
+        "medida": "Comunidades del Arapiuns"
       },
       {
         "titulo": "La energía es solar",
@@ -876,7 +876,7 @@
     "programaD": "La programación de la semana está en preparación. En la Villa ya existen la playa de agua dulce, la canoa en el igapó, el sendero de la Samaúma con la comunidad de Atodi y el stand-up en el igarapé de buritíes. Lo que entra en su estadía lo acordamos por WhatsApp. No hacer nada también vale.",
     "figMesa": "Desayuno en la terraza del comedor",
     "figMesaAlt": "Mesa de madera puesta para el desayuno con torta, frutas, jugo rojo y tazas, en una terraza abierta a la selva",
-    "figSup": "Stand-up en el río, cerca de la orilla",
+    "figSup": "Stand-up en el río, junto a la orilla",
     "figSupAlt": "Una mujer de pie sobre una tabla de stand-up, remando en agua quieta, con la selva cerrada en la orilla",
     "avisoT": "Antes de reservar",
     "avisoD": "El Detox de Año Nuevo no es un programa médico ni terapéutico. Es una semana de descanso con la comida de la región. La Villa está lejos de la ciudad y no tiene estructura médica en el lugar. Si tiene alguna condición de salud o restricción alimentaria, cuéntenos por WhatsApp antes de reservar.",

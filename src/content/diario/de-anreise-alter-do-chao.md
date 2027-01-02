@@ -43,7 +43,7 @@ Ein praktischer Hinweis: Planen Sie die Landung in Santarém **vor dem frühen N
 
 Etwa **33 km**, rund **40 Minuten** mit dem Auto. Taxis und Transfers warten am Flughafen; wenn Sie abgeholt werden, organisiert Ihr Gastgeber diese Etappe.
 
-Alter do Chão ist ein Dorf an einer Süßwasserlagune, in deren Mitte die Sandbank Ilha do Amor liegt. Die britische Presse nannte es einmal eine Süßwasserlagune im Amazonasgebiet, und der Name blieb hängen. Es ist wirklich schön — und in den trockenen Monaten wirklich voll.
+Alter do Chão ist ein Dorf an einer Süßwasserlagune, in deren Mitte die Sandbank Ilha do Amor liegt. Es ist wirklich schön — und in den trockenen Monaten wirklich voll.
 
 Wenn Alter do Chão selbst Ihr Ziel ist, sind Sie angekommen. Wenn es der Arapiuns ist, sind Sie am Hafen.
 
@@ -73,7 +73,7 @@ Sonne ist die eigentliche Gefahr, nicht die Tierwelt: Sie sind nah am Äquator, 
 
 Insektenschutz für Waldspaziergänge in der Dämmerung — am Strand selbst gibt es allerdings so gut wie keine Mücken, was viele so überrascht, dass wir eigens darüber geschrieben haben.
 
-Bargeld in Reais. Manche Aktivitäten in der Gemeinde werden direkt an die Familien bezahlt, die sie anbieten, und mitten im Reservat gibt es kein Kartenlesegerät.
+Bargeld in Reais. Manche Aktivitäten in der Gemeinde werden direkt an die Familien bezahlt, die sie anbieten, und mitten am Fluss gibt es kein Kartenlesegerät.
 
 Eine trockene Tasche. Siehe Etappe 3.
 

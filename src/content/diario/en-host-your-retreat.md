@@ -36,7 +36,7 @@ This page is for you rather than for a holidaymaker, so it is written as plainly
 
 ## What the place is
 
-Thirteen bungalows on the bank of the Rio Arapiuns, in Pará, Brazil — an hour and a half from Alter do Chão, inside the Tapajós-Arapiuns Extractive Reserve. Up to twenty-six guests. Tapajônica architecture: raised timber, palm roofing, mahogany doors with radial marquetry, hand-woven textiles.
+Thirteen bungalows on the bank of the Rio Arapiuns, in Pará, Brazil — an hour and a half from Alter do Chão, among the riverside communities of the Arapiuns. Up to twenty-six guests. Tapajônica architecture: raised timber, palm roofing, mahogany doors with radial marquetry, hand-woven textiles.
 
 **From fifteen guests the property runs in exclusivity.** For those dates, nobody outside your group is on site.
 

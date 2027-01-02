@@ -4,7 +4,7 @@ grupo: tapajos-rio-negro
 slug: tapajos-ou-rio-negro-qual-amazonia
 titulo: "Tapajós ou Rio Negro: qual Amazônia você deve escolher?"
 tituloCurto: "Tapajós ou Rio Negro"
-descricao: "Quase todos os lodges de Amazônia no Brasil ficam no Rio Negro, junto a Manaus. O Tapajós é a outra opção, e os dois te dão viagens genuinamente diferentes. Uma comparação honesta."
+descricao: "Quase todos os lodges na Amazônia brasileira ficam no Rio Negro, com acesso por Manaus."
 resposta: "O Rio Negro, acessado a partir de Manaus, é água preta: rios escuros tingidos por tanino, o arquipélago inundado de Anavilhanas e a maior concentração de lodges de selva do Brasil. O Tapajós e seu afluente, o Arapiuns, acessados a partir de Santarém, são água clara: água transparente, praias fluviais largas e bem menos visitantes. Escolha o Rio Negro pela variedade de lodges e pela infraestrutura de passeios de vida selvagem; escolha o Tapajós pelas praias, pelo banho e pelo turismo de base comunitária."
 data: 2026-08-29
 imagem: hero3
@@ -13,7 +13,7 @@ legenda: "Caminhando com um guia local · a floresta é a mesma, os rios não"
 destino: lodge
 duvidas:
   - q: "Qual é melhor para uma primeira viagem à Amazônia?"
-    a: "Se a sua imagem da Amazônia envolve nadar e praias, o Tapajós. Se envolve expedições de barco saindo de um lodge conhecido com um programa de vida selvagem já estabelecido, o Rio Negro. Os dois são a Amazônia de verdade; nenhum dos dois é segunda opção."
+    a: "Se a sua imagem da Amazônia envolve nadar e praias, o Tapajós. Se envolve expedições pelo rio saindo de um lodge conhecido com um programa de vida selvagem já estabelecido, o Rio Negro. Os dois são a Amazônia de verdade; nenhum dos dois é segunda opção."
   - q: "O Tapajós é realmente parte da Amazônia?"
     a: "Sim. É um dos principais afluentes do Amazonas, e encontra o rio principal em Santarém. A floresta, as reservas e as comunidades ribeirinhas estão todas lá — é simplesmente um tipo de água diferente dos rios de água preta ao redor de Manaus."
   - q: "Dá para nadar nos dois?"
@@ -62,7 +62,7 @@ Quase tudo o mais sobre as duas viagens decorre desse mesmo fato.
 
 **Muito poucos outros visitantes.** Alter do Chão em si fica cheia na estação seca e no Ano Novo. O Arapiuns, uma hora e meia rio acima, não fica — a hospedagem em todo o rio se resume a pousadas comunitárias e um pequeno número de lodges.
 
-**Turismo de base comunitária como norma, não como diferencial.** A Reserva Extrativista Tapajós-Arapiuns é habitada, e os moradores detêm os direitos de uso. A farinhada, a tecelagem, as trilhas, a pescaria noturna — tudo isso é conduzido por quem mora ali, e é pago a eles.
+**Turismo de base comunitária como norma, não como diferencial.** As comunidades ribeirinhas do Arapiuns são habitadas, e os moradores detêm os direitos de uso. A farinhada, a tecelagem, as trilhas, a pescaria noturna — tudo isso é conduzido por quem mora ali, e é pago a eles.
 
 **Preços mais baixos em qualidade comparável**, principalmente porque a região tem menos reconhecimento, não menos a oferecer.
 
@@ -74,10 +74,10 @@ Escolha o **Rio Negro** se você quer uma viagem de lodge bem mapeada e focada e
 
 Escolha o **Tapajós/Arapiuns** se você quer nadar em água clara na praia, se é da multidão que você está fugindo, se você quer que o turismo seja conduzido por quem mora ali, ou se você está levando um grupo e quer o lugar inteiro só para vocês.
 
-E existe uma terceira resposta que ninguém oferece: **os dois**. Há voos diretos entre Manaus e Santarém, cerca de uma hora e dez minutos. Uma semana dividida entre água preta e água clara mostra mais do que a Amazônia realmente é do que duas semanas em qualquer um dos dois sozinho.
+E existe uma terceira resposta que ninguém oferece: **os dois**. Há voos diretos entre Manaus e Santarém, aproximadamente uma hora e dez minutos. Uma semana dividida entre água preta e água clara mostra mais do que a Amazônia realmente é do que duas semanas em qualquer um dos dois sozinho.
 
 ## Onde a gente entra
 
-A Villa Arapiuns tem treze bangalôs no Arapiuns, a uma hora e meia de Alter do Chão, dentro da reserva. Energia solar, operação conduzida pela comunidade, e a praia na frente. Uso exclusivo de toda a propriedade a partir de quinze hóspedes.
+A Villa Arapiuns tem treze bangalôs no Arapiuns, a uma hora e meia de Alter do Chão, entre as comunidades do rio. Energia solar, operação conduzida pela comunidade, e a praia na frente. Uso exclusivo de toda a propriedade a partir de quinze hóspedes.
 
 Se depois de ler isso o Rio Negro for a opção mais adequada para a sua viagem, vá — é um rio notável, e a gente prefere que você tenha as férias que você queria.
