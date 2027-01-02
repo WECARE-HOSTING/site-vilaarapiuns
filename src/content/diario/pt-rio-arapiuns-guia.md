@@ -15,7 +15,7 @@ legenda: "Banco de areia no Arapiuns · estação seca"
 destino: lodge
 duvidas:
   - q: "Onde fica o Rio Arapiuns?"
-    a: "No oeste do Pará, município de Santarém. Ele desce do norte e encontra o Tapajós perto de Alter do Chão, que é o ponto de partida de quem visita — 1h30."
+    a: "No oeste do Pará, município de Santarém. Ele desce do norte e encontra o Tapajós junto a Alter do Chão, que é o ponto de partida de quem visita — 1h30."
   - q: "O Arapiuns é rio de água preta ou de água clara?"
     a: "Água clara. É por isso que o fundo aparece e a areia é branca: o Arapiuns não carrega o sedimento do Amazonas nem o tanino escuro do Rio Negro."
   - q: "Dá para visitar o Arapiuns em um dia saindo de Alter do Chão?"
@@ -56,7 +56,7 @@ Nomes que você vai ouvir, e o que são de verdade:
 
 **Comunidade Coroca.** Onde se vê o trabalho com tartarugas e o artesanato local.
 
-**Ponta Grande e Ponta do Toronó.** Praias. Ponta Grande é onde o pôr do sol acontece.
+**Ponta Grande e Ponta do Toronó.** Praias. Ponta Grande é onde o fim de tarde acontece.
 
 **Canal do Jari.** O braço estreito, mata dos dois lados.
 
@@ -84,6 +84,6 @@ A viagem é longa e é assim de propósito. O trecho pelo rio é o que separa o 
 
 ## Onde se hospedar
 
-A oferta no Arapiuns é curta, e isso é parte do que o preserva. Existem **hospedarias comunitárias** nas comunidades — simples, baratas, geridas pelos próprios moradores, e a melhor forma de dormir dentro da vida do rio. E existe a **Villa Arapiuns**: treze bangalôs de arquitetura tapajônica, pé na areia, para até 26 hóspedes, com café da manhã, almoço e jantar, energia solar e operação conduzida pela comunidade. É onde estamos escrevendo isto.
+A oferta no Arapiuns é curta, e isso é parte do que o preserva. Existem **hospedarias comunitárias** nas comunidades — simples, baratas, geridas pelos próprios moradores, e a melhor forma de dormir dentro da vida do rio. E existe a **Villa Arapiuns**: treze bangalôs de arquitetura tapajônica, à beira do rio, para até 26 hóspedes, com café da manhã, almoço e jantar, energia solar e operação conduzida pela comunidade. É onde estamos escrevendo isto.
 
 A partir de 15 pessoas a Villa opera em exclusividade — o que serve a retiros, grupos de amigos e equipes de empresa que querem o lugar inteiro.

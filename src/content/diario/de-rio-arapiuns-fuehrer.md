@@ -4,8 +4,8 @@ grupo: arapiuns-guia
 slug: rio-arapiuns-fuehrer
 titulo: "Rio Arapiuns: der Guide von jemandem, der dort lebt"
 tituloCurto: "Guide zum Rio Arapiuns"
-descricao: "Was der Rio Arapiuns ist, wo die weißen Sandstrände liegen, wann der Fluss fällt, wie Sie von Alter do Chão aus hinkommen und wo Sie übernachten können. Ein Guide, verfasst aus dem Inneren der RESEX Tapajós-Arapiuns."
-resposta: "Der Rio Arapiuns ist ein Klarwasser-Nebenfluss des Tapajós im Westen von Pará, anderthalb Stunden von Alter do Chão entfernt. Er verläuft vollständig innerhalb des Tapajós-Arapiuns-Extraktivreservats und ist dort, wo die weißen Sandstrände und das klare Wasser liegen, die man im Amazonasgebiet selten findet. Von August bis Januar fällt der Fluss, und die Strände tauchen auf; von Februar bis Juni steigt er, und die Landschaft wird zum überfluteten Wald."
+descricao: "Was der Rio Arapiuns ist, wo die Sandstrände am Fluss liegen, wann der Fluss fällt, wie Sie von Alter do Chão aus hinkommen und wo Sie übernachten können. Ein Guide, verfasst aus dem Inneren der RESEX Tapajós-Arapiuns."
+resposta: "Der Rio Arapiuns ist ein Klarwasser-Nebenfluss des Tapajós im Westen von Pará, anderthalb Stunden von Alter do Chão entfernt. Er verläuft vollständig innerhalb des Tapajós-Arapiuns-Extraktivreservats und ist dort, wo die Sandstrände am Fluss und das klare Wasser liegen, die man im Amazonasgebiet selten findet. Von August bis Januar fällt der Fluss, und die Strände tauchen auf; von Februar bis Juni steigt er, und die Landschaft wird zum überfluteten Wald."
 data: 2026-08-26
 revisado: 2026-10-28
 imagem: banco-areia
@@ -55,7 +55,7 @@ Namen, die Sie hören werden, und was sie wirklich sind:
 
 **Gemeinde Coroca.** Hier sieht man die Arbeit mit Schildkröten und das lokale Kunsthandwerk.
 
-**Ponta Grande und Ponta do Toronó.** Strände. Ponta Grande ist, wo der Sonnenuntergang stattfindet.
+**Ponta Grande und Ponta do Toronó.** Strände. Ponta Grande ist, wo der späte Nachmittag stattfindet.
 
 **Canal do Jari.** Der schmale Wasserarm, Wald auf beiden Seiten.
 
@@ -69,7 +69,7 @@ Sie verdient einen eigenen Absatz, denn sie ist kein Ausflug, sondern eine Mahlz
 
 ## Mücken, Sonne und was Sie mitbringen sollten
 
-Die häufigste Frage verdient eine direkte Antwort: **Am weißen Sandstrand des Arapiuns gibt es so gut wie keine Mücken**. Klares Wasser mit sandigem Grund und offenem Ufer ist kein Brutplatz — die Mücke, die dem Amazonas-Bild ihren schlechten Ruf verleiht, brütet in dunklen Igarapés unter geschlossenem Blätterdach und in schlammigen Überschwemmungsgebieten. Das ist kein Versprechen, dass es im Wald keine Insekten gibt: Auf einem Waldpfad am späten Nachmittag ist ein Mückenschutzmittel sinnvoll. Aber das Szenario, das man fürchtet — nicht im Freien zu Abend essen zu können —, ist nicht das Szenario hier.
+Die häufigste Frage verdient eine direkte Antwort: **Am Sandstrand am Fluss des Arapiuns gibt es so gut wie keine Mücken**. Klares Wasser mit sandigem Grund und offenem Ufer ist kein Brutplatz — die Mücke, die dem Amazonas-Bild ihren schlechten Ruf verleiht, brütet in dunklen Igarapés unter geschlossenem Blätterdach und in schlammigen Überschwemmungsgebieten. Das ist kein Versprechen, dass es im Wald keine Insekten gibt: Auf einem Waldpfad am späten Nachmittag ist ein Mückenschutzmittel sinnvoll. Aber das Szenario, das man fürchtet — nicht im Freien zu Abend essen zu können —, ist nicht das Szenario hier.
 
 Was hier tatsächlich zusetzt, ist die **Sonne**. Man befindet sich nahe am Äquator, reflektiert von hellem Sand und Wasser. Hut, langärmliges Hemd und Sonnencreme sind keine Übertreibung.
 

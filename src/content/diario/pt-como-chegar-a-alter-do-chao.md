@@ -43,7 +43,7 @@ Uma nota prática: procure pousar em Santarém **antes do meio da tarde**. A úl
 
 Cerca de **33 km**, uns **40 minutos** de estrada. Táxi e transfer esperam no aeroporto; se alguém for te buscar, é esse trecho que o anfitrião organiza.
 
-Alter do Chão é uma vila numa lagoa de água doce, com o banco de areia chamado Ilha do Amor bem no meio dela. A imprensa britânica em algum momento chamou o lugar de Caribe da Amazônia, e o apelido pegou. É bonito de verdade e, nos meses secos, movimentado de verdade.
+Alter do Chão é uma vila numa lagoa de água doce, com o banco de areia chamado Ilha do Amor bem no meio dela. A imprensa britânica em algum momento chamou o lugar de praia de água doce da Amazônia, e o apelido pegou. É bonito de verdade e, nos meses secos, movimentado de verdade.
 
 Se o destino é o próprio Alter do Chão, a viagem acabou. Se é o Arapiuns, falta a última etapa, combinada com o anfitrião antes da viagem.
 

@@ -42,13 +42,13 @@ Una nota práctica: procure aterrizar en Santarém **antes de media tarde**. La 
 
 Unos **33 km**, aproximadamente **40 minutos** por carretera. Hay taxis y traslados esperando en el aeropuerto; si alguien lo recibe, este es el tramo que organiza su anfitrión.
 
-Alter do Chão es un pueblo a orillas de una laguna de agua dulce, con el banco de arena llamado Ilha do Amor en medio de ella. La prensa británica lo llamó en algún momento el Caribe del Amazonas, y el nombre quedó. Es realmente bonito y, en los meses secos, realmente concurrido.
+Alter do Chão es un pueblo a orillas de una laguna de agua dulce, con el banco de arena llamado Ilha do Amor en medio de ella. La prensa británica lo llamó en algún momento una laguna de agua dulce del Amazonas, y el nombre quedó. Es realmente bonito y, en los meses secos, realmente concurrido.
 
 Si su destino es el propio Alter do Chão, ya llegó. Si es el Arapiuns, está en el puerto.
 
 ## Etapa 3 — De Alter do Chão al Arapiuns
 
-Desde Alter do Chão son **cerca de 1h30**, río arriba, hasta Villa Arapiuns. Se deja el Tapajós, se entra en el Arapiuns, y el agua va cambiando de carácter en el camino: más clara, más tranquila, con bancos de arena blanca apareciendo a ambos lados.
+Desde Alter do Chão son **cerca de 1h30**, río arriba, hasta Villa Arapiuns. Se deja el Tapajós, se entra en el Arapiuns, y el agua va cambiando de carácter en el camino: más clara, más tranquila, con bancos de arena clara apareciendo a ambos lados.
 
 Hay dos cosas que la gente suele calcular mal aquí.
 
@@ -68,9 +68,9 @@ Ese es el argumento a favor de quedarse más tiempo, y preferimos decirlo con cl
 
 ## Qué llevar
 
-El sol es el verdadero riesgo, no la fauna: está cerca del Ecuador, sobre arena blanca, junto a agua que refleja la luz. Sombrero, mangas largas, protector solar de factor alto.
+El sol es el verdadero riesgo, no la fauna: está cerca del Ecuador, sobre arena clara, junto a agua que refleja la luz. Sombrero, mangas largas, protector solar de factor alto.
 
-Repelente para las caminatas por el bosque al atardecer — aunque la playa en sí no tiene mosquitos, algo que sorprende tanto a la gente que le dedicamos un texto aparte.
+Repelente para las caminatas por el bosque al final de la tarde — aunque la playa en sí no tiene mosquitos, algo que sorprende tanto a la gente que le dedicamos un texto aparte.
 
 Efectivo en reales. Algunas actividades comunitarias se pagan directamente a las familias que las organizan, y no hay máquina de tarjeta en medio de una reserva.
 

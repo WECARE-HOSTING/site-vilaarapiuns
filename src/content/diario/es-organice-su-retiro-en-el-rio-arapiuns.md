@@ -5,7 +5,7 @@ slug: organice-su-retiro-en-el-rio-arapiuns
 titulo: "Organice su retiro en el Río Arapiuns"
 tituloCurto: "Organice su retiro"
 descricao: "Un espacio de retiro de propiedad exclusiva en la Amazonía brasileña: trece bangalôs, un pabellón cubierto, una Shala de Yoga y una playa privada de agua dulce, para grupos desde quince huéspedes."
-resposta: "Villa Arapiuns se convierte en espacio de uso exclusivo a partir de quince huéspedes: trece bangalôs para hasta veintiséis personas, un pabellón cubierto de palma, una Shala de Yoga, un redário entre los árboles y una playa privada de arena blanca en el Río Arapiuns, a una hora y media de Alter do Chão. Energía solar y equipo local. Las tarifas dependen del tamaño del grupo y las noches, y los meses de crecida, de febrero a junio, son los más tranquilos y con mayor disponibilidad."
+resposta: "Villa Arapiuns se convierte en espacio de uso exclusivo a partir de quince huéspedes: trece bangalôs para hasta veintiséis personas, un pabellón cubierto de palma, una Shala de Yoga, un redário entre los árboles y una playa privada de arena clara en el Río Arapiuns, a una hora y media de Alter do Chão. Energía solar y equipo local. Las tarifas dependen del tamaño del grupo y las noches, y los meses de crecida, de febrero a junio, son los más tranquilos y con mayor disponibilidad."
 data: 2026-08-31
 imagem: shala-cheia
 imagemAlt: "Una docena de personas de pie sobre esterillas a lo largo de una plataforma de madera, bajo un techo largo de paja de palma, con las manos juntas frente al pecho, y paneles solares instalados sobre el techo"
@@ -17,7 +17,7 @@ duvidas:
   - q: "¿Cuánto cuesta organizar un retiro allí?"
     a: "La tarifa depende del número de huéspedes y del número de noches, y baja a medida que el grupo crece. Cotizamos por grupo en vez de publicar una tarifa fija — escríbanos con sus fechas, el tamaño del grupo y lo que su programa necesita."
   - q: "¿Hay un espacio para la práctica y para sentarse en círculo?"
-    a: "Sí: una Shala de Yoga, y un pabellón cubierto de palma lo bastante grande para que todo el grupo se siente junto. La playa misma es la tercera sala, y la que la mayoría de los grupos termina usando al atardecer."
+    a: "Sí: una Shala de Yoga, y un pabellón cubierto de palma lo bastante grande para que todo el grupo se siente junto. La playa misma es la tercera sala, y la que la mayoría de los grupos termina usando al final de la tarde."
   - q: "¿Cómo es el internet?"
     a: "Hay Starlink en el lugar, con energía solar estable, y funciona bien, incluso para videollamadas con el grupo entero. Lo decimos porque la desconexión aquí es algo que usted diseña y anuncia, no una limitación que el lugar impone. La mayoría de los grupos sabe que funciona y elige no usarlo."
   - q: "¿Qué tipos de retiro reciben?"
@@ -46,7 +46,7 @@ Trece bangalôs a orillas del Río Arapiuns, en Pará, Brasil — a una hora y m
 
 **El redário.** Hamacas colgadas entre los árboles — el espacio al que la gente va cuando necesita no estar en una sesión.
 
-**La playa.** Arena blanca, agua dulce, agua clara, justo enfrente. Es el espacio que la mayoría de los grupos subestima y termina usando más: sesiones al atardecer, cierres, baños entre bloques.
+**La playa.** Arena clara, agua dulce, agua clara, justo enfrente. Es el espacio que la mayoría de los grupos subestima y termina usando más: sesiones al final de la tarde, cierres, baños entre bloques.
 
 **El comedor.** Todos comiendo juntos, que para un retiro es un espacio de trabajo tanto como lo es el pabellón.
 

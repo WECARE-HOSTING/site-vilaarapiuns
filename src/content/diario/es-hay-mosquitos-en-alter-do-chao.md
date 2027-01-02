@@ -5,7 +5,7 @@ slug: hay-mosquitos-en-alter-do-chao
 titulo: "¿Hay mosquitos en Alter do Chão? La respuesta honesta"
 tituloCurto: "Mosquitos en Alter do Chão"
 descricao: "Por qué las playas de agua clara del Tapajós y el Arapiuns casi no tienen mosquitos, dónde sí los encontrará, y qué significa esto para un viaje a la Amazonía."
-resposta: "Muchos menos de lo que usted espera. Las playas de arena blanca de Alter do Chão y el Río Arapiuns están sobre ríos de agua clara, de fondo arenoso y orillas abiertas, lavadas por el oleaje — un mal criadero para mosquitos. Los insectos que la gente asocia con la Amazonía se reproducen en aguas negras, quietas y sombreadas, y en llanuras de inundación fangosas, no en estas playas. Usted los encontrará en un sendero de la selva al anochecer, no en la cena sobre la arena."
+resposta: "Muchos menos de lo que usted espera. Las playas de arena clara de Alter do Chão y el Río Arapiuns están sobre ríos de agua clara, de fondo arenoso y orillas abiertas, lavadas por el oleaje — un mal criadero para mosquitos. Los insectos que la gente asocia con la Amazonía se reproducen en aguas negras, quietas y sombreadas, y en llanuras de inundación fangosas, no en estas playas. Usted los encontrará en un sendero de la selva al anochecer, no en la cena sobre la arena."
 data: 2026-08-27
 revisado: 2026-10-28
 imagem: agua-transparente

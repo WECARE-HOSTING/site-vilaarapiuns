@@ -5,7 +5,7 @@ slug: tapajos-or-rio-negro-which-amazon
 titulo: "Tapajós or Rio Negro: which Amazon should you choose?"
 tituloCurto: "Tapajós or Rio Negro"
 descricao: "Almost every Brazilian Amazon lodge sits on the Rio Negro near Manaus. The Tapajós is the other option, and the two give you genuinely different trips. An honest comparison."
-resposta: "The Rio Negro, reached from Manaus, is blackwater: dark tannin-stained rivers, the flooded archipelago of Anavilhanas, and the largest concentration of jungle lodges in Brazil. The Tapajós and its tributary the Arapiuns, reached from Santarém, are clearwater: transparent water over white sand, wide river beaches, and far fewer visitors. Choose Rio Negro for lodge choice and wildlife-cruise infrastructure; choose the Tapajós for beaches, swimming and community-run tourism."
+resposta: "The Rio Negro, reached from Manaus, is blackwater: dark tannin-stained rivers, the flooded archipelago of Anavilhanas, and the largest concentration of jungle lodges in Brazil. The Tapajós and its tributary the Arapiuns, reached from Santarém, are clearwater: transparent water over sand, wide river beaches, and far fewer visitors. Choose Rio Negro for lodge choice and wildlife-cruise infrastructure; choose the Tapajós for beaches, swimming and community-run tourism."
 data: 2026-08-29
 imagem: hero3
 imagemAlt: "Three people walking away from the camera along a sandy forest track, dense green vegetation pressing in on both sides"
@@ -17,7 +17,7 @@ duvidas:
   - q: "Is the Tapajós actually part of the Amazon?"
     a: "Yes. It is one of the Amazon's major tributaries, and it joins the main river at Santarém. The forest, the reserves and the river communities are all there — it is simply a different water type from the blackwater rivers around Manaus."
   - q: "Can you swim in both?"
-    a: "You can swim in both, and people do. The difference is that on the Tapajós and the Arapiuns you can see the bottom, and the beach is white sand rather than a dark margin."
+    a: "You can swim in both, and people do. The difference is that on the Tapajós and the Arapiuns you can see the bottom, and the beach is sand rather than a dark margin."
   - q: "Which has fewer mosquitoes?"
     a: "Both blackwater and clearwater have far fewer than the muddy whitewater floodplain — that is why the Rio Negro lodges also advertise it. On the Tapajós the clearwater beaches are open to sun and wind, which makes them quieter still."
   - q: "Is the Tapajós cheaper?"
@@ -52,11 +52,11 @@ Almost everything else about the two trips follows from this one fact.
 
 **Mamirauá,** further out, where Uakari Lodge has been running community-based tourism since 1998 and is the benchmark everyone in this field measures against.
 
-**The honest downside:** you generally cannot lie on a white-sand beach and swim in transparent water, because that is not what blackwater margins are. And you will be one of many visitors — the good lodges are busy.
+**The honest downside:** you generally cannot lie on a river beach and swim in transparent water, because that is not what blackwater margins are. And you will be one of many visitors — the good lodges are busy.
 
 ## What the Tapajós and Arapiuns give you
 
-**Beaches.** Real ones: white sand, wide, emerging from the river as it falls between August and January. Sandbanks in the middle of the channel that you walk out onto. This is the difference people feel most immediately.
+**Beaches.** Real ones: sand, wide, emerging from the river as it falls between August and January. Sandbanks in the middle of the channel that you walk out onto. This is the difference people feel most immediately.
 
 **Water you can see through.** Swimming as the default activity rather than an occasional dip.
 
@@ -72,7 +72,7 @@ Almost everything else about the two trips follows from this one fact.
 
 Pick the **Rio Negro** if you want a well-mapped wildlife-focused lodge trip, plenty of options at your budget, extensive reviews to read first, and simple access through Manaus.
 
-Pick the **Tapajós/Arapiuns** if you want to swim in clear water off white sand, if crowds are what you are escaping, if you want the tourism to be run by the people who live there, or if you are moving a group and want a whole place to yourselves.
+Pick the **Tapajós/Arapiuns** if you want to swim in clear water off sand, if crowds are what you are escaping, if you want the tourism to be run by the people who live there, or if you are moving a group and want a whole place to yourselves.
 
 And a third answer nobody offers: **both**. There are direct flights between Manaus and Santarém, about an hour and ten minutes. A week split between blackwater and clearwater shows you more of what the Amazon actually is than a fortnight on either.
 

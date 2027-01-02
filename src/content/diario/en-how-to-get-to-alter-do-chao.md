@@ -44,13 +44,13 @@ One practical note: aim to land in Santarém **before mid-afternoon**. The last 
 
 About **33 km**, roughly **40 minutes** by road. Taxis and transfers wait at the airport; if you are being met, this is the leg your host arranges.
 
-Alter do Chão is a village on a freshwater lagoon, with the sandbank called Ilha do Amor sitting in the middle of it. British press called it the Caribbean of the Amazon at some point and the name stuck. It is genuinely beautiful and, in the dry months, genuinely busy.
+Alter do Chão is a village on a freshwater lagoon, with the sandbank called Ilha do Amor sitting in the middle of it. British press called it a freshwater lagoon in the Amazon at some point and the name stuck. It is genuinely beautiful and, in the dry months, genuinely busy.
 
 If your destination is Alter do Chão itself, you have arrived. If it is the Arapiuns, you are at the port.
 
 ## Stage 3 — From Alter do Chão to the Arapiuns
 
-From Alter do Chão it is **about 1h30**, upriver, to Villa Arapiuns. You leave the Tapajós, turn into the Arapiuns, and the water changes character as you go: clearer, quieter, with white sandbanks appearing on both sides.
+From Alter do Chão it is **about 1h30**, upriver, to Villa Arapiuns. You leave the Tapajós, turn into the Arapiuns, and the water changes character as you go: clearer, quieter, with sandbanks appearing on both sides.
 
 Two things people misjudge here.
 
@@ -70,7 +70,7 @@ That is the argument for staying longer, and we would rather say it plainly than
 
 ## What to bring
 
-Sun protection is the real hazard, not wildlife: you are close to the Equator, on white sand, next to reflective water. Hat, long sleeves, high-factor sunscreen.
+Sun protection is the real hazard, not wildlife: you are close to the Equator, on sand, next to reflective water. Hat, long sleeves, high-factor sunscreen.
 
 Repellent for forest walks at dusk — though the beach itself has practically no mosquitoes, which surprises people enough that we wrote about it separately.
 

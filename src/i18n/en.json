@@ -82,7 +82,7 @@
     "experiences": "Trails, canoe, beach and workshops with the riverside communities of the Arapiuns.",
     "packages": "Packages departing from Alter do Chão with a set itinerary: one night with seven experiences, or two nights with ten.",
     "privateVilla": "The whole of Villa Arapiuns for one group: retreats, company teams, birdwatching and night dive-fishing with the families who live on the river. Exclusive use from 15 people.",
-    "reveillon": "New Year's Eve in the Amazon at Villa Arapiuns: see the year turn on a white-sand freshwater beach on the Arapiuns River, 1h30 from Alter do Chão. A 5-night package for groups and families.",
+    "reveillon": "New Year's Eve in the Amazon at Villa Arapiuns: see the year turn on a freshwater river beach on the Arapiuns River, 1h30 from Alter do Chão. A 5-night package for groups and families.",
     "gettingHere": "Villa Arapiuns is 1h30 from Alter do Chão: fly to Santarém (STM), transfer to Alter do Chão, then the last stretch arranged with the host before the trip.",
     "gallery": "Photographs of Villa Arapiuns: the bungalows, the river, the forest and the Arapiuns communities.",
     "reviews": "What guests say after staying at Villa Arapiuns.",
@@ -91,7 +91,7 @@
     "detox": "Detox retreat in the Amazon, 1 to 10 January 2027: after New Year, the river. Crystal-clear water, quiet and time to switch off on the Arapiuns River, 1h30 from Alter do Chão."
   },
   "home": {
-    "hookA": "A freshwater Caribbean",
+    "hookA": "A freshwater river beach",
     "hookB": "in the middle of the Amazon rainforest.",
     "intro": "We host couples, families and groups of up to 26, and from 15 guests the whole Villa is booked for your group alone. The bungalows are timber, in Tapajônica architecture, right on the sand.",
     "travessiaT": "The crossing",
@@ -141,7 +141,7 @@
       {
         "id": "praia",
         "assunto": "The Villa's beach",
-        "medida": "feet in the sand",
+        "medida": "by the river",
         "alt": "A strip of pale sand in the sun with wooden sun loungers lined up in the shade of the trees, the river in front"
       },
       {
@@ -271,7 +271,7 @@
       },
       {
         "id": "porsol",
-        "assunto": "The sunset",
+        "assunto": "Late afternoon",
         "medida": "17:30",
         "alt": "A row of people sitting on the sand with their backs to the camera, watching the sun sink over the wide river"
       },
@@ -337,7 +337,7 @@
     "heroPaisagem": [
       {
         "id": "praiaBranca",
-        "alt": "A white sandbank on the Rio Arapiuns, the still water mirroring a sky of high cloud, with a palm-thatched shade at the tip"
+        "alt": "A sandbank on the Rio Arapiuns, the still water mirroring a sky of high cloud, with a palm-thatched shade at the tip"
       },
       {
         "alt": "A golden sandbar reaching into the river under a deep blue sky with high clouds, a trail of footprints in the sand"
@@ -354,7 +354,7 @@
       },
       {
         "id": "porDoSol",
-        "alt": "Sunset over the river seen from under the foliage, orange sky above dark water in short waves"
+        "alt": "Late afternoon over the river seen from under the foliage, orange sky above dark water in short waves"
       }
     ],
     "campoLancha": "1h30 from {place}",
@@ -402,7 +402,7 @@
     "c2T": "Dining pavilion",
     "c2D": "Thatched roof, long timber table, open to the forest.",
     "c3T": "Freshwater beach",
-    "c3D": "Feet in the sand, clear water. It is the front of the lodge.",
+    "c3D": "By the river, clear water. It is the front of the lodge.",
     "c4T": "Yoga shala",
     "c4D": "A covered space for practice, or for doing nothing at all.",
     "viverT": "What a stay here is like",
@@ -461,7 +461,7 @@
     "cheiaD": "The river rises and moves into the forest. The igapós appear — flooded woodland — and the canoe goes right through them, between the treetops, where the rest of the year you would be walking.",
     "secaT": "Low water",
     "secaQuando": "August to December",
-    "secaD": "The water draws back and the beaches appear: banks of white sand that did not exist six months earlier, and that will vanish again when the river rises.",
+    "secaD": "The water draws back and the beaches appear: sandbanks that did not exist six months earlier, and that will vanish again when the river rises.",
     "estacoesNota": "The Arapiuns is warm all year round. What changes between the seasons is the landscape, not the climate.",
     "figIgapoAlt": "A blue-and-white wooden canoe resting on pale sand, facing shrubs and palm trees with their trunks submerged in the igapó water",
     "figAguaTransparente": "Clear water · the riverbed in view",
@@ -480,7 +480,7 @@
     "figFarinhadaAlt": "Community residents and guests around a trough, sieving the cassava mash in the flour house",
     "figTecelagem": "Weaving · a workshop with the artisans",
     "figTecelagemAlt": "A community artisan smiling as she shows the woven palm work to two guests sitting beside her",
-    "figPorSol": "Sunset · the hour when everyone stops",
+    "figPorSol": "Late afternoon · the hour when everyone stops",
     "figPorSolAlt": "A row of people sitting at the edge of the beach, backs to the camera, watching the sun sink over the river and open a golden trail on the water",
     "linkPacotes": "See the two set-itinerary packages",
     "aguaLista": [
@@ -492,7 +492,7 @@
       },
       {
         "titulo": "Ponta Grande",
-        "detalhe": "Sunset on the white sand beach, with a swim in the river. You can go by kayak.",
+        "detalhe": "Late afternoon on the sand beach, with a swim in the river. You can go by kayak.",
         "medida": "In the package",
         "marcado": true
       },
@@ -619,7 +619,7 @@
     "intro": "Accommodation, activities and a set itinerary, departing from Alter do Chão. What is included in each case, we explain on WhatsApp.",
     "p1T": "Classic Arapiuns",
     "p1Sub": "1 night · 2 days · 7 experiences",
-    "p1D": "The forest in a single breath: sunset and a night at the Villa.",
+    "p1D": "The forest in a single breath: late afternoon and a night at the Villa.",
     "p2T": "Full Immersion",
     "p2Sub": "2 nights · 3 days · 10 experiences",
     "p2D": "Everything in the Classic, plus the Samaúma, the Coroca and the Piracaia under the stars.",
@@ -636,7 +636,7 @@
     "itemLagoAzul": "Lago Azul",
     "itemMassagem": "Massage and herbal bath",
     "itemFarinhadaRedario": "Farinhada, weaving and hammock area",
-    "itemPorDoSolPontaGrande": "Sunset at Ponta Grande",
+    "itemPorDoSolPontaGrande": "Late afternoon at Ponta Grande",
     "itemFogueiraJantar": "Bonfire and dinner at the lodge",
     "itemPontaToronoo": "Ponta do Toronó",
     "itemCanalJari": "Canal do Jari",
@@ -645,7 +645,7 @@
     "itemComunidadeCoroca": "Coroca community: turtles and craftwork",
     "itemPiracaiaNoite": "Piracaia — a night of flavours under the stars",
     "fotoMataAlagada": "The flooded forest",
-    "fotoPorDoSolPraia": "Sunset on the beach",
+    "fotoPorDoSolPraia": "Late afternoon on the beach",
     "fotoFarinhada": "Farinhada",
     "fotoTecelagem": "Weaving",
     "fotoMassagem": "Massage and herbal bath",
@@ -806,12 +806,12 @@
     "v1T": "The piracaia on the 31st",
     "v1D": "The New Year's Eve dinner is the house ritual: river fish roasted on the sand, by candlelight, served in a circle by the team who lives here.",
     "v2T": "The beach on day one",
-    "v2D": "White sand and crystal-clear freshwater. The first swim of the year is a few steps from your bungalow.",
+    "v2D": "Sand and crystal-clear freshwater. The first swim of the year is a few steps from your bungalow.",
     "v3T": "Far from the crowds",
     "v3D": "Alter do Chão draws tens of thousands for the New Year. Close enough to reach; far enough to fall asleep to the sound of the river.",
     "figLuau": "The luau · candles and fire on the sand",
     "figLuauAlt": "Beach at night with a bonfire, a line of candles in the sand and string lights between palm trees, a small group gathered at the river's edge",
-    "figSol": "Sunset over the Arapiuns",
+    "figSol": "Late afternoon over the Arapiuns",
     "figSolAlt": "Sun setting behind low clouds over the rippled water of the river, framed by branches in silhouette",
     "comoT": "How it works",
     "c1T": "Arriving via Alter do Chão",
@@ -834,7 +834,7 @@
     "q6": "Can we book the whole Villa?",
     "a6": "Yes. From 15 guests your group has exclusive use: thirteen bungalows for up to 26 guests, the pavilion, the hammock grove and the beach, with no one else on the property.",
     "q7": "Is the river water muddy?",
-    "a7": "The Arapiuns doesn't have the muddy water of the Amazon itself: it's fresh water running over white sandbanks. In front of the Villa the water stays crystal clear, even during the January high water. On WhatsApp we'll tell you how the river looks for your dates.",
+    "a7": "The Arapiuns doesn't have the muddy water of the Amazon itself: it's fresh water running over sandbanks. In front of the Villa the water stays crystal clear, even during the January high water. On WhatsApp we'll tell you how the river looks for your dates.",
     "notaFinal": "13 bungalows, for at most 26 people over the New Year week.",
     "cta": "Ask about New Year's Eve on WhatsApp",
     "ctaPagina": "See New Year's Eve",
@@ -846,7 +846,7 @@
     "q9": "What are the dates for New Year's Eve 2026/27?",
     "a9": "From 28 December 2026 to 2 January 2027. The package is 5 nights, and the Villa is 1h30 from Alter do Chão.",
     "q10": "What does the New Year's Eve package include?",
-    "a10": "A stay of 5 nights, with yoga and meditation in the shala, a river swim and the white-sand beach. On the 31st, the piracaia on the sand. Meals are part of the stay."
+    "a10": "A stay of 5 nights, with yoga and meditation in the shala, a river swim and the river beach. On the 31st, the piracaia on the sand. Meals are part of the stay."
   },
   "detox": {
     "h1": "Detox Retreat in the Amazon, 1–10 January",
@@ -895,7 +895,7 @@
     "q6": "How do I get there?",
     "a6": "Fly to Santarém (STM), transfer by road to Alter do Chão; the Villa is 90 minutes from there. We arrange the logistics with you before the trip.",
     "q7": "Is the river water muddy?",
-    "a7": "The Arapiuns doesn't have the muddy water of the Amazon itself: it's fresh water running over white sandbanks. In front of the Villa the water stays crystal clear, even during the January high water. On WhatsApp we'll tell you how the river looks for your dates.",
+    "a7": "The Arapiuns doesn't have the muddy water of the Amazon itself: it's fresh water running over sandbanks. In front of the Villa the water stays crystal clear, even during the January high water. On WhatsApp we'll tell you how the river looks for your dates.",
     "ctaFinalD": "There are 13 bungalows for the first days of 2027. Tell us how many of you there are and when you want to arrive.",
     "ctaPagina": "See the Detox",
     "nome": "Post-New Year Detox",
@@ -1012,8 +1012,8 @@
           },
           {
             "id": "porDoSolRio",
-            "leg": "Sunset on the river",
-            "alt": "An orange sunset over the wide river, the sun touching the horizon and the dark canopy of a tree framing the top of the frame"
+            "leg": "Late afternoon on the river",
+            "alt": "Orange late-afternoon light over the wide river, the sun touching the horizon and the dark canopy of a tree framing the top of the frame"
           },
           {
             "id": "praiaEspreguicadeira",
@@ -1092,7 +1092,7 @@
         "fotos": [
           {
             "id": "porDoSolGrupo",
-            "leg": "Sunset hour",
+            "leg": "Late afternoon",
             "alt": "A row of people sitting at the water’s edge, backs to the camera, watching the sun sink over the river"
           },
           {
@@ -1210,7 +1210,7 @@
     "skipToContent": "Skip to content"
   },
   "seo": {
-    "ogImageAlt": "White sandbank on the Arapiuns River with a thatched shade at Villa Arapiuns"
+    "ogImageAlt": "Sandbank on the Arapiuns River with a thatched shade at Villa Arapiuns"
   },
   "carousel": {
     "heroLabel": "Villa Arapiuns in thirty photos",

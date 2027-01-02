@@ -6,7 +6,7 @@ titulo: "Best time to visit Alter do Chão: a month-by-month beach calendar"
 tituloSeo: "Best time to go to Alter do Chão: beaches from Aug to Jan"
 tituloCurto: "Best time to visit"
 descricao: "The best time to go to Alter do Chão is August to January, peaking in October and November. Month by month: dry season, flood and New Year."
-resposta: "For beaches, come between August and January, when the rivers fall and the white sandbanks emerge — October and November are the peak, with the water at its lowest and the sand at its widest. From February to June the rivers rise, the beaches go under, and the forest floods into the igapó you can paddle through. July is the turn, with the beaches coming back."
+resposta: "For beaches, come between August and January, when the rivers fall and the sandbanks emerge — October and November are the peak, with the water at its lowest and the sand at its widest. From February to June the rivers rise, the beaches go under, and the forest floods into the igapó you can paddle through. July is the turn, with the beaches coming back."
 data: 2026-08-28
 revisado: 2026-10-28
 imagem: banco-areia-gente

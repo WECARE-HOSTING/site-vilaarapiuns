@@ -5,7 +5,7 @@ slug: are-there-mosquitoes-in-alter-do-chao
 titulo: "Are there mosquitoes in Alter do Chão? The honest answer"
 tituloCurto: "Mosquitoes in Alter do Chão"
 descricao: "Why the clearwater beaches of the Tapajós and Arapiuns have almost no mosquitoes, where you will actually meet them, and what that means for an Amazon trip."
-resposta: "Far fewer than you expect. The white-sand beaches of Alter do Chão and the Rio Arapiuns sit on clearwater rivers with sandy bottoms and open, wave-washed shorelines, which are poor breeding ground for mosquitoes. The insects people associate with the Amazon breed in still, shaded blackwater and in muddy floodplain — not on these beaches. You will meet them on a forest trail at dusk, not at dinner on the sand."
+resposta: "Far fewer than you expect. The river beaches of Alter do Chão and the Rio Arapiuns sit on clearwater rivers with sandy bottoms and open, wave-washed shorelines, which are poor breeding ground for mosquitoes. The insects people associate with the Amazon breed in still, shaded blackwater and in muddy floodplain — not on these beaches. You will meet them on a forest trail at dusk, not at dinner on the sand."
 data: 2026-08-27
 revisado: 2026-10-28
 imagem: agua-transparente

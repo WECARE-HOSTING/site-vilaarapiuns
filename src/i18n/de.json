@@ -91,9 +91,9 @@
     "detox": "Detox-Retreat im Amazonas, 1. bis 10. Januar 2027: nach Neujahr der Fluss. Kristallklares Wasser, Ruhe und Zeit zum Abschalten am Rio Arapiuns, 1,5 Stunden von Alter do Chão."
   },
   "home": {
-    "hookA": "Eine Karibik aus Süßwasser,",
+    "hookA": "Ein Süßwasser-Flussstrand,",
     "hookB": "mitten im Amazonas-Regenwald.",
-    "intro": "Wir empfangen Paare, Familien und Gruppen bis 26 Personen, und ab 15 Gästen gehört die Villa ganz Ihrer Gruppe. Die Bungalows sind aus Holz, in tapajónischer Architektur, mit den Füßen im Sand.",
+    "intro": "Wir empfangen Paare, Familien und Gruppen bis 26 Personen, und ab 15 Gästen gehört die Villa ganz Ihrer Gruppe. Die Bungalows sind aus Holz, in tapajónischer Architektur, am Flussufer.",
     "travessiaT": "Die Überfahrt",
     "travessiaI": "Das Ankommen gehört dazu. Drei Etappen, und die letzte ist unsere.",
     "etapa1T": "Flug nach Santarém",
@@ -141,7 +141,7 @@
       {
         "id": "praia",
         "assunto": "Der Strand der Villa",
-        "medida": "die Füße im Sand",
+        "medida": "am Flussufer",
         "alt": "Ein Streifen heller Sand in der Sonne mit hölzernen Liegestühlen im Schatten der Bäume, davor das Flusswasser"
       },
       {
@@ -271,7 +271,7 @@
       },
       {
         "id": "porsol",
-        "assunto": "Der Sonnenuntergang",
+        "assunto": "Der späte Nachmittag",
         "medida": "17:30",
         "alt": "Eine Reihe von Menschen sitzt mit dem Rücken zur Kamera im Sand und sieht zu, wie die Sonne über dem breiten Fluss untergeht"
       },
@@ -337,7 +337,7 @@
     "heroPaisagem": [
       {
         "id": "praiaBranca",
-        "alt": "Eine weiße Sandbank am Rio Arapiuns, das stille Wasser spiegelt einen Himmel aus hohen Wolken, an der Spitze ein Palmdach als Schatten"
+        "alt": "Eine Sandbank am Rio Arapiuns, das stille Wasser spiegelt einen Himmel aus hohen Wolken, an der Spitze ein Palmdach als Schatten"
       },
       {
         "alt": "Eine goldene Sandbank, die unter einem tiefblauen Himmel mit hohen Wolken in den Fluss hineinreicht, mit einer Fußspur im Sand"
@@ -354,7 +354,7 @@
       },
       {
         "id": "porDoSol",
-        "alt": "Sonnenuntergang über dem Fluss, vom Laub aus gesehen, orangefarbener Himmel über dunklem Wasser in kurzen Wellen"
+        "alt": "Später Nachmittag über dem Fluss, vom Laub aus gesehen, orangefarbener Himmel über dunklem Wasser in kurzen Wellen"
       }
     ],
     "campoLancha": "1,5 Std. ab {place}",
@@ -402,7 +402,7 @@
     "c2T": "Speisepavillon",
     "c2D": "Palmdach, langer Holztisch, offen zum Wald.",
     "c3T": "Süßwasserstrand",
-    "c3D": "Füße im Sand, klares Wasser. Es ist die Vorderseite der Lodge.",
+    "c3D": "Am Flussufer, klares Wasser. Es ist die Vorderseite der Lodge.",
     "c4T": "Yoga-Shala",
     "c4D": "Ein überdachter Raum für die Praxis — oder dafür, gar nichts zu tun.",
     "viverT": "Wie sich ein Aufenthalt hier anfühlt",
@@ -461,7 +461,7 @@
     "cheiaD": "Der Fluss steigt und dringt in den Wald ein. Die Igapós entstehen, der überflutete Wald, und das Kanu fährt mitten hindurch — zwischen den Baumkronen, dort, wo man den Rest des Jahres gehen würde.",
     "secaT": "Das Niedrigwasser",
     "secaQuando": "August bis Dezember",
-    "secaD": "Das Wasser zieht sich zurück und die Strände treten hervor: weiße Sandbänke, die es im Halbjahr zuvor nicht gab und die wieder verschwinden werden, wenn der Fluss steigt.",
+    "secaD": "Das Wasser zieht sich zurück und die Strände treten hervor: Sandbänke, die es im Halbjahr zuvor nicht gab und die wieder verschwinden werden, wenn der Fluss steigt.",
     "estacoesNota": "Das Wasser des Arapiuns ist das ganze Jahr über warm. Was sich zwischen den Jahreszeiten ändert, ist die Landschaft, nicht das Klima.",
     "figIgapoAlt": "Ein blau-weißes Holzkanu liegt auf hellem Sand, gegenüber Sträuchern und Palmen, deren Stämme im Wasser des Igapó stehen",
     "figAguaTransparente": "Klares Wasser · der Grund sichtbar",
@@ -480,7 +480,7 @@
     "figFarinhadaAlt": "Bewohner der Gemeinde und Gäste um einen Trog, sieben den Maniokbrei im Mehlhaus",
     "figTecelagem": "Weben · Workshop mit den Kunsthandwerkerinnen",
     "figTecelagemAlt": "Eine Kunsthandwerkerin der Gemeinde lächelt, während sie zwei neben ihr sitzenden Gästen die geflochtene Palmarbeit zeigt",
-    "figPorSol": "Sonnenuntergang · die Stunde, in der alle innehalten",
+    "figPorSol": "Später Nachmittag · die Stunde, in der alle innehalten",
     "figPorSolAlt": "Eine Reihe von Menschen sitzt am Strandrand, mit dem Rücken zur Kamera, und sieht zu, wie die Sonne über dem Fluss untergeht und eine goldene Spur auf dem Wasser hinterlässt",
     "linkPacotes": "Die beiden Pakete mit festem Reiseplan ansehen",
     "aguaLista": [
@@ -492,7 +492,7 @@
       },
       {
         "titulo": "Ponta Grande",
-        "detalhe": "Sonnenuntergang am weißen Sandstrand, mit einem Bad im Fluss. Man kann mit dem Kajak hinfahren.",
+        "detalhe": "Später Nachmittag am Sandstrand am Fluss, mit einem Bad im Fluss. Man kann mit dem Kajak hinfahren.",
         "medida": "Im Paket enthalten",
         "marcado": true
       },
@@ -619,7 +619,7 @@
     "intro": "Unterkunft, Aktivitäten und ein festes Programm, ab Alter do Chão. Was im Einzelnen enthalten ist, erklären wir per WhatsApp.",
     "p1T": "Klassiker Arapiuns",
     "p1Sub": "1 Nacht · 2 Tage · 7 Erlebnisse",
-    "p1D": "Der Wald in einem einzigen Atemzug: der Sonnenuntergang und die Nacht in der Villa.",
+    "p1D": "Der Wald in einem einzigen Atemzug: der späte Nachmittag und die Nacht in der Villa.",
     "p2T": "Vollständiges Eintauchen",
     "p2Sub": "2 Nächte · 3 Tage · 10 Erlebnisse",
     "p2D": "Alles aus dem Klassiker, dazu die Samaúma, die Coroca und die Piracaia unter den Sternen.",
@@ -636,7 +636,7 @@
     "itemLagoAzul": "Lago Azul",
     "itemMassagem": "Massage und Kräuterbad",
     "itemFarinhadaRedario": "Farinhada, Weben und Hängemattenbereich",
-    "itemPorDoSolPontaGrande": "Sonnenuntergang in Ponta Grande",
+    "itemPorDoSolPontaGrande": "Später Nachmittag in Ponta Grande",
     "itemFogueiraJantar": "Lagerfeuer und Abendessen in der Lodge",
     "itemPontaToronoo": "Ponta do Toronó",
     "itemCanalJari": "Canal do Jari",
@@ -645,7 +645,7 @@
     "itemComunidadeCoroca": "Gemeinde Coroca: Schildkröten und Kunsthandwerk",
     "itemPiracaiaNoite": "Piracaia — ein Abend voller Aromen unter den Sternen",
     "fotoMataAlagada": "Der überflutete Wald",
-    "fotoPorDoSolPraia": "Sonnenuntergang am Strand",
+    "fotoPorDoSolPraia": "Später Nachmittag am Strand",
     "fotoFarinhada": "Farinhada",
     "fotoTecelagem": "Weben",
     "fotoMassagem": "Massage und Kräuterbad",
@@ -806,12 +806,12 @@
     "v1T": "Die Piracaia am 31.",
     "v1D": "Das Silvesteressen ist das Ritual des Hauses: Flussfisch, im Sand gegrillt, bei Kerzenlicht, im Kreis serviert vom Team, das hier lebt.",
     "v2T": "Der Strand am ersten Tag",
-    "v2D": "Weißer Sand und glasklares Süßwasser. Das erste Bad des Jahres liegt wenige Schritte vom Bungalow.",
+    "v2D": "Heller Sand und glasklares Süßwasser. Das erste Bad des Jahres liegt wenige Schritte vom Bungalow.",
     "v3T": "Fern der Menge",
     "v3D": "Alter do Chão zieht an Silvester Zehntausende an. Nah genug, um anzukommen; weit genug, um beim Klang des Flusses einzuschlafen.",
     "figLuau": "Das Luau · Kerzen und Feuer im Sand",
     "figLuauAlt": "Strand bei Nacht mit Lagerfeuer, einer Reihe von Kerzen im Sand und Lichterketten zwischen Palmen, eine kleine Gruppe am Flussufer versammelt",
-    "figSol": "Sonnenuntergang über dem Arapiuns",
+    "figSol": "Später Nachmittag über dem Arapiuns",
     "figSolAlt": "Sonne, die hinter tiefen Wolken über dem gekräuselten Wasser des Flusses untergeht, gerahmt von Zweigen in Silhouette",
     "comoT": "So funktioniert es",
     "c1T": "Anreise über Alter do Chão",
@@ -834,7 +834,7 @@
     "q6": "Können wir die ganze Villa buchen?",
     "a6": "Ja. Ab 15 Gästen hat Ihre Gruppe Exklusivrecht: dreizehn Bungalows für bis zu 26 Gäste, der Pavillon, der Hängemattenhain und der Strand, ohne Fremde am Termin.",
     "q7": "Ist das Flusswasser schlammig?",
-    "a7": "Der Arapiuns hat nicht das schlammige Wasser des Amazonas: Es ist Süßwasser, das über weiße Sandbänke fließt. Vor der Villa bleibt das Wasser kristallklar, auch beim Hochwasser im Januar. Per WhatsApp sagen wir Ihnen, wie der Fluss zu Ihren Daten aussieht.",
+    "a7": "Der Arapiuns hat nicht das schlammige Wasser des Amazonas: Es ist Süßwasser, das über Sandbänke fließt. Vor der Villa bleibt das Wasser kristallklar, auch beim Hochwasser im Januar. Per WhatsApp sagen wir Ihnen, wie der Fluss zu Ihren Daten aussieht.",
     "notaFinal": "Dreizehn Bungalows.",
     "cta": "Silvester auf WhatsApp anfragen",
     "ctaPagina": "Silvester ansehen",
@@ -846,7 +846,7 @@
     "q9": "Welche Daten hat Silvester 2026/27?",
     "a9": "Vom 28. Dezember 2026 bis zum 2. Januar 2027. Das Paket umfasst 5 Nächte, und die Villa liegt 1,5 Stunden von Alter do Chão.",
     "q10": "Was ist im Silvesterpaket enthalten?",
-    "a10": "Der Aufenthalt von 5 Nächten, mit Yoga und Meditation in der Shala, einem Bad im Fluss und dem weißen Sandstrand. Am 31. die Piracaia im Sand. Die Mahlzeiten gehören zum Aufenthalt."
+    "a10": "Der Aufenthalt von 5 Nächten, mit Yoga und Meditation in der Shala, einem Bad im Fluss und dem Sandstrand am Fluss. Am 31. die Piracaia im Sand. Die Mahlzeiten gehören zum Aufenthalt."
   },
   "detox": {
     "h1": "Detox-Retreat im Amazonas, 1. bis 10. Januar",
@@ -895,7 +895,7 @@
     "q6": "Wie komme ich hin?",
     "a6": "Flug nach Santarém (STM), Transfer über Land nach Alter do Chão, von dort 1,5 Stunden bis zur Villa. Die Logistik stimmen wir vor der Reise mit Ihnen ab.",
     "q7": "Ist das Flusswasser schlammig?",
-    "a7": "Der Arapiuns hat nicht das schlammige Wasser des Amazonas: Es ist Süßwasser, das über weiße Sandbänke fließt. Vor der Villa bleibt das Wasser kristallklar, auch beim Hochwasser im Januar. Per WhatsApp sagen wir Ihnen, wie der Fluss zu Ihren Daten aussieht.",
+    "a7": "Der Arapiuns hat nicht das schlammige Wasser des Amazonas: Es ist Süßwasser, das über Sandbänke fließt. Vor der Villa bleibt das Wasser kristallklar, auch beim Hochwasser im Januar. Per WhatsApp sagen wir Ihnen, wie der Fluss zu Ihren Daten aussieht.",
     "ctaFinalD": "Es gibt 13 Bungalows für die ersten Tage von 2027. Sagen Sie uns, wie viele Sie sind und wann Sie ankommen möchten.",
     "ctaPagina": "Zum Detox",
     "nome": "Detox nach Neujahr",
@@ -1012,8 +1012,8 @@
           },
           {
             "id": "porDoSolRio",
-            "leg": "Sonnenuntergang am Fluss",
-            "alt": "Ein orangefarbener Sonnenuntergang über dem breiten Fluss, die Sonne berührt den Horizont, und die dunkle Krone eines Baums rahmt den oberen Bildrand"
+            "leg": "Später Nachmittag am Fluss",
+            "alt": "Orangefarbenes Licht am späten Nachmittag über dem breiten Fluss, die Sonne berührt den Horizont, und die dunkle Krone eines Baums rahmt den oberen Bildrand"
           },
           {
             "id": "praiaEspreguicadeira",
@@ -1092,7 +1092,7 @@
         "fotos": [
           {
             "id": "porDoSolGrupo",
-            "leg": "Die Stunde des Sonnenuntergangs",
+            "leg": "Die Stunde des späten Nachmittags",
             "alt": "Eine Reihe von Menschen sitzt am Wasserrand, mit dem Rücken zur Kamera, und sieht zu, wie die Sonne über dem Fluss untergeht"
           },
           {
@@ -1134,7 +1134,7 @@
     "intro": "Auf dieser Seite haben wir noch keine Bewertungen veröffentlicht.",
     "corpo": "Wir zeigen lieber weder Note noch Erfahrungsbericht, wenn wir die Quelle nicht belegen können. Sobald es diese Seite gibt, wird sie überprüfbare Bewertungen enthalten, mit Herkunft und Datum. Bis dahin ist der direkteste Weg, mit denen zu sprechen, die Sie empfangen: Fragen Sie über WhatsApp, und wir erklären Ihnen, wie es funktioniert — ohne Verkaufsskript.",
     "ctaVerPousada": "Die Lodge ansehen",
-    "figPraia": "Der Strand der Villa · später Nachmittag",
+    "figPraia": "Der Strand der Villa · Später Nachmittag",
     "reviewsCount": "Bewertungen"
   },
   "reservar": {
@@ -1210,7 +1210,7 @@
     "skipToContent": "Zum Inhalt springen"
   },
   "seo": {
-    "ogImageAlt": "Weiße Sandbank am Rio Arapiuns mit einem Schattendach aus Stroh, Villa Arapiuns"
+    "ogImageAlt": "Sandbank am Rio Arapiuns mit einem Schattendach aus Stroh, Villa Arapiuns"
   },
   "carousel": {
     "heroLabel": "Villa Arapiuns in dreißig Fotos",

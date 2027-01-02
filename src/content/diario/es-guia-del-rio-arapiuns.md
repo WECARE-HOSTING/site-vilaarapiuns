@@ -4,8 +4,8 @@ grupo: arapiuns-guia
 slug: guia-del-rio-arapiuns
 titulo: "Río Arapiuns: la guía de quien vive en él"
 tituloCurto: "Guía del Río Arapiuns"
-descricao: "Qué es el Río Arapiuns, dónde quedan las playas de arena blanca, cuándo baja el río, cómo se llega desde Alter do Chão y dónde hospedarse. Guía escrita desde dentro de la RESEX Tapajós-Arapiuns."
-resposta: "El Río Arapiuns es un afluente de agua clara del Tapajós, en el oeste de Pará, a 1h30 desde Alter do Chão. Corre enteramente dentro de la Reserva Extractivista Tapajós-Arapiuns, y es donde están las playas de arena blanca y agua transparente que la Amazonía rara vez muestra. De agosto a enero el río baja y las playas emergen; de febrero a junio se llena y el paisaje se convierte en bosque inundado."
+descricao: "Qué es el Río Arapiuns, dónde quedan las playas de arena clara, cuándo baja el río, cómo se llega desde Alter do Chão y dónde hospedarse. Guía escrita desde dentro de la RESEX Tapajós-Arapiuns."
+resposta: "El Río Arapiuns es un afluente de agua clara del Tapajós, en el oeste de Pará, a 1h30 desde Alter do Chão. Corre enteramente dentro de la Reserva Extractivista Tapajós-Arapiuns, y es donde están las playas de arena clara y agua transparente que la Amazonía rara vez muestra. De agosto a enero el río baja y las playas emergen; de febrero a junio se llena y el paisaje se convierte en bosque inundado."
 data: 2026-08-26
 revisado: 2026-10-28
 imagem: banco-areia
@@ -55,7 +55,7 @@ Nombres que usted va a oír, y lo que son en realidad:
 
 **Comunidad Coroca.** Donde se ve el trabajo con tortugas y la artesanía local.
 
-**Ponta Grande y Ponta do Toronó.** Playas. Ponta Grande es donde ocurre la puesta de sol.
+**Ponta Grande y Ponta do Toronó.** Playas. Ponta Grande es donde ocurre el final de la tarde.
 
 **Canal do Jari.** El brazo estrecho, selva a los dos lados.
 
@@ -69,7 +69,7 @@ Esta merece párrafo propio porque no es un paseo, es una comida. Pescado del r�
 
 ## Mosquitos, sol y qué llevar
 
-La pregunta más frecuente merece una respuesta directa: **la playa de arena blanca del Arapiuns no tiene mosquitos**. Agua clara con fondo de arena y orilla abierta no es criadero — el mosquito de la Amazonía que ronda el imaginario vive en los igarapés oscuros de selva cerrada y en las áreas de várzea fangosa. Esto no es una promesa de que no exista ningún insecto en la selva: en un sendero de selva, al final de la tarde, el repelente es sensato. Pero el escenario que la persona teme — no poder cenar al aire libre — no es el escenario de aquí.
+La pregunta más frecuente merece una respuesta directa: **la playa de arena clara del Arapiuns no tiene mosquitos**. Agua clara con fondo de arena y orilla abierta no es criadero — el mosquito de la Amazonía que ronda el imaginario vive en los igarapés oscuros de selva cerrada y en las áreas de várzea fangosa. Esto no es una promesa de que no exista ningún insecto en la selva: en un sendero de selva, al final de la tarde, el repelente es sensato. Pero el escenario que la persona teme — no poder cenar al aire libre — no es el escenario de aquí.
 
 Lo que castiga de verdad es el **sol**. Se está cerca de la línea del Ecuador, reflejado en arena clara y agua. Sombrero, camisa de manga y protector no son exageración.
 

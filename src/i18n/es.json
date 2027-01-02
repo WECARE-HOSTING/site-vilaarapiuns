@@ -82,7 +82,7 @@
     "experiences": "Senderos, canoa, playa y talleres con las comunidades ribereñas del Arapiuns.",
     "packages": "Paquetes desde Alter do Chão con itinerario cerrado: una noche con siete experiencias, o dos noches con diez.",
     "privateVilla": "La Villa Arapiuns entera para un solo grupo: retiros, equipos de empresa, observación de aves y la pesca a pulmón nocturna con los ribereños. Exclusividad a partir de 15 personas.",
-    "reveillon": "Fin de Año en la Amazonía en Villa Arapiuns: el año nuevo en una playa fluvial de arena blanca en el Río Arapiuns, a 1h30 de Alter do Chão. Paquete de 5 noches para grupos y familias.",
+    "reveillon": "Fin de Año en la Amazonía en Villa Arapiuns: el año nuevo en una playa fluvial de arena clara en el Río Arapiuns, a 1h30 de Alter do Chão. Paquete de 5 noches para grupos y familias.",
     "gettingHere": "Cómo llegar a Villa Arapiuns: vuelo hasta Santarém, traslado a Alter do Chão y, desde allí, 1h30 hasta la Villa. La logística se coordina con el anfitrión antes del viaje.",
     "gallery": "Fotos de Villa Arapiuns: los bungalós, el río, la selva y las comunidades del Arapiuns.",
     "reviews": "Lo que cuentan los huéspedes después de alojarse en Villa Arapiuns.",
@@ -91,9 +91,9 @@
     "detox": "Retiro detox en la Amazonía, del 1 al 10 de enero de 2027: después de Año Nuevo, el río. Agua cristalina, silencio y tiempo para desconectarse en el Río Arapiuns, a 1h30 de Alter do Chão."
   },
   "home": {
-    "hookA": "Un Caribe de agua dulce,",
+    "hookA": "Una playa de río de agua dulce,",
     "hookB": "en medio de la selva amazónica.",
-    "intro": "Recibimos parejas, familias y grupos de hasta 26 personas, y a partir de 15 la Villa se reserva solo para su grupo. Los bungalós son de madera, de arquitectura tapajónica, con los pies en la arena.",
+    "intro": "Recibimos parejas, familias y grupos de hasta 26 personas, y a partir de 15 la Villa se reserva solo para su grupo. Los bungalós son de madera, de arquitectura tapajónica, a la orilla del río.",
     "travessiaT": "La travesía",
     "travessiaI": "Llegar es parte del viaje. Son tres etapas, y la última es nuestra.",
     "etapa1T": "Vuelo hasta Santarém",
@@ -135,13 +135,13 @@
       },
       {
         "id": "agua",
-        "assunto": "El agua cristalina y la arena blanca",
+        "assunto": "El agua cristalina y la arena clara",
         "alt": "Banco de arena dentro del río, con el agua poco profunda tan clara que se ve el fondo ondulado por la luz"
       },
       {
         "id": "praia",
         "assunto": "La playa de la Villa",
-        "medida": "con los pies en la arena",
+        "medida": "a la orilla del río",
         "alt": "Franja de arena clara al sol con tumbonas de madera alineadas a la sombra de los árboles, el agua del río al frente"
       },
       {
@@ -271,7 +271,7 @@
       },
       {
         "id": "porsol",
-        "assunto": "El atardecer",
+        "assunto": "El final de la tarde",
         "medida": "17:30",
         "alt": "Fila de personas sentadas en la arena de espaldas, viendo el sol bajar sobre el agua ancha del río"
       },
@@ -290,7 +290,7 @@
     "heroReelItens": [
       {
         "id": "aguaTransparente",
-        "legenda": "Agua cristalina y arena blanca",
+        "legenda": "Agua cristalina y arena clara",
         "alt": "Banco de arena dentro del río, con el agua poco profunda tan clara que se ve el fondo ondulado por la luz"
       },
       {
@@ -337,7 +337,7 @@
     "heroPaisagem": [
       {
         "id": "praiaBranca",
-        "alt": "Un banco de arena blanca en el Río Arapiuns, con el agua quieta reflejando un cielo de nubes altas y una sombra de paja en la punta"
+        "alt": "Un banco de arena clara en el Río Arapiuns, con el agua quieta reflejando un cielo de nubes altas y una sombra de paja en la punta"
       },
       {
         "alt": "Banco de arena dorada que avanza en el río bajo un cielo azul profundo con nubes altas, con un rastro de huellas en la arena"
@@ -354,7 +354,7 @@
       },
       {
         "id": "porDoSol",
-        "alt": "Puesta de sol sobre el río vista desde debajo del follaje, con el cielo naranja y el agua oscura en olas cortas"
+        "alt": "Final de la tarde sobre el río visto desde debajo del follaje, con el cielo naranja y el agua oscura en olas cortas"
       }
     ],
     "campoLancha": "a 1h30 de {place}",
@@ -402,13 +402,13 @@
     "c2T": "Pabellón de comidas",
     "c2D": "Techo de paja, mesa larga de madera, abierto a la selva.",
     "c3T": "Playa de agua dulce",
-    "c3D": "Pies en la arena, agua cristalina y arena blanca. Es el frente de la posada.",
+    "c3D": "A la orilla del río, agua cristalina y arena clara. Es el frente de la posada.",
     "c4T": "Shala de Yoga",
     "c4D": "Espacio cubierto para la práctica, o para no hacer nada.",
     "viverT": "Cómo es una estadía aquí",
     "viverI": "Tres cosas que nadie pregunta antes de llegar, y que todo el mundo comenta después.",
     "mosquitoT": "Pocos mosquitos en la playa",
-    "mosquitoD": "Quienes se hospedan en la Villa suelen notar pocos mosquitos en la playa, sin los zancudos de otros destinos. En la selva y al atardecer aparecen, como en toda la Amazonía: trae repelente y manga larga.",
+    "mosquitoD": "Quienes se hospedan en la Villa suelen notar pocos mosquitos en la playa, sin los zancudos de otros destinos. En la selva y al final de la tarde aparecen, como en toda la Amazonía: trae repelente y manga larga.",
     "aguaT": "La ducha no necesita calentador",
     "aguaD": "No hay calentador en la Villa, porque el clima no lo exige. El agua de la ducha es el agua natural de nuestro propio pozo, a la temperatura en que llega, y cambia con la estación — es la parte que más acerca al huésped con el lugar. Para beber, hay filtro: agua potable todo el tiempo.",
     "telaT": "No hay televisión",
@@ -455,16 +455,16 @@
     "gente": "Con las comunidades",
     "nota": "Algunos paseos se pagan directamente a las familias que reciben al grupo. Cada ítem dice dónde entra.",
     "estacoesT": "El río tiene dos estaciones",
-    "estacoesI": "No existe mala época para venir — existen dos paisajes distintos, y cambian lo que se puede hacer. El agua cristalina y la arena blanca están en las dos.",
+    "estacoesI": "No existe mala época para venir — existen dos paisajes distintos, y cambian lo que se puede hacer. El agua cristalina y la arena clara están en las dos.",
     "cheiaT": "La creciente",
     "cheiaQuando": "de enero a julio",
     "cheiaD": "El río sube y entra en la selva. Nacen los igapós, el bosque inundado, y la canoa pasa por dentro de ellos — navegando entre las copas de los árboles, por donde el resto del año se caminaría.",
     "secaT": "La bajante",
     "secaQuando": "de agosto a diciembre",
-    "secaD": "El agua se retira y aparecen las playas: bancos de arena blanca que no existían el semestre anterior, y que van a desaparecer otra vez cuando el río suba.",
+    "secaD": "El agua se retira y aparecen las playas: bancos de arena clara que no existían el semestre anterior, y que van a desaparecer otra vez cuando el río suba.",
     "estacoesNota": "El agua del Arapiuns es cálida todo el año. La diferencia entre las estaciones es el paisaje, no el clima.",
     "figIgapoAlt": "Canoa de madera azul y blanca apoyada en arena clara, frente a arbustos y palmeras con el tronco sumergido en el agua del igapó",
-    "figAguaTransparente": "Agua cristalina y arena blanca · el fondo a la vista",
+    "figAguaTransparente": "Agua cristalina y arena clara · el fondo a la vista",
     "figAguaTransparenteAlt": "Banco de arena dorada avanzando hacia dentro del río, con el agua poco profunda tan clara que se ve el fondo ondulado por la luz",
     "figTucuxi": "Delfín tucuxi",
     "figTucuxiAlt": "Dos delfines tucuxi emergiendo juntos en la superficie de un río, levantando salpicaduras, el agua reflejando el verde del bosque",
@@ -480,7 +480,7 @@
     "figFarinhadaAlt": "Vecinos de la comunidad y huéspedes alrededor de un cocho, cerniendo la masa de mandioca en la casa de harina",
     "figTecelagem": "Tejido · taller con las artesanas",
     "figTecelagemAlt": "Artesana de la comunidad sonriendo mientras muestra el trenzado de paja a dos huéspedes sentadas a su lado",
-    "figPorSol": "Atardecer · la hora en que todos se detienen",
+    "figPorSol": "Final de la tarde · la hora en que todos se detienen",
     "figPorSolAlt": "Fila de personas sentadas a la orilla de la playa, de espaldas, viendo el sol bajar sobre el río y abrir un rastro dorado en el agua",
     "linkPacotes": "Ver los dos paquetes con itinerario cerrado",
     "aguaLista": [
@@ -492,7 +492,7 @@
       },
       {
         "titulo": "Ponta Grande",
-        "detalhe": "Atardecer en la playa de arena blanca, con baño en el río. Se puede ir en kayak.",
+        "detalhe": "Final de la tarde en la playa de arena clara, con baño en el río. Se puede ir en kayak.",
         "medida": "En el paquete",
         "marcado": true
       },
@@ -619,7 +619,7 @@
     "intro": "Alojamiento, actividades e itinerario cerrado, saliendo de Alter do Chão. Lo que está incluido en cada caso se lo explicamos por WhatsApp.",
     "p1T": "Clásico Arapiuns",
     "p1Sub": "1 noche · 2 días · 7 experiencias",
-    "p1D": "La selva en un solo respiro: el atardecer y la noche en la Villa.",
+    "p1D": "La selva en un solo respiro: el final de la tarde y la noche en la Villa.",
     "p2T": "Inmersión Completa",
     "p2Sub": "2 noches · 3 días · 10 experiencias",
     "p2D": "Todo lo del Clásico, más la Samaúma, la Coroca y la Piracaia bajo las estrellas.",
@@ -636,7 +636,7 @@
     "itemLagoAzul": "Lago Azul",
     "itemMassagem": "Masaje y baño de esencias",
     "itemFarinhadaRedario": "Farinhada, tejido y área de hamacas",
-    "itemPorDoSolPontaGrande": "Atardecer en Ponta Grande",
+    "itemPorDoSolPontaGrande": "Final de la tarde en Ponta Grande",
     "itemFogueiraJantar": "Fogata y cena en la posada",
     "itemPontaToronoo": "Ponta do Toronó",
     "itemCanalJari": "Canal do Jari",
@@ -645,7 +645,7 @@
     "itemComunidadeCoroca": "Comunidad Coroca: tortugas y artesanía",
     "itemPiracaiaNoite": "Piracaia — una noche de sabores bajo las estrellas",
     "fotoMataAlagada": "El bosque inundado",
-    "fotoPorDoSolPraia": "Atardecer en la playa",
+    "fotoPorDoSolPraia": "Final de la tarde en la playa",
     "fotoFarinhada": "Farinhada",
     "fotoTecelagem": "Tejido",
     "fotoMassagem": "Masaje y baño de esencias",
@@ -690,7 +690,7 @@
       }
     ],
     "q6": "¿Hay mosquitos?",
-    "a6": "Quienes se hospedan en la Villa suelen notar pocos mosquitos en la playa, sin los zancudos de otros destinos. En la selva y al atardecer aparecen, como en toda la Amazonía: trae repelente y manga larga."
+    "a6": "Quienes se hospedan en la Villa suelen notar pocos mosquitos en la playa, sin los zancudos de otros destinos. En la selva y al final de la tarde aparecen, como en toda la Amazonía: trae repelente y manga larga."
   },
   "mapa": {
     "alt": "Mapa de la región: Villa Arapiuns está en la margen del río Arapiuns, al oeste. Al este, donde el río Tapajós se encuentra con el río Amazonas, están Alter do Chão y, más adelante, Santarém.",
@@ -788,7 +788,7 @@
   },
   "reveillon": {
     "h1": "Fin de Año en la Amazonía, en el Río Arapiuns",
-    "intro": "Entre el 28 de diciembre y el 2 de enero, el año cambia aquí: playa de agua dulce y arena blanca, la piracaia a la orilla del río, la ronda de velas en la arena — y ninguna multitud. Alter do Chão se llena en Año Nuevo; la Villa está a 1h30 río arriba, entre dos áreas de preservación.",
+    "intro": "Entre el 28 de diciembre y el 2 de enero, el año cambia aquí: playa de agua dulce y arena clara, la piracaia a la orilla del río, la ronda de velas en la arena — y ninguna multitud. Alter do Chão se llena en Año Nuevo; la Villa está a 1h30 río arriba, entre dos áreas de preservación.",
     "campoJanela": "28 dic – 02 ene",
     "b1T": "La ventana",
     "b1D": "Paquete de 5 noches, del 28 de diciembre al 2 de enero — el viaje pide ese tiempo, y es lo que hace que la ciudad salga del cuerpo.",
@@ -806,12 +806,12 @@
     "v1T": "La piracaia del 31",
     "v1D": "La cena de Año Nuevo es el rito de la casa: pescado del río asado en la arena, a la luz de las velas, servido en ronda por el equipo que vive aquí.",
     "v2T": "La playa el primer día",
-    "v2D": "Arena blanca y agua dulce cristalina. El primer baño del año está a pocos pasos del bungaló.",
+    "v2D": "Arena clara y agua dulce cristalina. El primer baño del año está a pocos pasos del bungaló.",
     "v3T": "Lejos de la multitud",
     "v3D": "Alter do Chão recibe decenas de miles de personas en Año Nuevo. Lo bastante cerca para llegar; lo bastante lejos para dormir escuchando el río.",
     "figLuau": "El luau · velas y fuego en la arena",
     "figLuauAlt": "Playa de noche con una hoguera encendida, fila de velas en la arena y luces colgadas entre las palmeras, con un grupo pequeño reunido a la orilla del río",
-    "figSol": "El atardecer sobre el Arapiuns",
+    "figSol": "El final de la tarde sobre el Arapiuns",
     "figSolAlt": "Sol poniéndose tras nubes bajas sobre el agua del río, enmarcado por ramas en silueta",
     "comoT": "Cómo funciona",
     "c1T": "Llegada por Alter do Chão",
@@ -834,7 +834,7 @@
     "q6": "¿Podemos reservar la Villa entera?",
     "a6": "Sí. A partir de 15 personas el grupo tiene derecho de exclusividad: trece bungalós para hasta 26 huéspedes, el pabellón, el hamacario y la playa, sin nadie más en la fecha.",
     "q7": "¿El agua del río es turbia?",
-    "a7": "El Arapiuns no tiene el agua turbia del Amazonas: es agua dulce que corre sobre bancos de arena blanca. Frente a la Villa, el agua sigue cristalina incluso en la crecida de enero. Por WhatsApp le contamos cómo está el río en sus fechas.",
+    "a7": "El Arapiuns no tiene el agua turbia del Amazonas: es agua dulce que corre sobre bancos de arena clara. Frente a la Villa, el agua sigue cristalina incluso en la crecida de enero. Por WhatsApp le contamos cómo está el río en sus fechas.",
     "notaFinal": "Trece bungalós.",
     "cta": "Consultar el Fin de Año por WhatsApp",
     "ctaPagina": "Ver el Fin de Año",
@@ -842,11 +842,11 @@
     "campoBangalos": "13 bungalós",
     "campoExclusividade": "exclusividad a partir de 15",
     "q8": "¿Hay mosquitos?",
-    "a8": "Quienes se hospedan en la Villa suelen notar pocos mosquitos en la playa, sin los zancudos de otros destinos. En la selva y al atardecer aparecen, como en toda la Amazonía: trae repelente y manga larga.",
+    "a8": "Quienes se hospedan en la Villa suelen notar pocos mosquitos en la playa, sin los zancudos de otros destinos. En la selva y al final de la tarde aparecen, como en toda la Amazonía: trae repelente y manga larga.",
     "q9": "¿Cuáles son las fechas del Fin de Año 2026/27?",
     "a9": "Del 28 de diciembre de 2026 al 2 de enero de 2027. El paquete es de 5 noches, y la Villa está a 1h30 de Alter do Chão.",
     "q10": "¿Qué incluye el paquete de Fin de Año?",
-    "a10": "La estancia de 5 noches, con yoga y meditación en la shala, baño de río y la playa de arena blanca. El 31, la piracaia en la arena. Las comidas forman parte de la estancia."
+    "a10": "La estancia de 5 noches, con yoga y meditación en la shala, baño de río y la playa de arena clara. El 31, la piracaia en la arena. Las comidas forman parte de la estancia."
   },
   "detox": {
     "h1": "Retiro Detox en la Amazonía, del 1 al 10 de enero",
@@ -895,13 +895,13 @@
     "q6": "¿Cómo llego?",
     "a6": "Vuelo a Santarém (STM), traslado por tierra hasta Alter do Chão y, desde allí, 1h30 hasta la Villa. La logística la coordinamos contigo antes del viaje.",
     "q7": "¿El agua del río es turbia?",
-    "a7": "El Arapiuns no tiene el agua turbia del Amazonas: es agua dulce que corre sobre bancos de arena blanca. Frente a la Villa, el agua sigue cristalina incluso en la crecida de enero. Por WhatsApp le contamos cómo está el río en sus fechas.",
+    "a7": "El Arapiuns no tiene el agua turbia del Amazonas: es agua dulce que corre sobre bancos de arena clara. Frente a la Villa, el agua sigue cristalina incluso en la crecida de enero. Por WhatsApp le contamos cómo está el río en sus fechas.",
     "ctaFinalD": "Son 13 bungalós para los primeros días de 2027. Díganos cuántas personas son y cuándo quieren llegar.",
     "ctaPagina": "Ver el Detox",
     "nome": "Detox de Año Nuevo",
     "campoBangalos": "13 bungalós",
     "q8": "¿Hay mosquitos?",
-    "a8": "Quienes se hospedan en la Villa suelen notar pocos mosquitos en la playa, sin los zancudos de otros destinos. En la selva y al atardecer aparecen, como en toda la Amazonía: trae repelente y manga larga."
+    "a8": "Quienes se hospedan en la Villa suelen notar pocos mosquitos en la playa, sin los zancudos de otros destinos. En la selva y al final de la tarde aparecen, como en toda la Amazonía: trae repelente y manga larga."
   },
   "diario": {
     "titulo": "Diario",
@@ -1007,13 +1007,13 @@
           },
           {
             "id": "aguaTransparente",
-            "leg": "Agua cristalina y arena blanca",
+            "leg": "Agua cristalina y arena clara",
             "alt": "Banco de arena dentro del río, con el agua poco profunda tan clara que el fondo aparece ondulado por la luz"
           },
           {
             "id": "porDoSolRio",
-            "leg": "Atardecer en el río",
-            "alt": "Atardecer anaranjado sobre el río ancho, con el sol tocando el horizonte y la copa oscura de un árbol enmarcando la parte alta de la imagen"
+            "leg": "Final de la tarde en el río",
+            "alt": "Final de la tarde anaranjado sobre el río ancho, con el sol tocando el horizonte y la copa oscura de un árbol enmarcando la parte alta de la imagen"
           },
           {
             "id": "praiaEspreguicadeira",
@@ -1083,7 +1083,7 @@
           {
             "id": "jantarPraia",
             "leg": "Mesa en la arena",
-            "alt": "Mesas bajas y alargadas montadas sobre la arena al atardecer, vestidas de azul y blanco, con cojines de estampado floral y una guirnalda de bombillas encendidas"
+            "alt": "Mesas bajas y alargadas montadas sobre la arena al final de la tarde, vestidas de azul y blanco, con cojines de estampado floral y una guirnalda de bombillas encendidas"
           }
         ]
       },
@@ -1092,7 +1092,7 @@
         "fotos": [
           {
             "id": "porDoSolGrupo",
-            "leg": "La hora del atardecer",
+            "leg": "La hora del final de la tarde",
             "alt": "Fila de personas sentadas a la orilla del agua, de espaldas, viendo el sol bajar sobre el río"
           },
           {
@@ -1210,7 +1210,7 @@
     "skipToContent": "Ir al contenido"
   },
   "seo": {
-    "ogImageAlt": "Banco de arena blanca en el río Arapiuns, con cobertizo de paja, en Villa Arapiuns"
+    "ogImageAlt": "Banco de arena clara en el río Arapiuns, con cobertizo de paja, en Villa Arapiuns"
   },
   "carousel": {
     "heroLabel": "Villa Arapiuns en treinta fotos",

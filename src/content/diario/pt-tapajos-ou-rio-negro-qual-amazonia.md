@@ -4,7 +4,7 @@ grupo: tapajos-rio-negro
 slug: tapajos-ou-rio-negro-qual-amazonia
 titulo: "Tapajós ou Rio Negro: qual Amazônia você deve escolher?"
 tituloCurto: "Tapajós ou Rio Negro"
-descricao: "Quase todos os lodges de Amazônia no Brasil ficam no Rio Negro, perto de Manaus. O Tapajós é a outra opção, e os dois te dão viagens genuinamente diferentes. Uma comparação honesta."
+descricao: "Quase todos os lodges de Amazônia no Brasil ficam no Rio Negro, junto a Manaus. O Tapajós é a outra opção, e os dois te dão viagens genuinamente diferentes. Uma comparação honesta."
 resposta: "O Rio Negro, acessado a partir de Manaus, é água preta: rios escuros tingidos por tanino, o arquipélago inundado de Anavilhanas e a maior concentração de lodges de selva do Brasil. O Tapajós e seu afluente, o Arapiuns, acessados a partir de Santarém, são água clara: água transparente, praias fluviais largas e bem menos visitantes. Escolha o Rio Negro pela variedade de lodges e pela infraestrutura de passeios de vida selvagem; escolha o Tapajós pelas praias, pelo banho e pelo turismo de base comunitária."
 data: 2026-08-29
 imagem: hero3

@@ -4,9 +4,9 @@ grupo: arapiuns-guia
 slug: rio-arapiuns-guide
 titulo: "Rio Arapiuns: the guide from someone who lives on it"
 tituloCurto: "Rio Arapiuns Guide"
-tituloSeo: "Arapiuns River Guide | White-Sand Beaches near Alter do Chão | Villa Arapiuns"
-descricao: "When to go, how to get there from Alter do Chão and where to stay on the Arapiuns River, the Amazon's clear-water river with white-sand beaches. A local guide from Villa Arapiuns."
-resposta: "The Rio Arapiuns is a clearwater tributary of the Tapajós, in western Pará, 1.5 hours from Alter do Chão. It runs entirely inside the Tapajós-Arapiuns Extractive Reserve, and it's where you find the white-sand beaches and clear water the Amazon rarely shows. From August to January the river drops and the beaches emerge; from February to June it floods and the landscape becomes flooded forest."
+tituloSeo: "Arapiuns River Guide | River Beaches near Alter do Chão | Villa Arapiuns"
+descricao: "When to go, how to get there from Alter do Chão and where to stay on the Arapiuns River, the Amazon's clear-water river with river beaches. A local guide from Villa Arapiuns."
+resposta: "The Rio Arapiuns is a clearwater tributary of the Tapajós, in western Pará, 1.5 hours from Alter do Chão. It runs entirely inside the Tapajós-Arapiuns Extractive Reserve, and it's where you find the river beaches and clear water the Amazon rarely shows. From August to January the river drops and the beaches emerge; from February to June it floods and the landscape becomes flooded forest."
 data: 2026-08-26
 revisado: 2026-10-28
 imagem: banco-areia
@@ -56,7 +56,7 @@ Names you'll hear, and what they actually are:
 
 **Comunidade Coroca.** Where you see the turtle conservation work and local crafts.
 
-**Ponta Grande and Ponta do Toronó.** Beaches. Ponta Grande is where the sunset happens.
+**Ponta Grande and Ponta do Toronó.** Beaches. Ponta Grande is where the late afternoon happens.
 
 **Canal do Jari.** The narrow channel, forest on both sides.
 
@@ -70,7 +70,7 @@ This one gets its own paragraph because it isn't an activity, it's a meal. River
 
 ## Mosquitoes, sun, and what to bring
 
-The most common question deserves a direct answer: **the Arapiuns' white-sand beach has practically no mosquitoes**. Clear water over a sandy bottom with open banks isn't a breeding ground — the Amazon mosquito that looms in people's imagination lives in the dark streams of dense forest and in muddy floodplain areas. That's not a promise that no insect exists in the forest: on a forest trail, late in the afternoon, repellent is sensible. But the scenario people fear — not being able to eat dinner outdoors — isn't the scenario here.
+The most common question deserves a direct answer: **the Arapiuns' river beach has practically no mosquitoes**. Clear water over a sandy bottom with open banks isn't a breeding ground — the Amazon mosquito that looms in people's imagination lives in the dark streams of dense forest and in muddy floodplain areas. That's not a promise that no insect exists in the forest: on a forest trail, late in the afternoon, repellent is sensible. But the scenario people fear — not being able to eat dinner outdoors — isn't the scenario here.
 
 What really gets you is the **sun**. You're close to the equator, reflected off clear sand and water. A hat, a long-sleeve shirt, and sunscreen aren't overkill.
 
